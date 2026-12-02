@@ -571,6 +571,54 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3081727",
+      "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
+      "company": "HR Solutions GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-mit-erfahrung-im-oeffentlichen-sektor-m-w-d-3081727",
+      "city": "Berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-02T15:47:48.000Z",
+      "summary": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d) Start : Januar 2027 Dauer : bis April 2028 Auslastung : Vollzeit 3-4 Tage am Stück pro Quartal vor Ort, Rest Remote Projektbeschreibung Für das Projekt suchen wir erfahrene Senior-Entwickler (Frontend/Backend) zur ",
+      "durationMonths": 16,
+      "durationEvidence": "16 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3080288",
       "title": "Senior Entwickler Java (M/W/D)",
       "company": "infoteam Software AG",

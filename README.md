@@ -4,7 +4,7 @@ Advertised in Europe · Working from India · Remote · 6+ months
 
 [Open the interactive board](https://divraniyalakhan.github.io/freelance-finder-board/)
 
-Last successful scan: 2026-12-02T15:38:12.527Z (UTC). Refresh scheduled every six hours.
+Last successful scan: 2026-12-02T15:53:46.704Z (UTC). Refresh scheduled every six hours.
 
 Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, Jobicy, Himalayas, We Work Remotely · Partial scan — coverage limited; truncated: Freelancermap.
 
@@ -29,11 +29,12 @@ No listings in this section in the latest scan.
 | [Freelance Full-Stack-Entwickler (m/w/d) – C#/.NET, Angular, Azure &amp; IoT](https://www.freelancermap.com/project/freelance-full-stack-entwickler-m-w-d-c-net-angular-azure-und-iot) | Spilberg GmbH | Missing evidence that remote work from India is permitted |
 | [Freelance Frontendentwickler React / Node.js (m/w/d)](https://www.freelancermap.com/project/freelance-frontendentwickler-react-node-js-m-w-d) | Sanlitun LTD | Missing evidence that remote work from India is permitted |
 
-## Not eligible (4)
+## Not eligible (5)
 
 | Project | Company or agency | Eligibility |
 | --- | --- | --- |
 | [Fullstack Entwicker (Java / Angular) Remote](https://www.freelancermap.com/project/fullstack-entwicker-java-angular-remote) | Right People Group | Initial term 3 months is below the 6+ month filter |
+| [Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)](https://www.freelancermap.com/project/fullstack-entwickler-mit-erfahrung-im-oeffentlichen-sektor-m-w-d-3081727) | HR Solutions GmbH | Security clearance (SÜ2) required or readiness required |
 | [Senior Entwickler Java (M/W/D)](https://www.freelancermap.com/project/senior-entwickler-java-3080288) | infoteam Software AG | Initial term 3 months is below the 6+ month filter |
 | [Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)](https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d) | Xcellent Talents XP GmbH | Security clearance (SÜ2) required or readiness required |
 | [Senior Software Engineer (Java/Kotlin) mit GenAI Erfahrung (m/w/d) &#124; München &#124; Vollzeit &#124; Freelance](https://www.freelancermap.com/project/senior-software-engineer-java-kotlin-mit-genai-erfahrung-m-w-d-muenchen-vollzeit-freelance) | Computer Futures, ein Geschäftszweig der SThree GmbH | Initial term 3 months is below the 6+ month filter |
