@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Freelance Finder — India-remote board</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./board.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#board-main">Skip to listings</a>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-wash" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <p class="brand">Freelance Finder</p>
+      <h1>Which contracts can I apply for from India?</h1>
+      <p class="lede">
+        Public snapshot of freelance listings that match Europe-advertised,
+        India-remote, B2B, 6+ month criteria.
+      </p>
+    </header>
+
+    <main id="board-main" class="board-main" tabindex="-1">
+      <section class="criteria-panel" aria-labelledby="criteria-heading">
+        <h2 id="criteria-heading" class="visually-hidden">Scan criteria</h2>
+        <p id="market-summary" class="market-summary">Loading criteria…</p>
+        <dl class="criteria-meta">
+          <div>
+            <dt>Skill match</dt>
+            <dd id="skill-match-mode">—</dd>
+          </div>
+          <div>
+            <dt>Last successful update</dt>
+            <dd id="last-update">—</dd>
+          </div>
+        </dl>
+        <p id="coverage-notice" class="coverage-notice" hidden></p>
+        <p id="counts-line" class="counts-line" aria-live="polite"></p>
+      </section>
+
+      <section class="filters" aria-label="Filter listings">
+        <label class="filter-label" for="board-filter">
+          Filter listings
+          <input
+            id="board-filter"
+            type="search"
+            autocomplete="off"
+            placeholder="Skill, company, or keyword"
+          />
+        </label>
+      </section>
+
+      <section
+        id="confirmed-section"
+        class="bucket"
+        aria-labelledby="confirmed-heading"
+      >
+        <div class="bucket-head">
+          <h2 id="confirmed-heading">Confirmed <span id="confirmed-count" class="count-pill">0</span></h2>
+          <p class="bucket-lead">
+            Listings that met every India-remote · B2B · 6+ months requirement in this scan.
+          </p>
+        </div>
+        <div id="confirmed-empty" class="empty-confirmed" hidden>
+          <p>No scanned listing met every requirement for Confirmed.</p>
+          <p>
+            <a href="#verify-section">Review Needs verification</a>
+            for listings that may still work after you check location or duration.
+          </p>
+        </div>
+        <div id="confirmed-results" class="results"></div>
+        <button type="button" id="confirmed-more" class="btn ghost more-btn" hidden>
+          Show more Confirmed
+        </button>
+      </section>
+
+      <section
+        id="verify-section"
+        class="bucket"
+        aria-labelledby="verify-heading"
+      >
+        <div class="bucket-head">
+          <h2 id="verify-heading">Needs verification <span id="verify-count" class="count-pill">0</span></h2>
+          <p class="bucket-lead">
+            Relevant listings where residence, duration, or another gate still needs a human check.
+          </p>
+        </div>
+        <div id="verify-results" class="results"></div>
+        <button type="button" id="verify-more" class="btn ghost more-btn" hidden>
+          Show more Needs verification
+        </button>
+      </section>
+
+      <section
+        id="restricted-section"
+        class="bucket"
+        aria-labelledby="restricted-heading"
+      >
+        <details class="restricted-details" id="restricted-details">
+          <summary>
+            <span id="restricted-heading">Not eligible</span>
+            <span id="restricted-count" class="count-pill">0</span>
+          </summary>
+          <p class="bucket-lead">
+            Scanned listings that are relevant but not eligible under the India-remote criteria.
+          </p>
+          <div id="restricted-results" class="results"></div>
+          <button type="button" id="restricted-more" class="btn ghost more-btn" hidden>
+            Show more Not eligible
+          </button>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Static public snapshot · Express backend not required</p>
+    </footer>
+
+    <script src="./labels.js"></script>
+    <script src="./board.js"></script>
+  </body>
+</html>

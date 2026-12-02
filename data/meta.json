@@ -1,0 +1,34 @@
+{
+  "lastSuccessfulUpdate": "2026-12-02T15:14:45.158Z",
+  "skillMatchMode": "any",
+  "effectiveFilters": {
+    "skills": [
+      "angular",
+      "node.js",
+      "typescript"
+    ],
+    "skillMatchMode": "any",
+    "trustProfile": "india_remote_b2b_6m",
+    "workArrangement": "remote",
+    "targetMarket": "europe",
+    "marketRegion": "europe",
+    "contractorResidence": "known_allowed",
+    "minMonths": 6,
+    "engagementMode": "freelance",
+    "days": 45
+  },
+  "marketWorkSummary": "Advertised in Europe · Working from India · Remote · 6+ months",
+  "coverageNotice": "Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, Jobicy, Himalayas, We Work Remotely · Partial scan — coverage limited; truncated: Freelancermap.",
+  "coverage": {
+    "emptySuccess": false,
+    "allFailed": false,
+    "partial": true,
+    "sourcesFailed": [],
+    "sourcesUnknown": []
+  },
+  "counts": {
+    "actionableConfirmed": 0,
+    "relevantNeedsVerification": 12,
+    "relevantRestricted": 4
+  }
+}

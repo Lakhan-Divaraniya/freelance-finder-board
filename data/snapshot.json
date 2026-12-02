@@ -1,0 +1,694 @@
+{
+  "actionableConfirmed": [],
+  "relevantNeedsVerification": [
+    {
+      "id": "freelancermap-3080558",
+      "title": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!",
+      "company": "One Day Ahead GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027-3080558",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T17:11:20.000Z",
+      "summary": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Node.js/React Developer mit TypeScript/AWS-Serverless-Erfahrung (m/w/d) für ein 100% Remote Pr",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3080125",
+      "title": "remote Wiesbaden: Requirements Engineer w/m/d POS81878 Angular IREB CPRE Typescript",
+      "company": "CAES GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/remote-wiesbaden-requirements-engineer-w-m-d-pos81878-angular-ireb-cpre-typescript",
+      "city": "Wiesbaden",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-30T10:18:42.000Z",
+      "summary": "remote Wiesbaden: Requirements Engineer w/m/d POS81878 Angular IREB CPRE Typescript Start: Januar 2027 Dauer: 12 Monate+ Ort: remote (ca. 200 Projekttage) + Wiesbaden (ca. 20 Projekttage) Umfang: möglichst Vollzeit Bemerkung: Auftrag darf nicht Hauptauftrag des Dienstleisters für",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3080561",
+      "title": " (Junior) Frontend Developer mit React/TypeScript (m/w/d) - 100% Remote - Start: 01.01.2027!",
+      "company": "One Day Ahead GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/junior-frontend-developer-mit-react-typescript-m-w-d-100-prozent-remote-start-01-01-2027",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T17:29:44.000Z",
+      "summary": "(Junior) Frontend Developer mit React/TypeScript (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren (Junior) Frontend Developer mit React/TypeScript-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3080669",
+      "title": "FEL261204P5A1: Developer Portal Engineer – Backstage (TypeScript, React, K8s) | Brussels, 60% Remote",
+      "company": "joyIT Recruiting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fel261204p5a1-developer-portal-engineer-backstage-typescript-react-k8s-brussels-60-prozent-remote",
+      "city": "Brüssel",
+      "country": "Belgium",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-01T04:12:55.000Z",
+      "summary": "FEL261204P5A1: Developer Portal Engineer – Backstage (TypeScript, React, K8s) | Brussels, 60% Remote An international company in the energy sector, a European transmission system operator, is looking for an experienced Developer Portal Engineer to build, maintain and integrate it",
+      "durationMonths": 11,
+      "durationEvidence": "11 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3079367",
+      "title": "Developer Portal Engineer (Backstage, TypeScript, React) | Brussels | 60% Remote",
+      "company": "joyIT Recruiting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/developer-portal-engineer-backstage-typescript-react-brussels-60-prozent-remote",
+      "city": "Brüssel",
+      "country": "Belgium",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-26T19:52:17.000Z",
+      "summary": "Developer Portal Engineer (Backstage, TypeScript, React) | Brussels | 60% Remote An international company in the energy sector is looking for a Senior Developer Portal Engineer to build, extend and operate its internal developer portal based on Backstage. You will work side by si",
+      "durationMonths": 12,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3079310",
+      "title": "Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge",
+      "company": "Wavestone Germany AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-applikations-entwickler-m-w-d-java-angular-anlagen-und-vorsorge",
+      "city": "Kanton Zürich",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-26T17:40:06.000Z",
+      "summary": "Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil), suchen wir einen Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge. Weitere Rahmendaten Einsatzart: Ausl",
+      "durationMonths": 12,
+      "durationEvidence": "date range: 04.01.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3078529",
+      "title": "Developer for integration (Javascript/Typescript)",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/developer-for-integration-javascript-typescript",
+      "city": "berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-25T15:02:45.000Z",
+      "summary": "Developer for integration (Javascript/Typescript) A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new plat",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3074771",
+      "title": "N8n & TypeScript Developer",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/n8n-und-typescript-developer",
+      "city": "berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-17T23:58:56.000Z",
+      "summary": "N8n & TypeScript Developer A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new platform for customers, con",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3081020",
+      "title": "Senior Integration Engineer – n8n & TypeScript",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-integration-engineer-n8n-und-typescript",
+      "city": "Berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-01T13:29:49.000Z",
+      "summary": "Senior Integration Engineer – n8n & TypeScript A growing German energy company designs, finances, builds and operates heating plants for property owners. It is modernising its systems to manage a larger plant portfolio, partly through acquisitions. The existing CRM and the billin",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3079747",
+      "title": "Senior Java Entwickler (m/w/d) - Spring / Angular / Zahlungsverkehr",
+      "company": "Wavestone Germany AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-java-entwickler-m-w-d-spring-angular-zahlungsverkehr",
+      "city": "Kanton Zürich",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-27T14:10:04.000Z",
+      "summary": "Senior Java Entwickler (m/w/d) - Spring / Angular / Zahlungsverkehr Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil), suchen wir einen Senior Java Entwickler (m/w/d) - Spring / Angular / Zahlungsverkehr. Weitere Rahmendaten Einsatzart: Auslastung: 100 ",
+      "durationMonths": 10,
+      "durationEvidence": "date range: 01.01.2027 → 31.10.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3077511",
+      "title": "Freelance Full-Stack-Entwickler (m/w/d) – C#/.NET, Angular, Azure & IoT",
+      "company": "Spilberg GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/freelance-full-stack-entwickler-m-w-d-c-net-angular-azure-und-iot",
+      "city": "Köln",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-24T09:28:01.000Z",
+      "summary": "Freelance Full-Stack-Entwickler (m/w/d) – C#/.NET, Angular, Azure & IoT Für einen wichtigen Kunden suchen wir einen freiberuflichen Full-Stack-Entwickler (m/w/d). Ziel des Projekts ist es, IoT-Gateways an Microsoft Azure anzubinden und die Anwendung für das Remote-Monitoring von ",
+      "durationMonths": 9,
+      "durationEvidence": "9 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3077405",
+      "title": "Freelance Frontendentwickler React / Node.js (m/w/d)",
+      "company": "Sanlitun LTD",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/freelance-frontendentwickler-react-node-js-m-w-d",
+      "city": "Mainz, Hamburg, Hannover",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-24T06:32:22.000Z",
+      "summary": "Freelance Frontendentwickler React / Node.js (m/w/d) Langfristige Projektperspektive | 80 % remote Brandeis Digital sucht freiberufliche Frontendentwickler für die langfristige Weiterentwicklung einer Webplattform im Umfeld der gesetzlichen Unfallversicherung. Rahmenbedingungen G",
+      "durationMonths": 36,
+      "durationEvidence": "36 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    }
+  ],
+  "relevantRestricted": [
+    {
+      "id": "freelancermap-3079328",
+      "title": "Fullstack Entwicker (Java / Angular) Remote",
+      "company": "Right People Group",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwicker-java-angular-remote",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-26T18:06:16.000Z",
+      "summary": "Fullstack Entwicker (Java / Angular) Remote Projekthintergrund Für unseren Kunden, einen großen deutschen Sportverband, suchen wir Unterstützung im Software Engineering. Im Mittelpunkt steht die Weiterentwicklung und Stabilisierung bestehender Webanwendungen. Eckdaten Start: 01.0",
+      "durationMonths": 3,
+      "durationEvidence": "3 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3080288",
+      "title": "Senior Entwickler Java (M/W/D)",
+      "company": "infoteam Software AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-entwickler-java-3080288",
+      "city": "Nürnberg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-30T12:41:12.000Z",
+      "summary": "Senior Entwickler Java (M/W/D) Für ein Projekt im Public-Service-Umfeld suchen wir einen erfahrenen Senior-Entwickler (Freelancer) für Online-Services Ihre Aufgaben Entwicklung und Weiterentwicklung von Online-Services mit Intranet-Komponenten Umsetzung von Frontends mit Angular,",
+      "durationMonths": 3,
+      "durationEvidence": "3 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3075535",
+      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
+      "company": "Xcellent Talents XP GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
+      "city": "Nürnberg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-19T09:37:10.000Z",
+      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3081687",
+      "title": "Senior Software Engineer (Java/Kotlin) mit GenAI Erfahrung (m/w/d) | München | Vollzeit | Freelance ",
+      "company": "Computer Futures, ein Geschäftszweig der SThree GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-software-engineer-java-kotlin-mit-genai-erfahrung-m-w-d-muenchen-vollzeit-freelance",
+      "city": "München",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-02T14:54:50.000Z",
+      "summary": "Senior Software Engineer (Java/Kotlin) mit GenAI Erfahrung (m/w/d) | München | Vollzeit | Freelance Für unseren Kunden aus dem Versicherungsumfeld suchen wir einen erfahrenen Senior Software Engineer zur Weiterentwicklung moderner daten- und KI-getriebener Plattformen. Projekt: S",
+      "durationMonths": 3,
+      "durationEvidence": "3 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    }
+  ]
+}
