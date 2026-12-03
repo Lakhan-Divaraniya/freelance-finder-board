@@ -153,7 +153,8 @@
       return String(rawMarket);
     })();
     const bits = [];
-    if (marketLabel) bits.push(`Advertised in ${marketLabel}`);
+    if (rawMarket === "europe_india") bits.push("Europe listings + India-market remote contracts");
+    else if (marketLabel) bits.push(`Advertised in ${marketLabel}`);
     if (ef.trustProfile === "india_remote_b2b_6m") bits.push("Working from India");
     if (ef.workArrangement && ef.workArrangement !== "any") {
       const wa =

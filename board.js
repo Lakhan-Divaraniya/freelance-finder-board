@@ -119,10 +119,10 @@
       ? labels.sourceHostLabel(item.portalUrl, item.portal)
       : item.portal || "Listing";
     const remoteMode =
-      item.remoteJob || item.remote
-        ? "Remote"
-        : item.hybridRemote
-          ? "Hybrid"
+      item.hybridRemote
+        ? "Hybrid"
+        : item.remoteJob || item.remote
+          ? "Remote"
           : "On-site";
     const duration = labels.durationFriendly
       ? labels.durationFriendly(item)
@@ -161,6 +161,7 @@
               ? `<a href="${escapeAttr(openUrl)}" target="_blank" rel="noopener noreferrer">Original listing</a>`
               : `<span>Original listing link missing</span>`
           }
+          ${item.portal === "Himalayas" && safeHref(item.applyUrl) ? ` · <a href="${escapeAttr(safeHref(item.applyUrl))}" target="_blank" rel="noopener noreferrer">Apply via Himalayas</a>` : ""}
         </p>
         <div class="meta-pills">
           <span class="pill portal">${escapeHtml(source)}</span>

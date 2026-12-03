@@ -1,6 +1,6 @@
 # Freelance Finder
 
-**European freelance contracts for developers working from India**
+**Remote freelance contracts for developers working from India**
 
 [![Confirmed: 0](https://img.shields.io/badge/Confirmed-0-16815D?style=flat)](#confirmed) [![Needs verification: 12](https://img.shields.io/badge/Needs%20verification-12-A55B09?style=flat)](#needs-verification) [![Not eligible: 5](https://img.shields.io/badge/Not%20eligible-5-656D76?style=flat)](#not-eligible)
 
@@ -100,7 +100,7 @@ These listings have a known conflict with the search criteria. The final column 
 
 ## Scan details
 
-- **Geography.** Europe describes the advertised job region. Working from India requires separate evidence.
+- **Geography.** We look for projects advertised in Europe or India and remote contractor listings available to applicants in India. Each listing is assessed separately for B2B terms and duration.
 - **Reading a listing.** The title opens the original posting. Check availability there before applying.
 - **Search window.** Listings from the last 45 days.
 - **Source coverage.** Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, Jobicy, Himalayas, We Work Remotely · Partial scan — coverage limited; truncated: Freelancermap.
