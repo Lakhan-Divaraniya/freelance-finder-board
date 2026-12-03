@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulUpdate": "2026-12-02T16:01:28.192Z",
+  "lastSuccessfulUpdate": "2026-12-03T02:44:57.849Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
@@ -10,15 +10,15 @@
     "skillMatchMode": "any",
     "trustProfile": "india_remote_b2b_6m",
     "workArrangement": "remote",
-    "targetMarket": "europe",
-    "marketRegion": "europe",
+    "targetMarket": "europe_india",
+    "marketRegion": "europe_india",
     "contractorResidence": "known_allowed",
     "minMonths": 6,
     "engagementMode": "freelance",
     "days": 45
   },
-  "marketWorkSummary": "Advertised in Europe · Working from India · Remote · 6+ months",
-  "coverageNotice": "Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, Jobicy, Himalayas, We Work Remotely · Partial scan — coverage limited; truncated: Freelancermap.",
+  "marketWorkSummary": "Europe listings + India-market remote contracts · Working from India · Remote · 6+ months",
+  "coverageNotice": "Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, We Work Remotely, CompanyCareerBoards · Partial scan — coverage limited; truncated: Himalayas, Freelancermap.",
   "coverage": {
     "emptySuccess": false,
     "allFailed": false,
@@ -28,7 +28,7 @@
   },
   "counts": {
     "actionableConfirmed": 0,
-    "relevantNeedsVerification": 12,
-    "relevantRestricted": 5
+    "relevantNeedsVerification": 21,
+    "relevantRestricted": 4
   }
 }
