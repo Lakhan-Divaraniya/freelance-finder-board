@@ -7,7 +7,7 @@ Browse Angular, Node.js and TypeScript freelance projects across Europe and Indi
 **[Browse the interactive board ↗](https://divraniyalakhan.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 03 Dec 2026, 08:14 IST · Scans every six hours</sub>
+<sub>Updated 03 Dec 2026, 08:25 IST · Scans every six hours</sub>
 
 > **Where to start:** No listing met every confirmation criterion in this scan. [Review the leads](#needs-verification) to see which question to ask each agency.
 
