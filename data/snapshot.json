@@ -49,6 +49,104 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3082406",
+      "title": "Security Application Engineer Galway Contract",
+      "company": "Adecco",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/security-application-engineer-galway-contract",
+      "city": "Galway",
+      "country": "Ireland",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-03T18:32:14.000Z",
+      "summary": "Security Application Engineer Galway Contract Security Application Engineer Galway Contract 12 Months. My client a leading global name is in urgent need of a talented and experienced Security Application Engineer to join them on a contract basis for a rolling extendable contract.",
+      "durationMonths": 12,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082351",
+      "title": "Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504",
+      "company": "GECO Deutschland GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/java-fullstack-eclipse-rcp-entwickler-m-w-d-in-eschborn-und-remote-zcta238504",
+      "city": "Eschborn",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-03T17:09:09.000Z",
+      "summary": "Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504 Für einen unserer Großkunden suchen wir derzeit eine Unterstützung, die die nachfolgenden Anforderungen erfüllt: Projektrolle: Java Fullstack Entwickler / Java Eclipse RCP Entwickler (m/w/d) Proje",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3081020",
       "title": "Senior Integration Engineer – n8n & TypeScript",
       "portal": "Freelancermap",
@@ -335,48 +433,6 @@
         },
         {
           "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3079747",
-      "title": "Senior Java Entwickler (m/w/d) - Spring / Angular / Zahlungsverkehr",
-      "company": "Wavestone Germany AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-java-entwickler-m-w-d-spring-angular-zahlungsverkehr",
-      "city": "Kanton Zürich",
-      "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-27T14:10:04.000Z",
-      "summary": "Senior Java Entwickler (m/w/d) - Spring / Angular / Zahlungsverkehr Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil), suchen wir einen Senior Java Entwickler (m/w/d) - Spring / Angular / Zahlungsverkehr. Weitere Rahmendaten Einsatzart: Auslastung: 100 ",
-      "durationMonths": 10,
-      "durationEvidence": "date range: 01.01.2027 → 31.10.2027",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -797,47 +853,6 @@
         "hybridRemote": false
       },
       "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3074771",
-      "title": "N8n & TypeScript Developer",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/n8n-und-typescript-developer",
-      "city": "berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-17T23:58:56.000Z",
-      "summary": "N8n & TypeScript Developer A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new platform for customers, con",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
     }
   ],
   "relevantRestricted": [
@@ -933,6 +948,45 @@
         ],
         "remoteAvailability": true,
         "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082152",
+      "title": "Senior Full Stack Developer",
+      "company": "Qualient Technology Solutions UK Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-full-stack-developer-3082152",
+      "city": "Lanarkshire",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-03T13:19:09.000Z",
+      "summary": "Senior Full Stack Developer Location: Glasgow Experience: 6+ years (Must Have) Work Mode: 5 days onsite Domain: BFSI/Banking & Financial Services experience is mandatory Interview Process: In-person client interview (mandatory) Job Summary: We are seeking a highly skilled Senior ",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "On-site attendance required (not India-remote eligible)",
+      "eligibilityRestrictions": [
+        {
+          "code": "onsite_outside_india",
+          "label": "On-site attendance required (not India-remote eligible)"
+        }
+      ],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
       },
       "engagementType": "freelance"
     },

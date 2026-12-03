@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulUpdate": "2026-12-03T03:13:30.561Z",
+  "lastSuccessfulUpdate": "2026-12-03T19:31:54.662Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
@@ -29,6 +29,6 @@
   "counts": {
     "actionableConfirmed": 0,
     "relevantNeedsVerification": 20,
-    "relevantRestricted": 4
+    "relevantRestricted": 5
   }
 }
