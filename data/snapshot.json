@@ -434,55 +434,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3079310",
-      "title": "Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge",
-      "company": "Wavestone Germany AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-applikations-entwickler-m-w-d-java-angular-anlagen-und-vorsorge",
-      "city": "Kanton Zürich",
-      "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-26T17:40:06.000Z",
-      "summary": "Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil), suchen wir einen Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge. Weitere Rahmendaten Einsatzart: Ausl",
-      "durationMonths": 12,
-      "durationEvidence": "date range: 04.01.2027 → 31.12.2027",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3078529",
       "title": "Developer for integration (Javascript/Typescript)",
       "portal": "Freelancermap",
