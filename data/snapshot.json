@@ -2,6 +2,65 @@
   "actionableConfirmed": [],
   "relevantNeedsVerification": [
     {
+      "id": "himalayas-alignerr-frontend-typescript-engineer",
+      "title": "Frontend TypeScript Engineer",
+      "company": "Alignerr",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer",
+      "applyUrl": "https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api",
+      "city": "Australia",
+      "country": "Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T20:24:01.000Z",
+      "summary": "Frontend TypeScript Engineer Frontend TypeScript Engineer (AI Training) About the Role What if your deep expertise in TypeScript could directly influence how AI writes code for millions of developers around the world? We're looking for experienced Frontend TypeScript Engineers to",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
+      "trustGateCode": "ask_about_duration",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Australia",
+          "Brazil",
+          "Canada",
+          "Germany",
+          "India",
+          "Netherlands",
+          "Poland",
+          "Singapore"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-pradeepit-consulting-services-pvt-ltd-sr-nodejs-developer-with-6-years",
       "title": "Sr. NodeJS Developer with 6+ Years",
       "company": "PradeepIT Consulting Services Pvt Ltd",
@@ -143,6 +202,159 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-typescript-engineer",
+      "title": "TypeScript Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T12:19:17.000Z",
+      "summary": "TypeScript Engineer As a TypeScript Engineer, you will work remotely on an hourly paid basis reviewing AI-generated TypeScript code snippets, design proposals, and technical explanations, as well as generating your own high-quality content and reference solutions. You will evalua",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Brazil",
+          "Cambodia",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Malaysia"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-full-stack-engineer-node-js-and-react",
+      "title": "Full Stack Engineer (Node.js and React)",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api",
+      "city": "Germany",
+      "country": "Germany, India, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T11:56:19.000Z",
+      "summary": "Full Stack Engineer (Node.js and React) As a Full Stack Engineer (Node.js + React), you will work remotely on an hourly paid basis to review AI-generated full-stack code, system designs, and technical explanations, as well as produce high-quality reference implementations and ste",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Germany",
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-angular-engineer",
+      "title": "Angular Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer?utm_source=api",
+      "city": "Germany",
+      "country": "Germany, India, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T03:33:30.000Z",
+      "summary": "Angular Engineer As an Angular Engineer, you will work remotely on an hourly paid basis to review AI-generated Angular code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engine",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Germany",
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -568,43 +780,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3077405",
-      "title": "Freelance Frontendentwickler React / Node.js (m/w/d)",
-      "company": "Sanlitun LTD",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/freelance-frontendentwickler-react-node-js-m-w-d",
-      "city": "Mainz, Hamburg, Hannover",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-24T06:32:22.000Z",
-      "summary": "Freelance Frontendentwickler React / Node.js (m/w/d) Langfristige Projektperspektive | 80 % remote Brandeis Digital sucht freiberufliche Frontendentwickler für die langfristige Weiterentwicklung einer Webplattform im Umfeld der gesetzlichen Unfallversicherung. Rahmenbedingungen G",
-      "durationMonths": 36,
-      "durationEvidence": "36 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-syd-life-ai-junior-software-engineer",
       "title": "Junior Software Engineer",
       "company": "Syd Life AI",
@@ -905,6 +1080,43 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3082679",
+      "title": "Senior AI Engineer (m/w/d)",
+      "company": "Randstad Professional GmbH (vorm. GULP)",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-ai-engineer-m-w-d-3082679",
+      "city": "London",
+      "country": "United Kingdom",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T12:47:21.000Z",
+      "summary": "Senior AI Engineer (m/w/d) Für unseren Kunden suchen wir ab sofort einen erfahrenen Senior AI Engineer – Agentic Systems (m/w/d) . Das bestehende Engineering-Squad soll dabei unterstützt werden, produktive KI-Agentensysteme (Agentic AI) über AWS und Azure hinweg zu konzipieren, z",
+      "durationMonths": 3,
+      "durationEvidence": "3 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-mercor-ai-developer-fully-remote-up-to-140-hr",
       "title": "AI Developer - Fully Remote | Up to $140/hr",
       "company": "Mercor",
@@ -1020,47 +1232,6 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3075535",
-      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
-      "company": "Xcellent Talents XP GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
-      "city": "Nürnberg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-19T09:37:10.000Z",
-      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        }
-      ],
-      "matchedSkills": [
-        "Node.js"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
           "source": null
