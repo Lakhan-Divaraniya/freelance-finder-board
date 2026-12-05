@@ -878,6 +878,43 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3077405",
+      "title": "Freelance Frontendentwickler React / Node.js (m/w/d)",
+      "company": "Sanlitun LTD",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/freelance-frontendentwickler-react-node-js-m-w-d",
+      "city": "Mainz, Hamburg, Hannover",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-24T06:32:22.000Z",
+      "summary": "Freelance Frontendentwickler React / Node.js (m/w/d) Langfristige Projektperspektive | 80 % remote Brandeis Digital sucht freiberufliche Frontendentwickler für die langfristige Weiterentwicklung einer Webplattform im Umfeld der gesetzlichen Unfallversicherung. Rahmenbedingungen G",
+      "durationMonths": 36,
+      "durationEvidence": "36 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-syd-life-ai-junior-software-engineer",
       "title": "Junior Software Engineer",
       "company": "Syd Life AI",
@@ -1328,6 +1365,43 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082172",
+      "title": "Kurzeinsatz als Power Platform Trainer (m/w/d)",
+      "company": "Darize GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/kurzeinsatz-als-power-platform-trainer-m-w-d",
+      "city": "München",
+      "country": "Germany",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-03T13:45:04.000Z",
+      "summary": "Kurzeinsatz als Power Platform Trainer (m/w/d) wir suchen für ein Projekt bei unserem Kunden eine/n Kurzeinsatz als Power Platform Trainer (m/w/d) Referenznummer: 31342 Aufgaben: Als Trainer vermittelst du praxisnah die Entwicklung moderner Microsoft-Power-Platform-Lösungen. Schw",
+      "durationMonths": 1,
+      "durationEvidence": "1 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
           "inTitle": false,
           "inDescription": false,
           "source": null
