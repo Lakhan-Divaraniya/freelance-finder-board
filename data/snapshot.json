@@ -108,6 +108,141 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3082950",
+      "title": "Senior Java Full-Stack Developer (TypeScript/React) ",
+      "company": "RM Group",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-java-full-stack-developer-typescript-react",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-04T21:13:10.000Z",
+      "summary": "Senior Java Full-Stack Developer (TypeScript/React) Senior Java Full-Stack Developer (TypeScript/React) vacancy for our Zurich based client in the Banking sector. Your tasks: Modernise and replace a legacy Microsoft Access application with a full-stack solution using Java, React ",
+      "durationMonths": 12,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082855",
+      "title": "Angular Frontend Developer (m/w/d) – Tarifrechner / Versicherungsumfeld",
+      "company": "freelance.de GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/angular-frontend-developer-m-w-d-tarifrechner-versicherungsumfeld",
+      "city": "Coburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-04T16:16:08.000Z",
+      "summary": "Angular Frontend Developer (m/w/d) – Tarifrechner / Versicherungsumfeld Für unseren Kunden aus der Versicherungsbranche suchen wir einen erfahrenen Angular Frontend Developer (m/w/d) zur Entwicklung und Weiterentwicklung konzernweiter Tarifrechner innerhalb eines agilen, cross-fu",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082821",
+      "title": "Angular Frontend Developer (w/m/d) Weiterentwicklung konzernweiter Tarif",
+      "company": "Akkodis Germany Tech Freelance GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/angular-frontend-developer-w-m-d-weiterentwicklung-konzernweiter-tarif",
+      "city": "Würzburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T15:24:00.000Z",
+      "summary": "Angular Frontend Developer (w/m/d) Weiterentwicklung konzernweiter Tarif Für unseren Kunden aus der Versicherungsbranche suchen wir einen Angular Frontend Developer (w/m/d) für die Weiterentwicklung konzernweiter Tarifrechner. Start: ab Januar 2027 Laufzeit: Bis Ende Juni 2027 (m",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3082406",
       "title": "Security Application Engineer Galway Contract",
       "company": "Adecco",
@@ -743,43 +878,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3077511",
-      "title": "Freelance Full-Stack-Entwickler (m/w/d) – C#/.NET, Angular, Azure & IoT",
-      "company": "Spilberg GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/freelance-full-stack-entwickler-m-w-d-c-net-angular-azure-und-iot",
-      "city": "Köln",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-24T09:28:01.000Z",
-      "summary": "Freelance Full-Stack-Entwickler (m/w/d) – C#/.NET, Angular, Azure & IoT Für einen wichtigen Kunden suchen wir einen freiberuflichen Full-Stack-Entwickler (m/w/d). Ziel des Projekts ist es, IoT-Gateways an Microsoft Azure anzubinden und die Anwendung für das Remote-Monitoring von ",
-      "durationMonths": 9,
-      "durationEvidence": "9 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-syd-life-ai-junior-software-engineer",
       "title": "Junior Software Engineer",
       "company": "Syd Life AI",
@@ -1032,6 +1130,43 @@
   ],
   "relevantRestricted": [
     {
+      "id": "freelancermap-3082725",
+      "title": "Senior Backend Engineer - Fokus: Typescript / GraphQL - Start: *****% remote - 5 Monate",
+      "company": "Optimus Search GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-backend-engineer-fokus-typescript-graphql-start-prozent-remote-5-monate",
+      "city": "Berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T13:57:42.000Z",
+      "summary": "Senior Backend Engineer - Fokus: Typescript / GraphQL - Start: *****% remote - 5 Monate Für die Weiterentwicklung einer cloudbasierten Integrationsplattform suche ich einen erfahrenen Backend Developer mit fundierten Kenntnissen in TypeScript, GraphQL und AWS. Im Mittelpunkt des ",
+      "durationMonths": 5,
+      "durationEvidence": "5 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 5 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3081727",
       "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
       "company": "HR Solutions GmbH",
@@ -1164,45 +1299,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3082152",
-      "title": "Senior Full Stack Developer",
-      "company": "Qualient Technology Solutions UK Limited",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-full-stack-developer-3082152",
-      "city": "Lanarkshire",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-03T13:19:09.000Z",
-      "summary": "Senior Full Stack Developer Location: Glasgow Experience: 6+ years (Must Have) Work Mode: 5 days onsite Domain: BFSI/Banking & Financial Services experience is mandatory Interview Process: In-person client interview (mandatory) Job Summary: We are seeking a highly skilled Senior ",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "On-site attendance required (not India-remote eligible)",
-      "eligibilityRestrictions": [
-        {
-          "code": "onsite_outside_india",
-          "label": "On-site attendance required (not India-remote eligible)"
-        }
-      ],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3080288",
       "title": "Senior Entwickler Java (M/W/D)",
       "company": "infoteam Software AG",
@@ -1241,6 +1337,55 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082709",
+      "title": "Senior Web Developer (C# / React / AI) - Germany - Remote",
+      "company": "RED Commerce GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-web-developer-c-react-ai-germany-remote-3082709",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T13:26:18.000Z",
+      "summary": "Senior Web Developer (C# / React / AI) - Germany - Remote Für unseren Kunden suchen wir einen erfahrenen Senior Web Developer mit starkem Fokus auf moderne Webentwicklung, C#-basierte Backend-Entwicklung und Frontend-Technologien. Start: 04.01.2027 Laufzeit: 12 Monate + Option au",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Contractor residence required in Germany",
+      "eligibilityRestrictions": [
+        {
+          "code": "residence_germany",
+          "label": "Contractor residence required in Germany"
+        },
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        },
+        {
+          "code": "remote_within_germany",
+          "label": "Remote work limited to Germany (not worldwide)"
+        }
+      ],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     }
