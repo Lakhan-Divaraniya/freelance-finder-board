@@ -108,20 +108,19 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3082950",
-      "title": "Senior Java Full-Stack Developer (TypeScript/React) ",
-      "company": "RM Group",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-java-full-stack-developer-typescript-react",
-      "city": "Zurich",
-      "country": "Switzerland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-04T21:13:10.000Z",
-      "summary": "Senior Java Full-Stack Developer (TypeScript/React) Senior Java Full-Stack Developer (TypeScript/React) vacancy for our Zurich based client in the Banking sector. Your tasks: Modernise and replace a legacy Microsoft Access application with a full-stack solution using Java, React ",
-      "durationMonths": 12,
-      "durationEvidence": "12 months",
+      "id": "himalayas-inv-swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
+      "title": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project",
+      "company": "Invisible Technologies",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/inv/jobs/swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
+      "applyUrl": "https://himalayas.app/companies/inv/jobs/swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-06T17:08:59.000Z",
+      "summary": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project Are you a software engineer with deep infrastructure expertise and a systems-level mindset eager to shape the future of AI? Large-scale language models are increasingly responsible for reasoning about rea",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -140,7 +139,7 @@
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
-        "hybridRemote": true
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -677,42 +676,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-inv-swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
-      "title": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project",
-      "company": "Invisible Technologies",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/inv/jobs/swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project?utm_source=api",
-      "city": "Remote",
-      "country": "Remote",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-30T17:10:53.000Z",
-      "summary": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project Are you a software engineer with deep infrastructure expertise and a systems-level mindset eager to shape the future of AI? Large-scale language models are increasingly responsible for reasoning about rea",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-rise-data-labs-ai-training-specialist-python-typescript-engineer",
       "title": "AI Training Specialist - Python/Typescript Engineer",
       "company": "Rise Data Labs",
@@ -1167,43 +1130,6 @@
   ],
   "relevantRestricted": [
     {
-      "id": "freelancermap-3082725",
-      "title": "Senior Backend Engineer - Fokus: Typescript / GraphQL - Start: *****% remote - 5 Monate",
-      "company": "Optimus Search GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-backend-engineer-fokus-typescript-graphql-start-prozent-remote-5-monate",
-      "city": "Berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-04T13:57:42.000Z",
-      "summary": "Senior Backend Engineer - Fokus: Typescript / GraphQL - Start: *****% remote - 5 Monate Für die Weiterentwicklung einer cloudbasierten Integrationsplattform suche ich einen erfahrenen Backend Developer mit fundierten Kenntnissen in TypeScript, GraphQL und AWS. Im Mittelpunkt des ",
-      "durationMonths": 5,
-      "durationEvidence": "5 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 5 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3081727",
       "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
       "company": "HR Solutions GmbH",
@@ -1374,92 +1300,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3082172",
-      "title": "Kurzeinsatz als Power Platform Trainer (m/w/d)",
-      "company": "Darize GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/kurzeinsatz-als-power-platform-trainer-m-w-d",
-      "city": "München",
-      "country": "Germany",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-03T13:45:04.000Z",
-      "summary": "Kurzeinsatz als Power Platform Trainer (m/w/d) wir suchen für ein Projekt bei unserem Kunden eine/n Kurzeinsatz als Power Platform Trainer (m/w/d) Referenznummer: 31342 Aufgaben: Als Trainer vermittelst du praxisnah die Entwicklung moderner Microsoft-Power-Platform-Lösungen. Schw",
-      "durationMonths": 1,
-      "durationEvidence": "1 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3082709",
-      "title": "Senior Web Developer (C# / React / AI) - Germany - Remote",
-      "company": "RED Commerce GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-web-developer-c-react-ai-germany-remote-3082709",
-      "city": "Frankfurt",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-04T13:26:18.000Z",
-      "summary": "Senior Web Developer (C# / React / AI) - Germany - Remote Für unseren Kunden suchen wir einen erfahrenen Senior Web Developer mit starkem Fokus auf moderne Webentwicklung, C#-basierte Backend-Entwicklung und Frontend-Technologien. Start: 04.01.2027 Laufzeit: 12 Monate + Option au",
-      "durationMonths": 12,
-      "durationEvidence": "12 monate",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Contractor residence required in Germany",
-      "eligibilityRestrictions": [
-        {
-          "code": "residence_germany",
-          "label": "Contractor residence required in Germany"
-        },
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        },
-        {
-          "code": "remote_within_germany",
-          "label": "Remote work limited to Germany (not worldwide)"
-        }
-      ],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
       },
       "engagementType": "freelance"
     }
