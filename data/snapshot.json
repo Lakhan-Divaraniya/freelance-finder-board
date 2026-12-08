@@ -108,6 +108,99 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3084159",
+      "title": "Senior Fullstack Entwickler (React/Typescript/Node.js) (m/w/d)",
+      "company": "Westhouse Consulting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-react-typescript-node-js-m-w-d",
+      "city": "170 Tage Remote/ 10 Tage Onsite in Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-08T17:09:40.000Z",
+      "summary": "Senior Fullstack Entwickler (React/Typescript/Node.js) (m/w/d) Westhouse ist eines der führenden Recruitment-Unternehmen für die Vermittlung hochqualifizierter Fachexperten aus dem gesamten IT-Lifecycle- und Engineering-Bereich. Für unseren Kunden suchen wir aktuell eine/n Senior",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3084086",
+      "title": "TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027",
+      "company": "One Day Ahead GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/typescript-node-js-developer-mit-react-aws-cloud-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-08T15:25:43.000Z",
+      "summary": "TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027 Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) für ein 100% Remote Pro",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-inv-swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
       "title": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project",
       "company": "Invisible Technologies",
@@ -140,55 +233,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3082855",
-      "title": "Angular Frontend Developer (m/w/d) – Tarifrechner / Versicherungsumfeld",
-      "company": "freelance.de GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/angular-frontend-developer-m-w-d-tarifrechner-versicherungsumfeld",
-      "city": "Coburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-04T16:16:08.000Z",
-      "summary": "Angular Frontend Developer (m/w/d) – Tarifrechner / Versicherungsumfeld Für unseren Kunden aus der Versicherungsbranche suchen wir einen erfahrenen Angular Frontend Developer (m/w/d) zur Entwicklung und Weiterentwicklung konzernweiter Tarifrechner innerhalb eines agilen, cross-fu",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1048,6 +1092,47 @@
     }
   ],
   "relevantRestricted": [
+    {
+      "id": "freelancermap-3083818",
+      "title": "Software Developer (AWS/Java, Python or TypeScript) - SC & NPPV3 Cleared",
+      "company": "fortice",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/software-developer-aws-java-python-or-typescript-sc-und-nppv3-cleared",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-08T10:55:24.000Z",
+      "summary": "Software Developer (AWS/Java, Python or TypeScript) - SC & NPPV3 Cleared Clearance required: SC + NPPV3 Nationality requirement: Single UK National Location: Remote Sector: Public End user: Client Job Description: ABOUT THE ROLE The Law Enforcement Cloud Platform (LECP) is a secu",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
     {
       "id": "freelancermap-3081727",
       "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
