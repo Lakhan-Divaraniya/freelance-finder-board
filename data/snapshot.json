@@ -534,50 +534,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3080669",
-      "title": "FEL261204P5A1: Developer Portal Engineer – Backstage (TypeScript, React, K8s) | Brussels, 60% Remote",
-      "company": "joyIT Recruiting GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fel261204p5a1-developer-portal-engineer-backstage-typescript-react-k8s-brussels-60-prozent-remote",
-      "city": "Brüssel",
-      "country": "Belgium",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-01T04:12:55.000Z",
-      "summary": "FEL261204P5A1: Developer Portal Engineer – Backstage (TypeScript, React, K8s) | Brussels, 60% Remote An international company in the energy sector, a European transmission system operator, is looking for an experienced Developer Portal Engineer to build, maintain and integrate it",
-      "durationMonths": 11,
-      "durationEvidence": "11 months",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3080561",
       "title": " (Junior) Frontend Developer mit React/TypeScript (m/w/d) - 100% Remote - Start: 01.01.2027!",
       "company": "One Day Ahead GmbH",
@@ -837,43 +793,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3077405",
-      "title": "Freelance Frontendentwickler React / Node.js (m/w/d)",
-      "company": "Sanlitun LTD",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/freelance-frontendentwickler-react-node-js-m-w-d",
-      "city": "Mainz, Hamburg, Hannover",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-24T06:32:22.000Z",
-      "summary": "Freelance Frontendentwickler React / Node.js (m/w/d) Langfristige Projektperspektive | 80 % remote Brandeis Digital sucht freiberufliche Frontendentwickler für die langfristige Weiterentwicklung einer Webplattform im Umfeld der gesetzlichen Unfallversicherung. Rahmenbedingungen G",
-      "durationMonths": 36,
-      "durationEvidence": "36 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1258,48 +1177,6 @@
         ],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3080288",
-      "title": "Senior Entwickler Java (M/W/D)",
-      "company": "infoteam Software AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-entwickler-java-3080288",
-      "city": "Nürnberg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-30T12:41:12.000Z",
-      "summary": "Senior Entwickler Java (M/W/D) Für ein Projekt im Public-Service-Umfeld suchen wir einen erfahrenen Senior-Entwickler (Freelancer) für Online-Services Ihre Aufgaben Entwicklung und Weiterentwicklung von Online-Services mit Intranet-Komponenten Umsetzung von Frontends mit Angular,",
-      "durationMonths": 3,
-      "durationEvidence": "3 monate",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     }
