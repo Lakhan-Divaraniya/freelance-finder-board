@@ -108,6 +108,87 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3084321",
+      "title": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658",
+      "company": "mund consulting AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-full-stack-entwickler-in-typescript-node-js-react-m-w-d-id03658",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-09T08:30:11.000Z",
+      "summary": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Für ein Projekt im Bahn / Transport und Logistik suchen wir einen Senior Full Stack Entwickler:in (m/w/d) mit Erfahrung in Typ",
+      "durationMonths": 12,
+      "durationEvidence": "date range: 18.01.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3084291",
+      "title": "Java 11 Developer",
+      "company": "Talent Smart Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/java-11-developer-3084291",
+      "city": "Yorkshire",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-09T07:47:43.000Z",
+      "summary": "Java 11 Developer Location: Sheffield (Hybrid - approximately 2 days per week in the office) Contract Type: Contract Working Time: Full-time In order to be considered for this role you will need to have experience with JAVA 11. Key Technologies: Java 11+ HTML5, JavaScript, Angula",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3084159",
       "title": "Senior Fullstack Entwickler (React/Typescript/Node.js) (m/w/d)",
       "company": "Westhouse Consulting GmbH",
@@ -578,55 +659,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3080561",
-      "title": " (Junior) Frontend Developer mit React/TypeScript (m/w/d) - 100% Remote - Start: 01.01.2027!",
-      "company": "One Day Ahead GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/junior-frontend-developer-mit-react-typescript-m-w-d-100-prozent-remote-start-01-01-2027",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-30T17:29:44.000Z",
-      "summary": "(Junior) Frontend Developer mit React/TypeScript (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren (Junior) Frontend Developer mit React/TypeScript-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das",
-      "durationMonths": 12,
-      "durationEvidence": "12 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3080558",
       "title": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!",
       "company": "One Day Ahead GmbH",
@@ -712,50 +744,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3080125",
-      "title": "remote Wiesbaden: Requirements Engineer w/m/d POS81878 Angular IREB CPRE Typescript",
-      "company": "CAES GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/remote-wiesbaden-requirements-engineer-w-m-d-pos81878-angular-ireb-cpre-typescript",
-      "city": "Wiesbaden",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-30T10:18:42.000Z",
-      "summary": "remote Wiesbaden: Requirements Engineer w/m/d POS81878 Angular IREB CPRE Typescript Start: Januar 2027 Dauer: 12 Monate+ Ort: remote (ca. 200 Projekttage) + Wiesbaden (ca. 20 Projekttage) Umfang: möglichst Vollzeit Bemerkung: Auftrag darf nicht Hauptauftrag des Dienstleisters für",
-      "durationMonths": 12,
-      "durationEvidence": "12 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3079367",
       "title": "Developer Portal Engineer (Backstage, TypeScript, React) | Brussels | 60% Remote",
       "company": "joyIT Recruiting GmbH",
@@ -796,47 +784,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3078529",
-      "title": "Developer for integration (Javascript/Typescript)",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/developer-for-integration-javascript-typescript",
-      "city": "berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-25T15:02:45.000Z",
-      "summary": "Developer for integration (Javascript/Typescript) A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new plat",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
