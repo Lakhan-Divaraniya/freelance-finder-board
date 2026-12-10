@@ -152,43 +152,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3084291",
-      "title": "Java 11 Developer",
-      "company": "Talent Smart Limited",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/java-11-developer-3084291",
-      "city": "Yorkshire",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-09T07:47:43.000Z",
-      "summary": "Java 11 Developer Location: Sheffield (Hybrid - approximately 2 days per week in the office) Contract Type: Contract Working Time: Full-time In order to be considered for this role you will need to have experience with JAVA 11. Key Technologies: Java 11+ HTML5, JavaScript, Angula",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3084159",
       "title": "Senior Fullstack Entwickler (React/Typescript/Node.js) (m/w/d)",
       "company": "Westhouse Consulting GmbH",
@@ -788,6 +751,47 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3078529",
+      "title": "Developer for integration (Javascript/Typescript)",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/developer-for-integration-javascript-typescript",
+      "city": "berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-25T15:02:45.000Z",
+      "summary": "Developer for integration (Javascript/Typescript) A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new plat",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-syd-life-ai-junior-software-engineer",
       "title": "Junior Software Engineer",
       "company": "Syd Life AI",
@@ -1039,95 +1043,6 @@
     }
   ],
   "relevantRestricted": [
-    {
-      "id": "freelancermap-3083818",
-      "title": "Software Developer (AWS/Java, Python or TypeScript) - SC & NPPV3 Cleared",
-      "company": "fortice",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/software-developer-aws-java-python-or-typescript-sc-und-nppv3-cleared",
-      "city": "Not Specified",
-      "country": "United Kingdom",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-08T10:55:24.000Z",
-      "summary": "Software Developer (AWS/Java, Python or TypeScript) - SC & NPPV3 Cleared Clearance required: SC + NPPV3 Nationality requirement: Single UK National Location: Remote Sector: Public End user: Client Job Description: ABOUT THE ROLE The Law Enforcement Cloud Platform (LECP) is a secu",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        }
-      ],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3081727",
-      "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
-      "company": "HR Solutions GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-mit-erfahrung-im-oeffentlichen-sektor-m-w-d-3081727",
-      "city": "Berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-02T15:47:48.000Z",
-      "summary": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d) Start : Januar 2027 Dauer : bis April 2028 Auslastung : Vollzeit 3-4 Tage am Stück pro Quartal vor Ort, Rest Remote Projektbeschreibung Für das Projekt suchen wir erfahrene Senior-Entwickler (Frontend/Backend) zur ",
-      "durationMonths": 16,
-      "durationEvidence": "16 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
     {
       "id": "freelancermap-3082679",
       "title": "Senior AI Engineer (m/w/d)",
