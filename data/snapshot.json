@@ -108,31 +108,31 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3084321",
-      "title": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658",
-      "company": "mund consulting AG",
+      "id": "freelancermap-3085007",
+      "title": "Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien",
+      "company": "EBCONT works GmbH",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-full-stack-entwickler-in-typescript-node-js-react-m-w-d-id03658",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-developer-m-w-d-java-spring-boot-angular-wien",
+      "city": "Wien",
+      "country": "Austria",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-09T08:30:11.000Z",
-      "summary": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Für ein Projekt im Bahn / Transport und Logistik suchen wir einen Senior Full Stack Entwickler:in (m/w/d) mit Erfahrung in Typ",
+      "postedAt": "2026-12-10T11:49:40.000Z",
+      "summary": "Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien Für ein Kundenprojekt in Wien suchen wir einen erfahrenen Fullstack Developer (m/w/d) zur Verstärkung eines bestehenden Entwicklungsteams. Aufgaben: Entwicklung und Weiterentwicklung von Fullstack-Anwendungen Backe",
       "durationMonths": 12,
-      "durationEvidence": "date range: 18.01.2027 → 31.12.2027",
+      "durationEvidence": "12 months (board field)",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Node.js",
+        "Angular",
         "TypeScript"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "node.js",
+          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -152,20 +152,20 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3084159",
-      "title": "Senior Fullstack Entwickler (React/Typescript/Node.js) (m/w/d)",
-      "company": "Westhouse Consulting GmbH",
+      "id": "freelancermap-3084321",
+      "title": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658",
+      "company": "mund consulting AG",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-react-typescript-node-js-m-w-d",
-      "city": "170 Tage Remote/ 10 Tage Onsite in Frankfurt am Main",
+      "portalUrl": "https://www.freelancermap.com/project/senior-full-stack-entwickler-in-typescript-node-js-react-m-w-d-id03658",
+      "city": "Frankfurt am Main",
       "country": "Germany",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-08T17:09:40.000Z",
-      "summary": "Senior Fullstack Entwickler (React/Typescript/Node.js) (m/w/d) Westhouse ist eines der führenden Recruitment-Unternehmen für die Vermittlung hochqualifizierter Fachexperten aus dem gesamten IT-Lifecycle- und Engineering-Bereich. Für unseren Kunden suchen wir aktuell eine/n Senior",
+      "postedAt": "2026-12-09T08:30:11.000Z",
+      "summary": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Für ein Projekt im Bahn / Transport und Logistik suchen wir einen Senior Full Stack Entwickler:in (m/w/d) mit Erfahrung in Typ",
       "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
+      "durationEvidence": "date range: 18.01.2027 → 31.12.2027",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -326,57 +326,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3082406",
-      "title": "Security Application Engineer Galway Contract",
-      "company": "Adecco",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/security-application-engineer-galway-contract",
-      "city": "Galway",
-      "country": "Ireland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-03T18:32:14.000Z",
-      "summary": "Security Application Engineer Galway Contract Security Application Engineer Galway Contract 12 Months. My client a leading global name is in urgent need of a talented and experienced Security Application Engineer to join them on a contract basis for a rolling extendable contract.",
-      "durationMonths": 12,
-      "durationEvidence": "12 months",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1124,6 +1073,47 @@
         ],
         "remoteAvailability": true,
         "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3085336",
+      "title": "AL Engineer",
+      "company": "TechShack",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/al-engineer",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-10T18:36:49.000Z",
+      "summary": "AL Engineer AI ENGINEER - SC CLEARED - OUTSIDE IR35 - CENTRAL LONDON (1 DAY ONSITE) - 6 MONTH CONTRACT TechShack is recruiting an AI Engineer for a 6 month contract, outside IR35, supporting a UK Government department on an AI-enabled data and business systems programme. Central ",
+      "durationMonths": 6,
+      "durationEvidence": "6 month contract",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "On-site attendance required (not India-remote eligible)",
+      "eligibilityRestrictions": [
+        {
+          "code": "onsite_outside_india",
+          "label": "On-site attendance required (not India-remote eligible)"
+        }
+      ],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
       },
       "engagementType": "freelance"
     }
