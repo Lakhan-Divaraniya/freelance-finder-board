@@ -108,6 +108,43 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3085695",
+      "title": "uSenior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
+      "company": "Scope AT Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/usenior-front-office-ui-developer-react-typescript-rxjs-electronic-trading",
+      "city": "London",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-11T14:16:21.000Z",
+      "summary": "uSenior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Location: London (City/1 day per week) Type: Contract (Q1 2027 Start) A leading Tier-1 global investment bank is hiring a S",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3085007",
       "title": "Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien",
       "company": "EBCONT works GmbH",
@@ -266,55 +303,6 @@
         "TypeScript"
       ],
       "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3082821",
-      "title": "Angular Frontend Developer (w/m/d) Weiterentwicklung konzernweiter Tarif",
-      "company": "Akkodis Germany Tech Freelance GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/angular-frontend-developer-w-m-d-weiterentwicklung-konzernweiter-tarif",
-      "city": "Würzburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-04T15:24:00.000Z",
-      "summary": "Angular Frontend Developer (w/m/d) Weiterentwicklung konzernweiter Tarif Für unseren Kunden aus der Versicherungsbranche suchen wir einen Angular Frontend Developer (w/m/d) für die Weiterentwicklung konzernweiter Tarifrechner. Start: ab Januar 2027 Laufzeit: Bis Ende Juni 2027 (m",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
         {
           "skill": "typescript",
           "inTitle": false,
@@ -784,44 +772,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-techbiz-global-senior-full-stack-net-consultant-angular-4192495250",
-      "title": "Senior Full-Stack .NET Consultant (Angular)",
-      "company": "TechBiz Global",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/techbiz-global/jobs/senior-full-stack-net-consultant-angular-4192495250",
-      "applyUrl": "https://himalayas.app/companies/techbiz-global/jobs/senior-full-stack-net-consultant-angular-4192495250?utm_source=api",
-      "city": "India",
-      "country": "India",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-19T18:11:10.000Z",
-      "summary": "Senior Full-Stack .NET Consultant (Angular) At TechBiz Global , we are providing recruitment service to our TOP clients from our portfolio. We are currently seeking a Senior Full-Stack .NET Consultant (Angular) to join one of our clients' teams. If you're looking for an exciting ",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "India"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-overture-rede-node-js-developer",
       "title": "Node.JS Developer",
       "company": "Overture Rede",
@@ -992,6 +942,128 @@
     }
   ],
   "relevantRestricted": [
+    {
+      "id": "freelancermap-3081727",
+      "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
+      "company": "HR Solutions GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-mit-erfahrung-im-oeffentlichen-sektor-m-w-d-3081727",
+      "city": "Berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-02T15:47:48.000Z",
+      "summary": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d) Start : Januar 2027 Dauer : bis April 2028 Auslastung : Vollzeit 3-4 Tage am Stück pro Quartal vor Ort, Rest Remote Projektbeschreibung Für das Projekt suchen wir erfahrene Senior-Entwickler (Frontend/Backend) zur ",
+      "durationMonths": 16,
+      "durationEvidence": "16 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "jobicy-161067",
+      "title": "Senior GTM Engineer",
+      "company": "PubNub",
+      "portal": "Jobicy",
+      "portalUrl": "https://jobicy.com/jobs/161067-senior-gtm-engineer",
+      "city": "Poland",
+      "country": "Poland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-11T03:23:54.000Z",
+      "summary": "Senior GTM Engineer Location: Poland, Remote Employment Type: Full-time, B2B ContractCompensation: PLN 12,000–22,000 net + VAT per month About PubNub PubNub powers real-time interactive experiences that drive engagement, retention, and monetization. Our market-leading platform fo",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Applicant location restricted",
+      "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Poland"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "jobicy-160992",
+      "title": "Developer Advocate, Blocks.ai",
+      "company": "PubNub",
+      "portal": "Jobicy",
+      "portalUrl": "https://jobicy.com/jobs/160992-developer-advocate-blocks-ai",
+      "city": "Poland",
+      "country": "Poland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-11T03:22:26.000Z",
+      "summary": "Developer Advocate, Blocks.ai Location: Poland – RemoteEmployment Type: Full-time, B2B ContractCompensation: PLN 12,000–22,000 net + VAT per month (B2B) About PubNub PubNub powers real-time interactive experiences that drive engagement, retention, and monetization. Our market-lea",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Applicant location restricted",
+      "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Poland"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
     {
       "id": "freelancermap-3082679",
       "title": "Senior AI Engineer (m/w/d)",
