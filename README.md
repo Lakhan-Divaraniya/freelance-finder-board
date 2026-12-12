@@ -7,7 +7,7 @@ Browse Angular, Node.js and TypeScript freelance projects across Europe and Indi
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 11 Dec 2026, 20:37 IST · Scans every six hours</sub>
+<sub>Updated 12 Dec 2026, 15:06 IST · Scans every six hours</sub>
 
 > **Where to start:** No listing met every confirmation criterion in this scan. [Review the leads](#needs-verification) to see which question to ask each agency.
 
@@ -21,7 +21,7 @@ Expand a skill to jump to matching projects. A project can match several skills.
 <summary><strong>TypeScript</strong> · 24 listings</summary>
 
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
-- [uSenior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading](#job-needs-verification-3) · Scope AT Limited · Needs verification
+- [Front-End Developer (React / TypeScript)](#job-needs-verification-3) · Amass Technology · Needs verification
 - [Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien](#job-needs-verification-4) · EBCONT works GmbH · Needs verification
 - [Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658](#job-needs-verification-5) · mund consulting AG · Needs verification
 - [TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027](#job-needs-verification-6) · One Day Ahead GmbH · Needs verification
@@ -98,7 +98,7 @@ These leads have missing or unclear evidence. Open a project title for the origi
 | --- | --- | --- | --- |
 | <a name="job-needs-verification-1"></a>[Frontend TypeScript Engineer](https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer)<br><sub>Alignerr · Himalayas</sub> · [Apply](https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api) | Australia, Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>03 Dec 2026</sub> | Ask about duration — confirm initial term ≥ 6 months |
 | <a name="job-needs-verification-2"></a>[Sr. NodeJS Developer with 6+ Years](https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-nodejs-developer-with-6-years)<br><sub>PradeepIT Consulting Services Pvt Ltd · Himalayas</sub> · [Apply](https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-nodejs-developer-with-6-years?utm_source=api) | India, India<br>Remote · 6 months | Angular, Node.js<br><sub>30 Nov 2026</sub> | Engagement needs verification — B2B/freelance project evidence missing |
-| <a name="job-needs-verification-3"></a>[uSenior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading](https://www.freelancermap.com/project/usenior-front-office-ui-developer-react-typescript-rxjs-electronic-trading)<br><sub>Scope AT Limited · Freelancermap</sub> | London, United Kingdom<br>Hybrid / onsite component · 12 months | TypeScript<br><sub>11 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-3"></a>[Front-End Developer (React / TypeScript)](https://www.freelancermap.com/project/front-end-developer-react-typescript-3085767)<br><sub>Amass Technology · Freelancermap</sub> | Porto, Portugal<br>Hybrid / onsite component · 6 months | TypeScript<br><sub>11 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-4"></a>[Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien](https://www.freelancermap.com/project/fullstack-developer-m-w-d-java-spring-boot-angular-wien)<br><sub>EBCONT works GmbH · Freelancermap</sub> | Wien, Austria<br>Hybrid / onsite component · 12 months | Angular, TypeScript<br><sub>10 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-5"></a>[Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658](https://www.freelancermap.com/project/senior-full-stack-entwickler-in-typescript-node-js-react-m-w-d-id03658)<br><sub>mund consulting AG · Freelancermap</sub> | Frankfurt am Main, Germany<br>Hybrid / onsite component · 12 months | Node.js, TypeScript<br><sub>09 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-6"></a>[TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027](https://www.freelancermap.com/project/typescript-node-js-developer-mit-react-aws-cloud-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Node.js, TypeScript<br><sub>08 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
