@@ -108,6 +108,44 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-overture-rede-node-js-developer",
+      "title": "Node.JS Developer",
+      "company": "Overture Rede",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer",
+      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-12T19:31:17.000Z",
+      "summary": "Node.JS Developer This is a remote position. 1.Work as part of a team developing applications and services using Agile development methods. 2.Contribute to the team and organizational improvements in process and infrastructure. Build customer-facing UI and back-end services for p",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3085767",
       "title": "Front-End Developer (React / TypeScript)",
       "company": "Amass Technology",
@@ -766,44 +804,6 @@
       ],
       "geoEligibility": {
         "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-overture-rede-node-js-developer",
-      "title": "Node.JS Developer",
-      "company": "Overture Rede",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer",
-      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api",
-      "city": "India",
-      "country": "India",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-19T17:27:12.000Z",
-      "summary": "Node.JS Developer This is a remote position. 1.Work as part of a team developing applications and services using Agile development methods. 2.Contribute to the team and organizational improvements in process and infrastructure. Build customer-facing UI and back-end services for p",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "India"
-        ],
         "remoteAvailability": true,
         "hybridRemote": false
       },
