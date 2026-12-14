@@ -108,6 +108,50 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3086100",
+      "title": "Senior Fullstack Developer (Angular/.NET) (m/w/d)",
+      "company": "Peak One GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-developer-angular-net-m-w-d",
+      "city": "erlangen",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-14T10:37:14.000Z",
+      "summary": "Senior Fullstack Developer (Angular/.NET) (m/w/d) - Start Date: February 15, 2027 - Duration: Until September 30, 2028, with an option to extend until September 30, 2029 - Workload: Full-time, 37–40 hours per week - Location: near Nürnberg, Germany - Remote Work: Primarily remote",
+      "durationMonths": 30,
+      "durationEvidence": "30 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-overture-rede-node-js-developer",
       "title": "Node.JS Developer",
       "company": "Overture Rede",
@@ -682,50 +726,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3079367",
-      "title": "Developer Portal Engineer (Backstage, TypeScript, React) | Brussels | 60% Remote",
-      "company": "joyIT Recruiting GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/developer-portal-engineer-backstage-typescript-react-brussels-60-prozent-remote",
-      "city": "Brüssel",
-      "country": "Belgium",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-26T19:52:17.000Z",
-      "summary": "Developer Portal Engineer (Backstage, TypeScript, React) | Brussels | 60% Remote An international company in the energy sector is looking for a Senior Developer Portal Engineer to build, extend and operate its internal developer portal based on Backstage. You will work side by si",
-      "durationMonths": 12,
-      "durationEvidence": "12 months",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3078529",
       "title": "Developer for integration (Javascript/Typescript)",
       "portal": "Freelancermap",
@@ -810,18 +810,18 @@
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-eventmobi-front-end-engineer-remote-7056351022",
+      "id": "himalayas-eventmobi-front-end-engineer-remote-8423163253",
       "title": "Front End Engineer - Remote",
       "company": "EventMobi",
       "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-7056351022",
-      "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-7056351022?utm_source=api",
+      "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253",
+      "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api",
       "city": "Argentina",
       "country": "Argentina, Brazil, Colombia, India, Mexico, Pakistan",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-11-19T17:04:47.000Z",
+      "postedAt": "2026-11-21T19:30:28.000Z",
       "summary": "Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JOIN US? ",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
@@ -943,28 +943,68 @@
   ],
   "relevantRestricted": [
     {
-      "id": "freelancermap-3081727",
-      "title": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d)",
-      "company": "HR Solutions GmbH",
+      "id": "freelancermap-3086006",
+      "title": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem",
+      "company": "AMPLEE GmbH & Co. KG",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-mit-erfahrung-im-oeffentlichen-sektor-m-w-d-3081727",
-      "city": "Berlin",
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-go-typescript-m-w-d-pos-kassensystem",
+      "city": "Wolfsburg",
+      "country": "Germany",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-14T08:53:09.000Z",
+      "summary": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Für unseren Kunden besetzen wir auf freiberuflicher Basis einen Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Start: Feb 27 Dauer: 30 Personentage (ca 1,5 - 2 Monate) Auslastung: 100 % Einsatzor",
+      "durationMonths": 2,
+      "durationEvidence": "2 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 2 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3086272",
+      "title": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696",
+      "company": "mund consulting AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-aws-cdk-gitlab-ci-cd-docker-m-w-d-95-prozent-remote-id03696",
+      "city": "Frankfurt Main",
       "country": "Germany",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-02T15:47:48.000Z",
-      "summary": "Fullstack Entwickler mit Erfahrung im Öffentlichen Sektor (m/w/d) Start : Januar 2027 Dauer : bis April 2028 Auslastung : Vollzeit 3-4 Tage am Stück pro Quartal vor Ort, Rest Remote Projektbeschreibung Für das Projekt suchen wir erfahrene Senior-Entwickler (Frontend/Backend) zur ",
-      "durationMonths": 16,
-      "durationEvidence": "16 months (board field)",
+      "postedAt": "2026-12-14T13:42:06.000Z",
+      "summary": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696 DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote Für ein Projekt im Transport und Logistik suchen wir einen DevOps Engineer (m/w/d) mit Erfahrung in AWS CDK, GitLab CI/CD und Docker. Proj",
+      "durationMonths": 4,
+      "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
       "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        }
-      ],
+      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
       "matchedSkills": [
         "Angular",
         "TypeScript"
@@ -1149,34 +1189,34 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3085336",
-      "title": "AL Engineer",
-      "company": "TechShack",
+      "id": "freelancermap-3075535",
+      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
+      "company": "Xcellent Talents XP GmbH",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/al-engineer",
-      "city": "Not Specified",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
+      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
+      "city": "Nürnberg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-10T18:36:49.000Z",
-      "summary": "AL Engineer AI ENGINEER - SC CLEARED - OUTSIDE IR35 - CENTRAL LONDON (1 DAY ONSITE) - 6 MONTH CONTRACT TechShack is recruiting an AI Engineer for a 6 month contract, outside IR35, supporting a UK Government department on an AI-enabled data and business systems programme. Central ",
-      "durationMonths": 6,
-      "durationEvidence": "6 month contract",
+      "postedAt": "2026-11-19T09:37:10.000Z",
+      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
       "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "On-site attendance required (not India-remote eligible)",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
       "eligibilityRestrictions": [
         {
-          "code": "onsite_outside_india",
-          "label": "On-site attendance required (not India-remote eligible)"
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
         }
       ],
       "matchedSkills": [
-        "TypeScript"
+        "Node.js"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "typescript",
+          "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
           "source": null
