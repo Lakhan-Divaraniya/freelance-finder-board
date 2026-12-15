@@ -108,6 +108,136 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3086851",
+      "title": "Full Stack Developer (TypeScript, React, Next.js & AWS)",
+      "company": "ComTech Europe Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-typescript-react-next-js-und-aws",
+      "city": "Uusimaa",
+      "country": "Finland",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T12:19:23.000Z",
+      "summary": "Full Stack Developer (TypeScript, React, Next.js & AWS) Minimum requirements (mandatory) Proficiency in English (spoken and written). Atleast 5 years of proven experience in programming with Typescript as the main programming language. Atleast 5 years of proven experience in web ",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3086648",
+      "title": "Full-Stack Developer (Java/.NET & React/Angular)",
+      "company": "ACP doIT GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-java-net-und-react-angular",
+      "city": "Vienna",
+      "country": "Austria",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T08:39:53.000Z",
+      "summary": "Full-Stack Developer (Java/.NET & React/Angular) Project Overview Vienna (Hybrid) | 3 days/week | Until 31 December 2027 Our client is looking for an experienced Full-Stack Developer to support the modernisation of applications within its Investment team. The main goal is to impr",
+      "durationMonths": 10,
+      "durationEvidence": "10 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3086360",
+      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
+      "company": "Michael Page Contracting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
+      "city": "Oldenburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-14T15:04:15.000Z",
+      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
+      "durationMonths": 9,
+      "durationEvidence": "9 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3086100",
       "title": "Senior Fullstack Developer (Angular/.NET) (m/w/d)",
       "company": "Peak One GmbH",
@@ -252,50 +382,6 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3084321",
-      "title": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658",
-      "company": "mund consulting AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-full-stack-entwickler-in-typescript-node-js-react-m-w-d-id03658",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-09T08:30:11.000Z",
-      "summary": "Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Senior Full Stack Entwickler:in (TypeScript, Node.js, React) (m/w/d) ID03658 Für ein Projekt im Bahn / Transport und Logistik suchen wir einen Senior Full Stack Entwickler:in (m/w/d) mit Erfahrung in Typ",
-      "durationMonths": 12,
-      "durationEvidence": "date range: 18.01.2027 → 31.12.2027",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -939,9 +1025,138 @@
         "hybridRemote": false
       },
       "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3074771",
+      "title": "N8n & TypeScript Developer",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/n8n-und-typescript-developer",
+      "city": "berlin",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-17T23:58:56.000Z",
+      "summary": "N8n & TypeScript Developer A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new platform for customers, con",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
     }
   ],
   "relevantRestricted": [
+    {
+      "id": "freelancermap-3086353",
+      "title": "(Senior) Fullstack Developer – Agentic AI (TypeScript / Angular) (m/w/d)",
+      "company": "freelance.de GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-developer-agentic-ai-typescript-angular-m-w-d",
+      "city": "Offenburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-14T15:00:04.000Z",
+      "summary": "(Senior) Fullstack Developer – Agentic AI (TypeScript / Angular) (m/w/d) Für unseren Kunden suchen wir einen erfahrenen freiberuflichen Fullstack Developer mit Schwerpunkt TypeScript und Erfahrung in der Entwicklung agentenbasierter KI-Systeme. Ziel des Projekts ist die Entwicklu",
+      "durationMonths": 3,
+      "durationEvidence": "3 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3086824",
+      "title": "Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends",
+      "company": "ElevateX GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-angular-developer-m-w-d-fullstack-net-mit-micro-frontends",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-15T12:17:14.000Z",
+      "summary": "Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends Für einen langjährigen Kunden suchen wir ab 11.01. einen erfahrenen Fullstack-Entwickler mit klarem Schwerpunkt Angular. Du bist der einzige Frontend-Spezialist im Team. Wir suchen also niemanden, der Angular n",
+      "durationMonths": 3,
+      "durationEvidence": "3 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
     {
       "id": "freelancermap-3086006",
       "title": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem",
@@ -1183,6 +1398,80 @@
           "Austria",
           "Bahrain"
         ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "jobicy-162115",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch",
+      "company": "Welo Global",
+      "portal": "Jobicy",
+      "portalUrl": "https://jobicy.com/jobs/162115-project-sceptrum-multilingual-ai-coding-evaluation-specialist-dutch",
+      "city": "Netherlands",
+      "country": "Netherlands",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-15T03:23:41.000Z",
+      "summary": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English. Your language skills and technical background decide where you",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Applicant location restricted",
+      "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Netherlands"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "contract"
+    },
+    {
+      "id": "freelancermap-3086681",
+      "title": "UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689",
+      "company": "mund consulting AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/ux-ui-designer-figma-sketch-angular-material-m-w-d-id03689",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-15T09:14:05.000Z",
+      "summary": "UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689 UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689 Für ein Projekt im Eisenbahnbetrieb suchen wir einen UX/UI Designer (m/w/d) mit Erfahrung in Figma, Sketch und Angular Material. Projektinformationen ",
+      "durationMonths": 4,
+      "durationEvidence": "date range: 01.02.2027 → 31.05.2027",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
       },
