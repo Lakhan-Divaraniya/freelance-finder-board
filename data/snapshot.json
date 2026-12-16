@@ -108,6 +108,308 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3087550",
+      "title": " Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!",
+      "company": "One Day Ahead GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/angular-developer-mit-figma-azure-devops-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T15:37:02.000Z",
+      "summary": "Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das Proje",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087508",
+      "title": "E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d)",
+      "company": "SPS Consulting & Services GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/e422de-ab-ux-usability-designer-angular-und-figma-m-w-d",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T14:48:10.000Z",
+      "summary": "E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) Stunden pro Woche • unbefristet • Frühester Beginn ab ***** E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) Projektstart: Februar 2027 Projektende: Dez",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087502",
+      "title": "UX Beratung (Angular, Figma, TypeScript) (m/w/d) remote ID03673",
+      "company": "mund consulting AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/ux-beratung-angular-figma-typescript-m-w-d-remote-id03673",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T14:44:05.000Z",
+      "summary": "UX Beratung (Angular, Figma, TypeScript) (m/w/d) remote ID03673 UX Beratung (Angular, Figma, TypeScript) (m/w/d) 100% remote ID03673 Für ein Projekt suchen wir einen UX Beratung (m/w/d) mit Erfahrung in Angular, Figma und TypeScript. Projektinformationen Start: 01.02.2027 Laufzei",
+      "durationMonths": 11,
+      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087471",
+      "title": "UX / UI Designer (m/w/d) mit Angular und Figma -Kenntnissen",
+      "company": "Randstad Professional GmbH (vorm. GULP)",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/ux-ui-designer-m-w-d-mit-angular-und-figma-kenntnissen",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T14:06:10.000Z",
+      "summary": "UX / UI Designer (m/w/d) mit Angular und Figma -Kenntnissen Für dieses Projekt werden ausschließlich Bewerbungen von angestellten Mitarbeiter*innen (von Systemhäusern, IT - Dienstleistern, etc. ) akzeptiert. Freiberufler*innen und Eine-Person-GmbH /UG können beim Kunden leider ni",
+      "durationMonths": 11,
+      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087411",
+      "title": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)",
+      "company": "Wavestone Germany AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/professional-fullstack-entwickler-angular-php-ux-ui-80-prozent",
+      "city": "Bern",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-16T13:24:04.000Z",
+      "summary": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil - pro Woche) suchen wir einen Professional Fullstack Entwickler – Angular / PHP / UX/UI. Weitere Rahmendaten Einsatzart: Auslastung: 80 % Br",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087401",
+      "title": "Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen",
+      "company": "AWESOME! Software GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/projektbeschreibung-ux-designer-m-w-d-mit-angular-kenntnissen",
+      "city": "remote",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T13:04:03.000Z",
+      "summary": "Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen Wichtiger Hinweis zum Anstellungsverhältnis Für dieses Projekt können wir nur Consultants berücksichtigen, die fest angestellt sind. Freelancer und Ein-Personen-Gesellschaften (GmbH, UG, GbR o. Ä.) sind nicht möglic",
+      "durationMonths": 11,
+      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087392",
+      "title": "26371 - Fullstack Developer (Angular / PHP)",
+      "company": "PROSTAFF Schweiz GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/26371-fullstack-developer-angular-php",
+      "city": "bern",
+      "country": "Switzerland",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-16T12:50:06.000Z",
+      "summary": "26371 - Fullstack Developer (Angular / PHP) Aufgaben: Für unseren Kunden aus der Transportbranche suchen wir eine erfahrene und engagierte Persönlichkeit als Fullstack Developer mit Schwerpunkt Angular, PHP und UI/UX Design. Im Rahmen eines spannenden Cyber-Security-Projekts entw",
+      "durationMonths": 6,
+      "durationEvidence": "6 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-flexq-contract-full-stack-engineer-electron-typescript",
       "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
       "company": "FlexQ",
@@ -158,50 +460,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3087070",
-      "title": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC",
-      "company": "Scope AT Limited",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/tech-assurance-lead-java-spring-boot-angular-typescript-postgresql-pl-sql-flyway-active-sc",
-      "city": "Not Specified",
-      "country": "United Kingdom",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-15T17:30:27.000Z",
-      "summary": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC | UK Government Remote | Contract | Outside A major UK public sector organisat",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3086851",
       "title": "Full Stack Developer (TypeScript, React, Next.js & AWS)",
       "company": "ComTech Europe Limited",
@@ -233,43 +491,6 @@
         },
         {
           "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086648",
-      "title": "Full-Stack Developer (Java/.NET & React/Angular)",
-      "company": "ACP doIT GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-java-net-und-react-angular",
-      "city": "Vienna",
-      "country": "Austria",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-15T08:39:53.000Z",
-      "summary": "Full-Stack Developer (Java/.NET & React/Angular) Project Overview Vienna (Hybrid) | 3 days/week | Until 31 December 2027 Our client is looking for an experienced Full-Stack Developer to support the modernisation of applications within its Investment team. The main goal is to impr",
-      "durationMonths": 10,
-      "durationEvidence": "10 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -392,50 +613,6 @@
         "TypeScript"
       ],
       "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3085007",
-      "title": "Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien",
-      "company": "EBCONT works GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fullstack-developer-m-w-d-java-spring-boot-angular-wien",
-      "city": "Wien",
-      "country": "Austria",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-10T11:49:40.000Z",
-      "summary": "Fullstack Developer (m/w/d) – Java / Spring Boot / Angular – Wien Für ein Kundenprojekt in Wien suchen wir einen erfahrenen Fullstack Developer (m/w/d) zur Verstärkung eines bestehenden Entwicklungsteams. Aufgaben: Entwicklung und Weiterentwicklung von Fullstack-Anwendungen Backe",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
         {
           "skill": "typescript",
           "inTitle": false,
@@ -1123,24 +1300,29 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3086006",
-      "title": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem",
-      "company": "AMPLEE GmbH & Co. KG",
+      "id": "freelancermap-3087543",
+      "title": "Full-Stack Entwickler (Angular und PHP) - 80%",
+      "company": "RM Group",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-go-typescript-m-w-d-pos-kassensystem",
-      "city": "Wolfsburg",
-      "country": "Germany",
+      "portalUrl": "https://www.freelancermap.com/project/full-stack-entwickler-angular-und-php-80-prozent",
+      "city": "Bern",
+      "country": "Switzerland",
       "remote": false,
       "remoteJob": false,
       "hybridRemote": true,
-      "postedAt": "2026-12-14T08:53:09.000Z",
-      "summary": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Für unseren Kunden besetzen wir auf freiberuflicher Basis einen Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Start: Feb 27 Dauer: 30 Personentage (ca 1,5 - 2 Monate) Auslastung: 100 % Einsatzor",
-      "durationMonths": 2,
-      "durationEvidence": "2 monate",
+      "postedAt": "2026-12-16T15:31:11.000Z",
+      "summary": "Full-Stack Entwickler (Angular und PHP) - 80% Full-Stack Entwickler (Angular und PHP) - 80% Position bei unserem Kunden in Bern zu besetzen. Ihre Aufgaben: Entwickeln und Warten der Frontends des Vulnerability Management Cockpits (VMC) Mitwirken an applikationsspezifischen UI/UX-",
+      "durationMonths": 6,
+      "durationEvidence": "6 monate",
       "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 2 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
+      "primaryNonActionableReason": "explicit residency/permit restriction detected",
+      "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
       "matchedSkills": [
         "Angular",
         "TypeScript"
@@ -1167,31 +1349,31 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3087154",
-      "title": "DevSecOps Engineer",
-      "company": "La Fosse Associates Limited",
+      "id": "freelancermap-3086006",
+      "title": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem",
+      "company": "AMPLEE GmbH & Co. KG",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/devsecops-engineer-3087154",
-      "city": "London",
-      "country": "United Kingdom",
-      "remote": true,
-      "remoteJob": true,
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-go-typescript-m-w-d-pos-kassensystem",
+      "city": "Wolfsburg",
+      "country": "Germany",
+      "remote": false,
+      "remoteJob": false,
       "hybridRemote": true,
-      "postedAt": "2026-12-15T22:42:20.000Z",
-      "summary": "DevSecOps Engineer Application Security Engineer - Outside IR35 Location :London/Remote IR35 :Outside IR35 Duration:3 Months (view to be extended) Rate: Competitve The role We are supporting an established fintech to bring in two hands-on application securiyt engineers to help cl",
-      "durationMonths": 3,
-      "durationEvidence": "3 months",
+      "postedAt": "2026-12-14T08:53:09.000Z",
+      "summary": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Für unseren Kunden besetzen wir auf freiberuflicher Basis einen Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Start: Feb 27 Dauer: 30 Personentage (ca 1,5 - 2 Monate) Auslastung: 100 % Einsatzor",
+      "durationMonths": 2,
+      "durationEvidence": "2 monate",
       "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "primaryNonActionableReason": "Initial term 2 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Node.js",
+        "Angular",
         "TypeScript"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "node.js",
+          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -1253,6 +1435,55 @@
         "hybridRemote": true
       },
       "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087368",
+      "title": "Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job)",
+      "company": "Orange Business Digital Switzerland",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/professional-applikations-entwickler-in-full-stack-konzernsicherheit-business-job",
+      "city": "Bern",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-16T12:39:59.000Z",
+      "summary": "Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job) Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job) Einsatz Zeitraum: 01.02.2027 - 31.07.2027 • Pensum: 80% • Arbeitsort: Bern Bollwerk (1 Tag pro Woche) übrige",
+      "durationMonths": 5,
+      "durationEvidence": "date range: 01.02.2027 → 31.07.2027",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 5 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "unknown"
     },
     {
       "id": "freelancermap-3087038",
