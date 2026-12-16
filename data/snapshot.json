@@ -108,6 +108,100 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-flexq-contract-full-stack-engineer-electron-typescript",
+      "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+      "company": "FlexQ",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "applyUrl": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T01:14:04.000Z",
+      "summary": "Contract Full-Stack Engineer (Electron, TypeScript) We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints ",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087070",
+      "title": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC",
+      "company": "Scope AT Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/tech-assurance-lead-java-spring-boot-angular-typescript-postgresql-pl-sql-flyway-active-sc",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T17:30:27.000Z",
+      "summary": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC | UK Government Remote | Contract | Outside A major UK public sector organisat",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3086851",
       "title": "Full Stack Developer (TypeScript, React, Next.js & AWS)",
       "company": "ComTech Europe Limited",
@@ -234,50 +328,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086100",
-      "title": "Senior Fullstack Developer (Angular/.NET) (m/w/d)",
-      "company": "Peak One GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-developer-angular-net-m-w-d",
-      "city": "erlangen",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-14T10:37:14.000Z",
-      "summary": "Senior Fullstack Developer (Angular/.NET) (m/w/d) - Start Date: February 15, 2027 - Duration: Until September 30, 2028, with an option to extend until September 30, 2029 - Workload: Full-time, 37–40 hours per week - Location: near Nürnberg, Germany - Remote Work: Primarily remote",
-      "durationMonths": 30,
-      "durationEvidence": "30 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -1025,94 +1075,9 @@
         "hybridRemote": false
       },
       "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3074771",
-      "title": "N8n & TypeScript Developer",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/n8n-und-typescript-developer",
-      "city": "berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-17T23:58:56.000Z",
-      "summary": "N8n & TypeScript Developer A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new platform for customers, con",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
     }
   ],
   "relevantRestricted": [
-    {
-      "id": "freelancermap-3086353",
-      "title": "(Senior) Fullstack Developer – Agentic AI (TypeScript / Angular) (m/w/d)",
-      "company": "freelance.de GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-developer-agentic-ai-typescript-angular-m-w-d",
-      "city": "Offenburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-14T15:00:04.000Z",
-      "summary": "(Senior) Fullstack Developer – Agentic AI (TypeScript / Angular) (m/w/d) Für unseren Kunden suchen wir einen erfahrenen freiberuflichen Fullstack Developer mit Schwerpunkt TypeScript und Erfahrung in der Entwicklung agentenbasierter KI-Systeme. Ziel des Projekts ist die Entwicklu",
-      "durationMonths": 3,
-      "durationEvidence": "3 monate",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
     {
       "id": "freelancermap-3086824",
       "title": "Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends",
@@ -1202,6 +1167,50 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3087154",
+      "title": "DevSecOps Engineer",
+      "company": "La Fosse Associates Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/devsecops-engineer-3087154",
+      "city": "London",
+      "country": "United Kingdom",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T22:42:20.000Z",
+      "summary": "DevSecOps Engineer Application Security Engineer - Outside IR35 Location :London/Remote IR35 :Outside IR35 Duration:3 Months (view to be extended) Rate: Competitve The role We are supporting an established fintech to bring in two hands-on application securiyt engineers to help cl",
+      "durationMonths": 3,
+      "durationEvidence": "3 months",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3086272",
       "title": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696",
       "company": "mund consulting AG",
@@ -1220,6 +1229,55 @@
       "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
       "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087038",
+      "title": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten",
+      "company": "nemensis AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-datenplattform-m-w-d-unternehmen-mit-sozialversicherungspflichtig-beschaeftigten",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T16:32:22.000Z",
+      "summary": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten Für unseren Kunden suchen wir einen „Senior DevOps Engineer mit Schwerpunkt Datenplattform“ (m/w/d) WICHTIG: Eine Beauftragung ist ausschließlich über Unternehmen möglich, die sozi",
+      "durationMonths": 4,
+      "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
       "matchedSkills": [
         "Angular",
         "TypeScript"
