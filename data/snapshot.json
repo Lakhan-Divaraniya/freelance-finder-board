@@ -504,6 +504,43 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3086648",
+      "title": "Full-Stack Developer (Java/.NET & React/Angular)",
+      "company": "ACP doIT GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-java-net-und-react-angular",
+      "city": "Vienna",
+      "country": "Austria",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T08:39:53.000Z",
+      "summary": "Full-Stack Developer (Java/.NET & React/Angular) Project Overview Vienna (Hybrid) | 3 days/week | Until 31 December 2027 Our client is looking for an experienced Full-Stack Developer to support the modernisation of applications within its Investment team. The main goal is to impr",
+      "durationMonths": 10,
+      "durationEvidence": "10 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3086360",
       "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
       "company": "Michael Page Contracting GmbH",
