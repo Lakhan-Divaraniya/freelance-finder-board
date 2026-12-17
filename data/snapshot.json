@@ -603,55 +603,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3086360",
-      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
-      "company": "Michael Page Contracting GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
-      "city": "Oldenburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-14T15:04:15.000Z",
-      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
-      "durationMonths": 9,
-      "durationEvidence": "9 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-overture-rede-node-js-developer",
       "title": "Node.JS Developer",
       "company": "Overture Rede",
@@ -1138,47 +1089,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3078529",
-      "title": "Developer for integration (Javascript/Typescript)",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/developer-for-integration-javascript-typescript",
-      "city": "berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-25T15:02:45.000Z",
-      "summary": "Developer for integration (Javascript/Typescript) A fast-growing German energy company designs, finances, builds and operates heating plants for property owners. To grow its plant portfolio several times over, partly through acquisitions, it is modernising its systems. A new plat",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-syd-life-ai-junior-software-engineer",
       "title": "Junior Software Engineer",
       "company": "Syd Life AI",
@@ -1416,6 +1326,99 @@
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "explicit residency/permit restriction detected",
       "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "jobicy-169664",
+      "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+      "company": "Logz.io",
+      "portal": "Jobicy",
+      "portalUrl": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
+      "city": "Poland",
+      "country": "Poland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-17T13:59:43.000Z",
+      "summary": "Full-Stack Engineer (Mid-Level): Product Application Team About Logz.io At Logz.io, we’re redefining observability for the age of AI. Trusted by 1,000+ customers worldwide, our platform helps engineering teams monitor, troubleshoot, and secure complex cloud environments. Now, wit",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Applicant location restricted",
+      "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Poland"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "contract"
+    },
+    {
+      "id": "freelancermap-3088038",
+      "title": "DevOps Engineer (Senior)",
+      "company": "Akkodis Germany Tech Freelance GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-senior-3088038",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-17T13:38:10.000Z",
+      "summary": "DevOps Engineer (Senior) Für ein spannendes IT-Projekt im Umfeld einer datengetriebenen Analyseplattform suchen wir einen erfahrenen DevOps Engineer (m/w/d) mit fundierten Kenntnissen in AWS-Cloud-Infrastrukturen, Infrastructure as Code und CI/CD. Start: 01.03.2027 Ende: 30.06.20",
+      "durationMonths": 4,
+      "durationEvidence": "4 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
       "eligibilityRestrictions": [
         {
           "code": "language_german",
