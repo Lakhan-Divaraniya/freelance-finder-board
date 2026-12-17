@@ -1,5 +1,48 @@
 {
-  "actionableConfirmed": [],
+  "actionableConfirmed": [
+    {
+      "id": "freelancermap-3087818",
+      "title": "Backend Entwickler (m/wd) (TypeScript/Azure)",
+      "company": "Device Insight GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/backend-entwickler-m-wd-typescript-azure",
+      "city": "München",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-17T10:02:45.000Z",
+      "summary": "Backend Entwickler (m/wd) (TypeScript/Azure) About the team: We are a team of two full-stack developers building a next-generation remote service platform for industrial machines deployed worldwide. Since this is a complete rewrite of an existing solution, you’ll be working on a ",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "actionableConfirmed",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    }
+  ],
   "relevantNeedsVerification": [
     {
       "id": "himalayas-alignerr-frontend-typescript-engineer",
@@ -102,6 +145,99 @@
         "permittedApplicantLocations": [
           "India"
         ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087836",
+      "title": "Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript ",
+      "company": "Amoria Bond GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-engineer-m-w-d-headless-cms-migration-contentful-next-js-typescript",
+      "city": "Remote",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-17T10:31:09.000Z",
+      "summary": "Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript Im Rahmen der Modernisierung einer komplexen Webplattform suchen wir einen erfahrenen Seni",
+      "durationMonths": 6,
+      "durationEvidence": "6 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087835",
+      "title": "UX Designer Angular & Figma (m/w/d)",
+      "company": "Westhouse Consulting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/ux-designer-angular-und-figma-m-w-d",
+      "city": "100% Remote",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-17T10:28:29.000Z",
+      "summary": "UX Designer Angular & Figma (m/w/d) Westhouse ist eines der führenden Recruitment-Unternehmen für die Vermittlung hochqualifizierter Fachexperten aus dem gesamten IT-Lifecycle- und Engineering-Bereich. Für unseren Kunden suchen wir aktuell eine/n UX Designer Angular & Figma (m/w/",
+      "durationMonths": 11,
+      "durationEvidence": "11 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
       },
@@ -230,43 +366,6 @@
         },
         {
           "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087471",
-      "title": "UX / UI Designer (m/w/d) mit Angular und Figma -Kenntnissen",
-      "company": "Randstad Professional GmbH (vorm. GULP)",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/ux-ui-designer-m-w-d-mit-angular-und-figma-kenntnissen",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-16T14:06:10.000Z",
-      "summary": "UX / UI Designer (m/w/d) mit Angular und Figma -Kenntnissen Für dieses Projekt werden ausschließlich Bewerbungen von angestellten Mitarbeiter*innen (von Systemhäusern, IT - Dienstleistern, etc. ) akzeptiert. Freiberufler*innen und Eine-Person-GmbH /UG können beim Kunden leider ni",
-      "durationMonths": 11,
-      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -491,43 +590,6 @@
         },
         {
           "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086648",
-      "title": "Full-Stack Developer (Java/.NET & React/Angular)",
-      "company": "ACP doIT GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-java-net-und-react-angular",
-      "city": "Vienna",
-      "country": "Austria",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-15T08:39:53.000Z",
-      "summary": "Full-Stack Developer (Java/.NET & React/Angular) Project Overview Vienna (Hybrid) | 3 days/week | Until 31 December 2027 Our client is looking for an experienced Full-Stack Developer to support the modernisation of applications within its Investment team. The main goal is to impr",
-      "durationMonths": 10,
-      "durationEvidence": "10 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -1386,94 +1448,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3086006",
-      "title": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem",
-      "company": "AMPLEE GmbH & Co. KG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fullstack-entwickler-go-typescript-m-w-d-pos-kassensystem",
-      "city": "Wolfsburg",
-      "country": "Germany",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-14T08:53:09.000Z",
-      "summary": "Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Für unseren Kunden besetzen wir auf freiberuflicher Basis einen Fullstack-Entwickler Go / TypeScript (m/w/d) – POS / Kassensystem Start: Feb 27 Dauer: 30 Personentage (ca 1,5 - 2 Monate) Auslastung: 100 % Einsatzor",
-      "durationMonths": 2,
-      "durationEvidence": "2 monate",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 2 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086272",
-      "title": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696",
-      "company": "mund consulting AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-aws-cdk-gitlab-ci-cd-docker-m-w-d-95-prozent-remote-id03696",
-      "city": "Frankfurt Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-14T13:42:06.000Z",
-      "summary": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696 DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote Für ein Projekt im Transport und Logistik suchen wir einen DevOps Engineer (m/w/d) mit Erfahrung in AWS CDK, GitLab CI/CD und Docker. Proj",
-      "durationMonths": 4,
-      "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3087368",
       "title": "Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job)",
       "company": "Orange Business Digital Switzerland",
@@ -1804,34 +1778,45 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3075535",
-      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
-      "company": "Xcellent Talents XP GmbH",
+      "id": "freelancermap-3087901",
+      "title": "Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung",
+      "company": "QualiStack GmbH",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
-      "city": "Nürnberg",
+      "portalUrl": "https://www.freelancermap.com/project/lead-entwickler-webtechnologien-m-w-d-ipv6-migration-netzautomatisierung",
+      "city": "remote, Nürnberg",
       "country": "Germany",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-11-19T09:37:10.000Z",
-      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
+      "postedAt": "2026-12-17T11:50:01.000Z",
+      "summary": "Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung Für eine große Bundesbehörde mit Sitz in Nürnberg suchen wir einen erfahrenen Lead-Entwickler Webtechnologien. Der Kunde stellt seine zentrale Netzinfrastruktur und seine technischen Services im Rahmen d",
       "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
+      "durationEvidence": "date range: 11.01.2027 → 31.12.2027",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
       "eligibilityRestrictions": [
         {
           "code": "security_clearance_sue2",
           "label": "Security clearance (SÜ2) required or readiness required"
+        },
+        {
+          "code": "language_german",
+          "label": "German project language required"
         }
       ],
       "matchedSkills": [
-        "Node.js"
+        "Angular",
+        "TypeScript"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "node.js",
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
           "inTitle": false,
           "inDescription": false,
           "source": null
