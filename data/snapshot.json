@@ -151,20 +151,57 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3088454",
-      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI",
-      "company": "Wavestone Germany AG",
+      "id": "freelancermap-3088679",
+      "title": "Senior Front-End Developer",
+      "company": "William Alexander Recruitment Ltd",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai",
+      "portalUrl": "https://www.freelancermap.com/project/senior-front-end-developer-3088679",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-18T18:42:31.000Z",
+      "summary": "Senior Front-End Developer Senior Front End Developer | React | Power Platform | Code Apps Stellarmann are looking for a Senior Front End Developer with Microsoft Power Platform experience to support a major transformation programme at a global professional services company. The ",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088515",
+      "title": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI",
+      "company": "PROSTAFF Schweiz GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai",
       "city": "Zürich",
       "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
+      "remote": false,
+      "remoteJob": false,
       "hybridRemote": true,
-      "postedAt": "2026-12-18T12:45:02.000Z",
-      "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
+      "postedAt": "2026-12-18T14:14:08.000Z",
+      "summary": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI Aufgaben: Für unseren Kunden aus der Bankenbranche suchen wir einen erfahrenen Fullstack Engineer für die Weiterentwicklung eines bankweiten, internen KI-Chatbots. Weiterentwicklung des LLM-Chatbots mit Java, Spring Boot, ",
       "durationMonths": 11,
-      "durationEvidence": "11 months (board field)",
+      "durationEvidence": "11 monate",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -195,28 +232,35 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3088385",
-      "title": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
-      "company": "Scope AT Limited",
+      "id": "freelancermap-3088454",
+      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI",
+      "company": "Wavestone Germany AG",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-front-office-ui-developer-react-typescript-rxjs-electronic-trading",
-      "city": "London",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-18T11:21:15.000Z",
-      "summary": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Senior Front Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Location: London (City/1 day per week) Type: Contract (Q1 2027 Start) A leading Tier-1 global investment bank is hiring a Se",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
+      "postedAt": "2026-12-18T12:45:02.000Z",
+      "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
+      "durationMonths": 11,
+      "durationEvidence": "11 months (board field)",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
+        "Angular",
         "TypeScript"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
         {
           "skill": "typescript",
           "inTitle": false,
@@ -348,48 +392,6 @@
           "label": "German project language required"
         }
       ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087508",
-      "title": "E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d)",
-      "company": "SPS Consulting & Services GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/e422de-ab-ux-usability-designer-angular-und-figma-m-w-d",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-16T14:48:10.000Z",
-      "summary": "E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) Stunden pro Woche • unbefristet • Frühester Beginn ab ***** E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) Projektstart: Februar 2027 Projektende: Dez",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
       "matchedSkills": [
         "Angular",
         "TypeScript"
@@ -715,55 +717,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3084086",
-      "title": "TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027",
-      "company": "One Day Ahead GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/typescript-node-js-developer-mit-react-aws-cloud-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-08T15:25:43.000Z",
-      "summary": "TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027 Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren TypeScript/Node.js Developer mit React/AWS-Cloud-Erfahrung (m/w/d) für ein 100% Remote Pro",
-      "durationMonths": 12,
-      "durationEvidence": "12 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-inv-swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
       "title": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project",
       "company": "Invisible Technologies",
@@ -1041,17 +994,53 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3080558",
+      "id": "himalayas-rise-data-labs-ai-training-specialist-python-typescript-engineer",
+      "title": "AI Training Specialist - Python/Typescript Engineer",
+      "company": "Rise Data Labs",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T14:01:35.000Z",
+      "summary": "AI Training Specialist - Python/Typescript Engineer About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI co",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3078656",
       "title": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!",
       "company": "One Day Ahead GmbH",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027-3080558",
+      "portalUrl": "https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027",
       "city": "Frankfurt am Main",
       "country": "Germany",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-11-30T17:11:20.000Z",
+      "postedAt": "2026-11-25T16:56:38.000Z",
       "summary": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Node.js/React Developer mit TypeScript/AWS-Serverless-Erfahrung (m/w/d) für ein 100% Remote Pr",
       "durationMonths": 12,
       "durationEvidence": "12 monate",
@@ -1075,42 +1064,6 @@
           "inDescription": false,
           "source": null
         },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-rise-data-labs-ai-training-specialist-python-typescript-engineer",
-      "title": "AI Training Specialist - Python/Typescript Engineer",
-      "company": "Rise Data Labs",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api",
-      "city": "Remote",
-      "country": "Remote",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-30T14:01:35.000Z",
-      "summary": "AI Training Specialist - Python/Typescript Engineer About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI co",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
         {
           "skill": "typescript",
           "inTitle": false,
@@ -1302,6 +1255,48 @@
   ],
   "relevantRestricted": [
     {
+      "id": "freelancermap-3088551",
+      "title": "Applikationsentwickler - Java, Angular & GenAI",
+      "company": "RM Group",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/applikationsentwickler-java-angular-und-genai",
+      "city": "Switzerland",
+      "country": "Switzerland",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-18T14:51:13.000Z",
+      "summary": "Applikationsentwickler - Java, Angular & GenAI Applikationsentwickler - Java, Angular & GenAI Position bei unserem Kunden im Bankenumfeld zu besetzen. Ihre Aufgaben: Weiterentwicklung und Wartung eines bankinternen LLM-Chatbots im Backend (Java, Spring Boot, PostgreSQL) und Front",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "explicit residency/permit restriction detected",
+      "trustGateCode": "location_restricted",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3086824",
       "title": "Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends",
       "company": "ElevateX GmbH",
@@ -1391,6 +1386,50 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088599",
+      "title": "(Senior) Frontend Developer – Angular / UX / AI (m/w/d)",
+      "company": "freelance.de GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-frontend-developer-angular-ux-ai-m-w-d",
+      "city": "München",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-18T16:24:43.000Z",
+      "summary": "(Senior) Frontend Developer – Angular / UX / AI (m/w/d) Für unseren Kunden suchen wir einen erfahrenen freiberuflichen Frontend Developer mit Schwerpunkt Angular sowie einem ausgeprägten Verständnis für Usability und User Experience (UX). Ziel des Projekts ist die Entwicklung und",
+      "durationMonths": 3,
+      "durationEvidence": "3 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -1691,58 +1730,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087901",
-      "title": "Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung",
-      "company": "QualiStack GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/lead-entwickler-webtechnologien-m-w-d-ipv6-migration-netzautomatisierung",
-      "city": "remote, Nürnberg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-17T11:50:01.000Z",
-      "summary": "Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung Für eine große Bundesbehörde mit Sitz in Nürnberg suchen wir einen erfahrenen Lead-Entwickler Webtechnologien. Der Kunde stellt seine zentrale Netzinfrastruktur und seine technischen Services im Rahmen d",
-      "durationMonths": 12,
-      "durationEvidence": "date range: 11.01.2027 → 31.12.2027",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        },
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     }
