@@ -151,6 +151,87 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3088454",
+      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI",
+      "company": "Wavestone Germany AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-18T12:45:02.000Z",
+      "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
+      "durationMonths": 11,
+      "durationEvidence": "11 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088385",
+      "title": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
+      "company": "Scope AT Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-front-office-ui-developer-react-typescript-rxjs-electronic-trading",
+      "city": "London",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-18T11:21:15.000Z",
+      "summary": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Senior Front Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Location: London (City/1 day per week) Type: Contract (Q1 2027 Start) A leading Tier-1 global investment bank is hiring a Se",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3087836",
       "title": "Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript ",
       "company": "Amoria Bond GmbH",
@@ -305,50 +386,6 @@
       "hybridRemote": false,
       "postedAt": "2026-12-16T14:48:10.000Z",
       "summary": "E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) Stunden pro Woche • unbefristet • Frühester Beginn ab ***** E422DE-AB: UX/Usability Designer (Angular & Figma) (m/w/d) Projektstart: Februar 2027 Projektende: Dez",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087502",
-      "title": "UX Beratung (Angular, Figma, TypeScript) (m/w/d) remote ID03673",
-      "company": "mund consulting AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/ux-beratung-angular-figma-typescript-m-w-d-remote-id03673",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-16T14:44:05.000Z",
-      "summary": "UX Beratung (Angular, Figma, TypeScript) (m/w/d) remote ID03673 UX Beratung (Angular, Figma, TypeScript) (m/w/d) 100% remote ID03673 Für ein Projekt suchen wir einen UX Beratung (m/w/d) mit Erfahrung in Angular, Figma und TypeScript. Projektinformationen Start: 01.02.2027 Laufzei",
-      "durationMonths": 11,
-      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -1449,55 +1486,6 @@
         "hybridRemote": true
       },
       "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087368",
-      "title": "Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job)",
-      "company": "Orange Business Digital Switzerland",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/professional-applikations-entwickler-in-full-stack-konzernsicherheit-business-job",
-      "city": "Bern",
-      "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-16T12:39:59.000Z",
-      "summary": "Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job) Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job) Einsatz Zeitraum: 01.02.2027 - 31.07.2027 • Pensum: 80% • Arbeitsort: Bern Bollwerk (1 Tag pro Woche) übrige",
-      "durationMonths": 5,
-      "durationEvidence": "date range: 01.02.2027 → 31.07.2027",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 5 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "unknown"
     },
     {
       "id": "freelancermap-3087038",
