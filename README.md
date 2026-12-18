@@ -2,12 +2,12 @@
 
 Browse Angular, Node.js and TypeScript freelance projects across Europe and India. Check whether each listing allows B2B work from India for six months or longer.
 
-[![Confirmed: 1](https://img.shields.io/badge/Confirmed-1-16815D?style=flat)](#confirmed) [![Needs verification: 27](https://img.shields.io/badge/Needs%20verification-27-A55B09?style=flat)](#needs-verification) [![Not eligible: 13](https://img.shields.io/badge/Not%20eligible-13-656D76?style=flat)](#not-eligible)
+[![Confirmed: 1](https://img.shields.io/badge/Confirmed-1-16815D?style=flat)](#confirmed) [![Needs verification: 27](https://img.shields.io/badge/Needs%20verification-27-A55B09?style=flat)](#needs-verification) [![Not eligible: 11](https://img.shields.io/badge/Not%20eligible-11-656D76?style=flat)](#not-eligible)
 
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 18 Dec 2026, 03:36 IST · Scans every six hours</sub>
+<sub>Updated 18 Dec 2026, 10:54 IST · Scans every six hours</sub>
 
 <a name="browse-by-skill"></a>
 
@@ -16,7 +16,7 @@ Europe listings + India-market remote contracts · Working from India · Remote 
 Expand a skill to jump to matching projects. A project can match several skills.
 
 <details>
-<summary><strong>TypeScript</strong> · 36 listings</summary>
+<summary><strong>TypeScript</strong> · 34 listings</summary>
 
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
@@ -48,12 +48,10 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [DevOps Engineer (Senior)](#job-not-eligible-4) · Akkodis Germany Tech Freelance GmbH · Not eligible
 - [Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job)](#job-not-eligible-5) · Orange Business Digital Switzerland · Not eligible
 - [DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten](#job-not-eligible-6) · nemensis AG · Not eligible
-- [Senior GTM Engineer](#job-not-eligible-7) · PubNub · Not eligible
-- [Developer Advocate, Blocks.ai](#job-not-eligible-8) · PubNub · Not eligible
-- [Senior AI Engineer (m/w/d)](#job-not-eligible-9) · Randstad Professional GmbH (vorm. GULP) · Not eligible
-- [AI Developer - Fully Remote &#124; Up to $140/hr](#job-not-eligible-10) · Mercor · Not eligible
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](#job-not-eligible-11) · Welo Global · Not eligible
-- [Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung](#job-not-eligible-13) · QualiStack GmbH · Not eligible
+- [Senior AI Engineer (m/w/d)](#job-not-eligible-7) · Randstad Professional GmbH (vorm. GULP) · Not eligible
+- [AI Developer - Fully Remote &#124; Up to $140/hr](#job-not-eligible-8) · Mercor · Not eligible
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](#job-not-eligible-9) · Welo Global · Not eligible
+- [Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung](#job-not-eligible-11) · QualiStack GmbH · Not eligible
 
 </details>
 
@@ -80,8 +78,8 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [DevOps Engineer (Senior)](#job-not-eligible-4) · Akkodis Germany Tech Freelance GmbH · Not eligible
 - [Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job)](#job-not-eligible-5) · Orange Business Digital Switzerland · Not eligible
 - [DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten](#job-not-eligible-6) · nemensis AG · Not eligible
-- [UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689](#job-not-eligible-12) · mund consulting AG · Not eligible
-- [Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung](#job-not-eligible-13) · QualiStack GmbH · Not eligible
+- [UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689](#job-not-eligible-10) · mund consulting AG · Not eligible
+- [Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung](#job-not-eligible-11) · QualiStack GmbH · Not eligible
 
 </details>
 
@@ -165,13 +163,11 @@ These listings have a known conflict with the search criteria. The final column 
 | <a name="job-not-eligible-4"></a>[DevOps Engineer (Senior)](https://www.freelancermap.com/project/devops-engineer-senior-3088038)<br><sub>Akkodis Germany Tech Freelance GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Hybrid / onsite component · 4 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Initial term 4 months is below the 6+ month filter<br>German project language required |
 | <a name="job-not-eligible-5"></a>[Professional Applikations-Entwickler:in / Full-Stack Konzernsicherheit (Business Job)](https://www.freelancermap.com/project/professional-applikations-entwickler-in-full-stack-konzernsicherheit-business-job)<br><sub>Orange Business Digital Switzerland · Freelancermap</sub> | Bern, Switzerland<br>Hybrid / onsite component · 5 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Initial term 5 months is below the 6+ month filter<br>German project language required |
 | <a name="job-not-eligible-6"></a>[DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten](https://www.freelancermap.com/project/devops-engineer-datenplattform-m-w-d-unternehmen-mit-sozialversicherungspflichtig-beschaeftigten)<br><sub>nemensis AG · Freelancermap</sub> | Frankfurt am Main, Germany<br>Hybrid / onsite component · 4 months | Angular, TypeScript<br><sub>15 Dec 2026</sub> | Initial term 4 months is below the 6+ month filter<br>German project language required |
-| <a name="job-not-eligible-7"></a>[Senior GTM Engineer](https://jobicy.com/jobs/161067-senior-gtm-engineer)<br><sub>PubNub · Jobicy</sub> | Poland, Poland<br>Remote · Term unstated | TypeScript<br><sub>11 Dec 2026</sub> | Applicant location restricted |
-| <a name="job-not-eligible-8"></a>[Developer Advocate, Blocks.ai](https://jobicy.com/jobs/160992-developer-advocate-blocks-ai)<br><sub>PubNub · Jobicy</sub> | Poland, Poland<br>Remote · Term unstated | TypeScript<br><sub>11 Dec 2026</sub> | Applicant location restricted |
-| <a name="job-not-eligible-9"></a>[Senior AI Engineer (m/w/d)](https://www.freelancermap.com/project/senior-ai-engineer-m-w-d-3082679)<br><sub>Randstad Professional GmbH (vorm. GULP) · Freelancermap</sub> | London, United Kingdom<br>Remote · 3 months | TypeScript<br><sub>04 Dec 2026</sub> | Initial term 3 months is below the 6+ month filter |
-| <a name="job-not-eligible-10"></a>[AI Developer - Fully Remote &#124; Up to $140/hr](https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr)<br><sub>Mercor · Himalayas</sub> · [Apply](https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api) | Albania, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d&#x27;Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People&#x27;s Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam<br>Remote · 1 months | TypeScript<br><sub>30 Nov 2026</sub> | Initial term 1 months is below the 6+ month filter |
-| <a name="job-not-eligible-11"></a>[Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://jobicy.com/jobs/162115-project-sceptrum-multilingual-ai-coding-evaluation-specialist-dutch)<br><sub>Welo Global · Jobicy</sub> | Netherlands, Netherlands<br>Remote · Term unstated | TypeScript<br><sub>15 Dec 2026</sub> | Applicant location restricted |
-| <a name="job-not-eligible-12"></a>[UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689](https://www.freelancermap.com/project/ux-ui-designer-figma-sketch-angular-material-m-w-d-id03689)<br><sub>mund consulting AG · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 4 months | Angular<br><sub>15 Dec 2026</sub> | Initial term 4 months is below the 6+ month filter |
-| <a name="job-not-eligible-13"></a>[Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung](https://www.freelancermap.com/project/lead-entwickler-webtechnologien-m-w-d-ipv6-migration-netzautomatisierung)<br><sub>QualiStack GmbH · Freelancermap</sub> | remote, Nürnberg, Germany<br>Hybrid / onsite component · 12 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Security clearance (SÜ2) required or readiness required<br>German project language required |
+| <a name="job-not-eligible-7"></a>[Senior AI Engineer (m/w/d)](https://www.freelancermap.com/project/senior-ai-engineer-m-w-d-3082679)<br><sub>Randstad Professional GmbH (vorm. GULP) · Freelancermap</sub> | London, United Kingdom<br>Remote · 3 months | TypeScript<br><sub>04 Dec 2026</sub> | Initial term 3 months is below the 6+ month filter |
+| <a name="job-not-eligible-8"></a>[AI Developer - Fully Remote &#124; Up to $140/hr](https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr)<br><sub>Mercor · Himalayas</sub> · [Apply](https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api) | Albania, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d&#x27;Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People&#x27;s Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam<br>Remote · 1 months | TypeScript<br><sub>30 Nov 2026</sub> | Initial term 1 months is below the 6+ month filter |
+| <a name="job-not-eligible-9"></a>[Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://jobicy.com/jobs/162115-project-sceptrum-multilingual-ai-coding-evaluation-specialist-dutch)<br><sub>Welo Global · Jobicy</sub> | Netherlands, Netherlands<br>Remote · Term unstated | TypeScript<br><sub>15 Dec 2026</sub> | Applicant location restricted |
+| <a name="job-not-eligible-10"></a>[UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689](https://www.freelancermap.com/project/ux-ui-designer-figma-sketch-angular-material-m-w-d-id03689)<br><sub>mund consulting AG · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 4 months | Angular<br><sub>15 Dec 2026</sub> | Initial term 4 months is below the 6+ month filter |
+| <a name="job-not-eligible-11"></a>[Lead-Entwickler Webtechnologien (m/w/d) – IPv6-Migration Netzautomatisierung](https://www.freelancermap.com/project/lead-entwickler-webtechnologien-m-w-d-ipv6-migration-netzautomatisierung)<br><sub>QualiStack GmbH · Freelancermap</sub> | remote, Nürnberg, Germany<br>Hybrid / onsite component · 12 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Security clearance (SÜ2) required or readiness required<br>German project language required |
 
 <a name="scan-details"></a>
 
