@@ -2,12 +2,12 @@
 
 Browse Angular, Node.js and TypeScript freelance projects across Europe and India. Check whether each listing allows B2B work from India for six months or longer.
 
-[![Confirmed: 1](https://img.shields.io/badge/Confirmed-1-16815D?style=flat)](#confirmed) [![Needs verification: 27](https://img.shields.io/badge/Needs%20verification-27-A55B09?style=flat)](#needs-verification) [![Not eligible: 11](https://img.shields.io/badge/Not%20eligible-11-656D76?style=flat)](#not-eligible)
+[![Confirmed: 1](https://img.shields.io/badge/Confirmed-1-16815D?style=flat)](#confirmed) [![Needs verification: 26](https://img.shields.io/badge/Needs%20verification-26-A55B09?style=flat)](#needs-verification) [![Not eligible: 11](https://img.shields.io/badge/Not%20eligible-11-656D76?style=flat)](#not-eligible)
 
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 19 Dec 2026, 10:44 IST · Scans every six hours</sub>
+<sub>Updated 19 Dec 2026, 17:39 IST · Scans every six hours</sub>
 
 <a name="browse-by-skill"></a>
 
@@ -20,14 +20,15 @@ Expand a skill to jump to matching projects. A project can match several skills.
 
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
-- [Senior Front-End Developer](#job-needs-verification-3) · William Alexander Recruitment Ltd · Needs verification
-- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-4) · PROSTAFF Schweiz GmbH · Needs verification
-- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-5) · Wavestone Germany AG · Needs verification
-- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-6) · Amoria Bond GmbH · Needs verification
-- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-7) · Westhouse Consulting GmbH · Needs verification
-- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-8) · One Day Ahead GmbH · Needs verification
-- [Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)](#job-needs-verification-9) · Wavestone Germany AG · Needs verification
-- [Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen](#job-needs-verification-10) · AWESOME! Software GmbH · Needs verification
+- [Java Fullstack Entwickler Personenregister (m/w/d)](#job-needs-verification-3) · ITech Consult AG · Needs verification
+- [Senior Front-End Developer](#job-needs-verification-4) · William Alexander Recruitment Ltd · Needs verification
+- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-5) · PROSTAFF Schweiz GmbH · Needs verification
+- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-6) · Wavestone Germany AG · Needs verification
+- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-7) · Amoria Bond GmbH · Needs verification
+- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-8) · Westhouse Consulting GmbH · Needs verification
+- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-9) · One Day Ahead GmbH · Needs verification
+- [Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)](#job-needs-verification-10) · Wavestone Germany AG · Needs verification
+- [Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen](#job-needs-verification-11) · AWESOME! Software GmbH · Needs verification
 - [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-12) · FlexQ · Needs verification
 - [Full Stack Developer (TypeScript, React, Next.js &amp; AWS)](#job-needs-verification-13) · ComTech Europe Limited · Needs verification
 - [Front-End Developer (React / TypeScript)](#job-needs-verification-15) · Amass Technology · Needs verification
@@ -35,13 +36,12 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
 - [Full Stack Engineer (Node.js and React)](#job-needs-verification-19) · SME Careers · Needs verification
 - [Angular Engineer](#job-needs-verification-20) · SME Careers · Needs verification
-- [Senior Integration Engineer – n8n &amp; TypeScript](#job-needs-verification-21) · Unstated · Needs verification
-- [AI Training Specialist - Python/Typescript Engineer](#job-needs-verification-22) · Rise Data Labs · Needs verification
-- [Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-23) · One Day Ahead GmbH · Needs verification
-- [Junior Software Engineer](#job-needs-verification-24) · Syd Life AI · Needs verification
-- [Front End Engineer - Remote](#job-needs-verification-25) · EventMobi · Needs verification
-- [Senior Front End Engineer - Remote](#job-needs-verification-26) · EventMobi · Needs verification
-- [Fullstack Engineer (Next.js + TypeScript)](#job-needs-verification-27) · DevFixr · Needs verification
+- [AI Training Specialist - Python/Typescript Engineer](#job-needs-verification-21) · Rise Data Labs · Needs verification
+- [Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-22) · One Day Ahead GmbH · Needs verification
+- [Junior Software Engineer](#job-needs-verification-23) · Syd Life AI · Needs verification
+- [Front End Engineer - Remote](#job-needs-verification-24) · EventMobi · Needs verification
+- [Senior Front End Engineer - Remote](#job-needs-verification-25) · EventMobi · Needs verification
+- [Fullstack Engineer (Next.js + TypeScript)](#job-needs-verification-26) · DevFixr · Needs verification
 - [Applikationsentwickler - Java, Angular &amp; GenAI](#job-not-eligible-1) · RM Group · Not eligible
 - [Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends](#job-not-eligible-2) · ElevateX GmbH · Not eligible
 - [Full-Stack Entwickler (Angular und PHP) - 80%](#job-not-eligible-3) · RM Group · Not eligible
@@ -61,18 +61,18 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
 - [Sr. NodeJS Developer with 6+ Years](#job-needs-verification-2) · PradeepIT Consulting Services Pvt Ltd · Needs verification
-- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-4) · PROSTAFF Schweiz GmbH · Needs verification
-- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-5) · Wavestone Germany AG · Needs verification
-- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-7) · Westhouse Consulting GmbH · Needs verification
-- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-8) · One Day Ahead GmbH · Needs verification
-- [Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)](#job-needs-verification-9) · Wavestone Germany AG · Needs verification
-- [Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen](#job-needs-verification-10) · AWESOME! Software GmbH · Needs verification
-- [26371 - Fullstack Developer (Angular / PHP)](#job-needs-verification-11) · PROSTAFF Schweiz GmbH · Needs verification
+- [Java Fullstack Entwickler Personenregister (m/w/d)](#job-needs-verification-3) · ITech Consult AG · Needs verification
+- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-5) · PROSTAFF Schweiz GmbH · Needs verification
+- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-6) · Wavestone Germany AG · Needs verification
+- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-8) · Westhouse Consulting GmbH · Needs verification
+- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-9) · One Day Ahead GmbH · Needs verification
+- [Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)](#job-needs-verification-10) · Wavestone Germany AG · Needs verification
+- [Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen](#job-needs-verification-11) · AWESOME! Software GmbH · Needs verification
 - [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-12) · FlexQ · Needs verification
 - [Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504](#job-needs-verification-17) · GECO Deutschland GmbH · Needs verification
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
 - [Angular Engineer](#job-needs-verification-20) · SME Careers · Needs verification
-- [Front End Engineer - Remote](#job-needs-verification-25) · EventMobi · Needs verification
+- [Front End Engineer - Remote](#job-needs-verification-24) · EventMobi · Needs verification
 - [Applikationsentwickler - Java, Angular &amp; GenAI](#job-not-eligible-1) · RM Group · Not eligible
 - [Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends](#job-not-eligible-2) · ElevateX GmbH · Not eligible
 - [Full-Stack Entwickler (Angular und PHP) - 80%](#job-not-eligible-3) · RM Group · Not eligible
@@ -84,20 +84,19 @@ Expand a skill to jump to matching projects. A project can match several skills.
 </details>
 
 <details>
-<summary><strong>Node.js</strong> · 13 listings</summary>
+<summary><strong>Node.js</strong> · 12 listings</summary>
 
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
 - [Sr. NodeJS Developer with 6+ Years](#job-needs-verification-2) · PradeepIT Consulting Services Pvt Ltd · Needs verification
-- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-6) · Amoria Bond GmbH · Needs verification
+- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-7) · Amoria Bond GmbH · Needs verification
 - [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-12) · FlexQ · Needs verification
 - [Full Stack Developer (TypeScript, React, Next.js &amp; AWS)](#job-needs-verification-13) · ComTech Europe Limited · Needs verification
 - [Node.JS Developer](#job-needs-verification-14) · Overture Rede · Needs verification
 - [Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504](#job-needs-verification-17) · GECO Deutschland GmbH · Needs verification
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
 - [Full Stack Engineer (Node.js and React)](#job-needs-verification-19) · SME Careers · Needs verification
-- [Senior Integration Engineer – n8n &amp; TypeScript](#job-needs-verification-21) · Unstated · Needs verification
-- [Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-23) · One Day Ahead GmbH · Needs verification
-- [Junior Software Engineer](#job-needs-verification-24) · Syd Life AI · Needs verification
+- [Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-22) · One Day Ahead GmbH · Needs verification
+- [Junior Software Engineer](#job-needs-verification-23) · Syd Life AI · Needs verification
 - [Full-Stack Engineer (Mid-Level): Product Application Team](#job-not-eligible-5) · Logz.io · Not eligible
 
 </details>
@@ -122,15 +121,15 @@ These leads have missing or unclear evidence. Open a project title for the origi
 | --- | --- | --- | --- |
 | <a name="job-needs-verification-1"></a>[Frontend TypeScript Engineer](https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer)<br><sub>Alignerr · Himalayas</sub> · [Apply](https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api) | Australia, Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>03 Dec 2026</sub> | Ask about duration — confirm initial term ≥ 6 months |
 | <a name="job-needs-verification-2"></a>[Sr. NodeJS Developer with 6+ Years](https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-nodejs-developer-with-6-years)<br><sub>PradeepIT Consulting Services Pvt Ltd · Himalayas</sub> · [Apply](https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-nodejs-developer-with-6-years?utm_source=api) | India, India<br>Remote · 6 months | Angular, Node.js<br><sub>30 Nov 2026</sub> | Engagement needs verification — B2B/freelance project evidence missing |
-| <a name="job-needs-verification-3"></a>[Senior Front-End Developer](https://www.freelancermap.com/project/senior-front-end-developer-3088679)<br><sub>William Alexander Recruitment Ltd · Freelancermap</sub> | Not Specified, United Kingdom<br>Hybrid / onsite component · 6 months | TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-4"></a>[26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai)<br><sub>PROSTAFF Schweiz GmbH · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-5"></a>[Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai)<br><sub>Wavestone Germany AG · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-6"></a>[Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](https://www.freelancermap.com/project/senior-fullstack-engineer-m-w-d-headless-cms-migration-contentful-next-js-typescript)<br><sub>Amoria Bond GmbH · Freelancermap</sub> | Remote, Germany<br>Remote · 6 months | Node.js, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
-| <a name="job-needs-verification-7"></a>[UX Designer Angular &amp; Figma (m/w/d)](https://www.freelancermap.com/project/ux-designer-angular-und-figma-m-w-d)<br><sub>Westhouse Consulting GmbH · Freelancermap</sub> | 100% Remote, Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-8"></a>[Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/angular-developer-mit-figma-azure-devops-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
-| <a name="job-needs-verification-9"></a>[Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)](https://www.freelancermap.com/project/professional-fullstack-entwickler-angular-php-ux-ui-80-prozent)<br><sub>Wavestone Germany AG · Freelancermap</sub> | Bern, Switzerland<br>Hybrid / onsite component · 6 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-10"></a>[Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen](https://www.freelancermap.com/project/projektbeschreibung-ux-designer-m-w-d-mit-angular-kenntnissen)<br><sub>AWESOME! Software GmbH · Freelancermap</sub> | remote, Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-11"></a>[26371 - Fullstack Developer (Angular / PHP)](https://www.freelancermap.com/project/26371-fullstack-developer-angular-php)<br><sub>PROSTAFF Schweiz GmbH · Freelancermap</sub> | bern, Switzerland<br>Hybrid / onsite component · 6 months | Angular<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-3"></a>[Java Fullstack Entwickler Personenregister (m/w/d)](https://www.freelancermap.com/project/java-fullstack-entwickler-personenregister-m-w-d)<br><sub>ITech Consult AG · Freelancermap</sub> | Bern, Switzerland<br>Hybrid / onsite component · Term unstated | Angular, TypeScript<br><sub>19 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-4"></a>[Senior Front-End Developer](https://www.freelancermap.com/project/senior-front-end-developer-3088679)<br><sub>William Alexander Recruitment Ltd · Freelancermap</sub> | Not Specified, United Kingdom<br>Hybrid / onsite component · 6 months | TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-5"></a>[26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai)<br><sub>PROSTAFF Schweiz GmbH · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-6"></a>[Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai)<br><sub>Wavestone Germany AG · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-7"></a>[Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](https://www.freelancermap.com/project/senior-fullstack-engineer-m-w-d-headless-cms-migration-contentful-next-js-typescript)<br><sub>Amoria Bond GmbH · Freelancermap</sub> | Remote, Germany<br>Remote · 6 months | Node.js, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-8"></a>[UX Designer Angular &amp; Figma (m/w/d)](https://www.freelancermap.com/project/ux-designer-angular-und-figma-m-w-d)<br><sub>Westhouse Consulting GmbH · Freelancermap</sub> | 100% Remote, Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-9"></a>[Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/angular-developer-mit-figma-azure-devops-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-10"></a>[Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)](https://www.freelancermap.com/project/professional-fullstack-entwickler-angular-php-ux-ui-80-prozent)<br><sub>Wavestone Germany AG · Freelancermap</sub> | Bern, Switzerland<br>Hybrid / onsite component · 6 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-11"></a>[Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen](https://www.freelancermap.com/project/projektbeschreibung-ux-designer-m-w-d-mit-angular-kenntnissen)<br><sub>AWESOME! Software GmbH · Freelancermap</sub> | remote, Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-12"></a>[Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)<br><sub>FlexQ · Himalayas</sub> · [Apply](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api) | Remote, Remote<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-13"></a>[Full Stack Developer (TypeScript, React, Next.js &amp; AWS)](https://www.freelancermap.com/project/full-stack-developer-typescript-react-next-js-und-aws)<br><sub>ComTech Europe Limited · Freelancermap</sub> | Uusimaa, Finland<br>Hybrid / onsite component · 12 months | Node.js, TypeScript<br><sub>15 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-14"></a>[Node.JS Developer](https://himalayas.app/companies/overture-rede/jobs/node-js-developer)<br><sub>Overture Rede · Himalayas</sub> · [Apply](https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api) | India, India<br>Remote · Term unstated | Node.js<br><sub>12 Dec 2026</sub> | Needs verification |
@@ -140,13 +139,12 @@ These leads have missing or unclear evidence. Open a project title for the origi
 | <a name="job-needs-verification-18"></a>[TypeScript Engineer](https://himalayas.app/companies/sme-careers/jobs/typescript-engineer)<br><sub>SME Careers · Himalayas</sub> · [Apply](https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api) | Bangladesh, Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>03 Dec 2026</sub> | Needs verification |
 | <a name="job-needs-verification-19"></a>[Full Stack Engineer (Node.js and React)](https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react)<br><sub>SME Careers · Himalayas</sub> · [Apply](https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api) | Germany, Germany, India, United States<br>Remote · Term unstated | Node.js, TypeScript<br><sub>03 Dec 2026</sub> | Needs verification |
 | <a name="job-needs-verification-20"></a>[Angular Engineer](https://himalayas.app/companies/sme-careers/jobs/angular-engineer)<br><sub>SME Careers · Himalayas</sub> · [Apply](https://himalayas.app/companies/sme-careers/jobs/angular-engineer?utm_source=api) | Germany, Germany, India, United States<br>Remote · Term unstated | Angular, TypeScript<br><sub>03 Dec 2026</sub> | Needs verification |
-| <a name="job-needs-verification-21"></a>[Senior Integration Engineer – n8n &amp; TypeScript](https://www.freelancermap.com/project/senior-integration-engineer-n8n-und-typescript)<br><sub>Unstated · Freelancermap</sub> | Berlin, Germany<br>Remote · Term unstated | Node.js, TypeScript<br><sub>01 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-22"></a>[AI Training Specialist - Python/Typescript Engineer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer)<br><sub>Rise Data Labs · Himalayas</sub> · [Apply](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api) | Remote, Remote<br>Remote · Term unstated | TypeScript<br><sub>30 Nov 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-23"></a>[Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Node.js, TypeScript<br><sub>25 Nov 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
-| <a name="job-needs-verification-24"></a>[Junior Software Engineer](https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer)<br><sub>Syd Life AI · Himalayas</sub> · [Apply](https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer?utm_source=api) | Remote, Remote<br>Remote · Term unstated | Node.js, TypeScript<br><sub>23 Nov 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-25"></a>[Front End Engineer - Remote](https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253)<br><sub>EventMobi · Himalayas</sub> · [Apply](https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api) | Argentina, Argentina, Brazil, Colombia, India, Mexico, Pakistan<br>Remote · Term unstated | Angular, TypeScript<br><sub>21 Nov 2026</sub> | Needs verification |
-| <a name="job-needs-verification-26"></a>[Senior Front End Engineer - Remote](https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680)<br><sub>EventMobi · Himalayas</sub> · [Apply](https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680?utm_source=api) | Argentina, Argentina, Brazil, Colombia, India, Mexico, Pakistan<br>Remote · Term unstated | TypeScript<br><sub>19 Nov 2026</sub> | Needs verification |
-| <a name="job-needs-verification-27"></a>[Fullstack Engineer (Next.js + TypeScript)](https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript)<br><sub>DevFixr · Himalayas</sub> · [Apply](https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api) | India, India<br>Remote · Term unstated | TypeScript<br><sub>19 Nov 2026</sub> | Needs verification |
+| <a name="job-needs-verification-21"></a>[AI Training Specialist - Python/Typescript Engineer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer)<br><sub>Rise Data Labs · Himalayas</sub> · [Apply](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api) | Remote, Remote<br>Remote · Term unstated | TypeScript<br><sub>30 Nov 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-22"></a>[Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Node.js, TypeScript<br><sub>25 Nov 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-23"></a>[Junior Software Engineer](https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer)<br><sub>Syd Life AI · Himalayas</sub> · [Apply](https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer?utm_source=api) | Remote, Remote<br>Remote · Term unstated | Node.js, TypeScript<br><sub>23 Nov 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-24"></a>[Front End Engineer - Remote](https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253)<br><sub>EventMobi · Himalayas</sub> · [Apply](https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api) | Argentina, Argentina, Brazil, Colombia, India, Mexico, Pakistan<br>Remote · Term unstated | Angular, TypeScript<br><sub>21 Nov 2026</sub> | Needs verification |
+| <a name="job-needs-verification-25"></a>[Senior Front End Engineer - Remote](https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680)<br><sub>EventMobi · Himalayas</sub> · [Apply](https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680?utm_source=api) | Argentina, Argentina, Brazil, Colombia, India, Mexico, Pakistan<br>Remote · Term unstated | TypeScript<br><sub>19 Nov 2026</sub> | Needs verification |
+| <a name="job-needs-verification-26"></a>[Fullstack Engineer (Next.js + TypeScript)](https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript)<br><sub>DevFixr · Himalayas</sub> · [Apply](https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api) | India, India<br>Remote · Term unstated | TypeScript<br><sub>19 Nov 2026</sub> | Needs verification |
 
 <a name="not-eligible"></a>
 

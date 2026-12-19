@@ -151,6 +151,48 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3088705",
+      "title": "Java Fullstack Entwickler Personenregister (m/w/d)",
+      "company": "ITech Consult AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/java-fullstack-entwickler-personenregister-m-w-d",
+      "city": "Bern",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-19T05:32:20.000Z",
+      "summary": "Java Fullstack Entwickler Personenregister (m/w/d) Java Fullstack Entwickler Personenregister (m/w/d) - Spring/Angular 20+/REST APIs/SQL/Kafka Für eine Position als Java Fullstack Entwickler suchen wir mehrere erfahrene Fachpersonen mit fundierten Kenntnissen in der Java-Software",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3088679",
       "title": "Senior Front-End Developer",
       "company": "William Alexander Recruitment Ltd",
@@ -502,48 +544,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087392",
-      "title": "26371 - Fullstack Developer (Angular / PHP)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/26371-fullstack-developer-angular-php",
-      "city": "bern",
-      "country": "Switzerland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-16T12:50:06.000Z",
-      "summary": "26371 - Fullstack Developer (Angular / PHP) Aufgaben: Für unseren Kunden aus der Transportbranche suchen wir eine erfahrene und engagierte Persönlichkeit als Fullstack Developer mit Schwerpunkt Angular, PHP und UI/UX Design. Im Rahmen eines spannenden Cyber-Security-Projekts entw",
-      "durationMonths": 6,
-      "durationEvidence": "6 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -947,47 +947,6 @@
           "India",
           "United States"
         ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3081020",
-      "title": "Senior Integration Engineer – n8n & TypeScript",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-integration-engineer-n8n-und-typescript",
-      "city": "Berlin",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-01T13:29:49.000Z",
-      "summary": "Senior Integration Engineer – n8n & TypeScript A growing German energy company designs, finances, builds and operates heating plants for property owners. It is modernising its systems to manage a larger plant portfolio, partly through acquisitions. The existing CRM and the billin",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
       },
