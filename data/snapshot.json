@@ -151,43 +151,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3088679",
-      "title": "Senior Front-End Developer",
-      "company": "William Alexander Recruitment Ltd",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-front-end-developer-3088679",
-      "city": "Not Specified",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-18T18:42:31.000Z",
-      "summary": "Senior Front-End Developer Senior Front End Developer | React | Power Platform | Code Apps Stellarmann are looking for a Senior Front End Developer with Microsoft Power Platform experience to support a major transformation programme at a global professional services company. The ",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3088515",
       "title": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI",
       "company": "PROSTAFF Schweiz GmbH",
