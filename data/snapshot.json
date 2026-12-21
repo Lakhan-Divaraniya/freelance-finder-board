@@ -151,6 +151,85 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3088804",
+      "title": "AWS Cloud & DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)",
+      "company": "CIMPCO GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/aws-cloud-und-devops-engineer-mit-data-engineering-schwerpunkt-m-w-d",
+      "city": "Deutschland",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-21T08:15:23.000Z",
+      "summary": "AWS Cloud & DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d) CIMPCO sucht eine erfahrene Spezialistin oder einen erfahrenen Spezialisten (m/w/d) für AWS. Du baust Cloud-Plattformen und Datenlösungen auf, automatisierst sie und betreibst sie sicher. Dabei begleitest du die",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088799",
+      "title": "Senior Developer (C#, Angular, Entity Framework) (m/w/d) ID03710",
+      "company": "mund consulting AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-developer-c-angular-entity-framework-m-w-d-id03710",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-21T07:51:03.000Z",
+      "summary": "Senior Developer (C#, Angular, Entity Framework) (m/w/d) ID03710 Senior Developer (C#, Angular, Entity Framework) (m/w/d) ID03710 Für ein Projekt im Controlling / Ressourcensteuerung suchen wir einen Senior Developer (m/w/d) mit Erfahrung in C#, Angular und Entity Framework. Proj",
+      "durationMonths": 12,
+      "durationEvidence": "date range: 15.01.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3088515",
       "title": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI",
       "company": "PROSTAFF Schweiz GmbH",
@@ -377,136 +456,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087411",
-      "title": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%)",
-      "company": "Wavestone Germany AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/professional-fullstack-entwickler-angular-php-ux-ui-80-prozent",
-      "city": "Bern",
-      "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-16T13:24:04.000Z",
-      "summary": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) Für ein langfristiges Projekt bei unserem Kunden in Bern (mit Remote-Anteil - pro Woche) suchen wir einen Professional Fullstack Entwickler – Angular / PHP / UX/UI. Weitere Rahmendaten Einsatzart: Auslastung: 80 % Br",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087401",
-      "title": "Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen",
-      "company": "AWESOME! Software GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/projektbeschreibung-ux-designer-m-w-d-mit-angular-kenntnissen",
-      "city": "remote",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-16T13:04:03.000Z",
-      "summary": "Projektbeschreibung: UX Designer (m/w/d) mit Angular-Kenntnissen Wichtiger Hinweis zum Anstellungsverhältnis Für dieses Projekt können wir nur Consultants berücksichtigen, die fest angestellt sind. Freelancer und Ein-Personen-Gesellschaften (GmbH, UG, GbR o. Ä.) sind nicht möglic",
-      "durationMonths": 11,
-      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087392",
-      "title": "26371 - Fullstack Developer (Angular / PHP)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/26371-fullstack-developer-angular-php",
-      "city": "bern",
-      "country": "Switzerland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-16T12:50:06.000Z",
-      "summary": "26371 - Fullstack Developer (Angular / PHP) Aufgaben: Für unseren Kunden aus der Transportbranche suchen wir eine erfahrene und engagierte Persönlichkeit als Fullstack Developer mit Schwerpunkt Angular, PHP und UI/UX Design. Im Rahmen eines spannenden Cyber-Security-Projekts entw",
-      "durationMonths": 6,
-      "durationEvidence": "6 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1578,6 +1527,47 @@
         ],
         "remoteAvailability": true,
         "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088946",
+      "title": "Front End Developer (SC)",
+      "company": "Stealth IT Consulting",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/front-end-developer-sc-3088946",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-21T11:33:50.000Z",
+      "summary": "Front End Developer (SC) Essential Skills: Active SC Security Clearance (Mandatory) Strong commercial experience as a Front End Developer. Excellent knowledge of JavaScript, TypeScript, React.js, HTML5 and CSS3 . Experience with modern Front End frameworks and component-based arc",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
