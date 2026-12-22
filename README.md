@@ -7,7 +7,7 @@ Browse Angular, Node.js and TypeScript freelance projects across Europe and Indi
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 22 Dec 2026, 19:32 IST · Scans every six hours</sub>
+<sub>Updated 23 Dec 2026, 04:37 IST · Scans every six hours</sub>
 
 <a name="browse-by-skill"></a>
 
@@ -16,21 +16,19 @@ Europe listings + India-market remote contracts · Working from India · Remote 
 Expand a skill to jump to matching projects. A project can match several skills.
 
 <details>
-<summary><strong>TypeScript</strong> · 31 listings</summary>
+<summary><strong>TypeScript</strong> · 29 listings</summary>
 
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
-- [UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)](#job-needs-verification-3) · iSAX Consulting GmbH · Needs verification
-- [Tech Assurance Lead &#124; Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway &#124; Active SC](#job-needs-verification-4) · Scope AT Limited · Needs verification
-- [AWS Cloud &amp; DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)](#job-needs-verification-5) · CIMPCO GmbH · Needs verification
-- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-6) · PROSTAFF Schweiz GmbH · Needs verification
-- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-7) · Wavestone Germany AG · Needs verification
-- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-8) · Amoria Bond GmbH · Needs verification
-- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-9) · Westhouse Consulting GmbH · Needs verification
-- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-10) · One Day Ahead GmbH · Needs verification
-- [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-11) · FlexQ · Needs verification
-- [Full Stack Developer (TypeScript, React, Next.js &amp; AWS)](#job-needs-verification-12) · ComTech Europe Limited · Needs verification
-- [Projektanfrage: Frontend UI Angular Entwickler (gn)](#job-needs-verification-13) · Michael Page Contracting GmbH · Needs verification
+- [UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)](#job-needs-verification-5) · iSAX Consulting GmbH · Needs verification
+- [Tech Assurance Lead &#124; Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway &#124; Active SC](#job-needs-verification-6) · Scope AT Limited · Needs verification
+- [AWS Cloud &amp; DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)](#job-needs-verification-7) · CIMPCO GmbH · Needs verification
+- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-8) · PROSTAFF Schweiz GmbH · Needs verification
+- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-9) · Wavestone Germany AG · Needs verification
+- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-10) · Amoria Bond GmbH · Needs verification
+- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-11) · Westhouse Consulting GmbH · Needs verification
+- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-12) · One Day Ahead GmbH · Needs verification
+- [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-13) · FlexQ · Needs verification
 - [Front-End Developer (React / TypeScript)](#job-needs-verification-15) · Amass Technology · Needs verification
 - [SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project](#job-needs-verification-16) · Invisible Technologies · Needs verification
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
@@ -53,20 +51,21 @@ Expand a skill to jump to matching projects. A project can match several skills.
 </details>
 
 <details>
-<summary><strong>Angular</strong> · 21 listings</summary>
+<summary><strong>Angular</strong> · 22 listings</summary>
 
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
 - [Sr. NodeJS Developer with 6+ Years](#job-needs-verification-2) · PradeepIT Consulting Services Pvt Ltd · Needs verification
-- [UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)](#job-needs-verification-3) · iSAX Consulting GmbH · Needs verification
-- [Tech Assurance Lead &#124; Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway &#124; Active SC](#job-needs-verification-4) · Scope AT Limited · Needs verification
-- [AWS Cloud &amp; DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)](#job-needs-verification-5) · CIMPCO GmbH · Needs verification
-- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-6) · PROSTAFF Schweiz GmbH · Needs verification
-- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-7) · Wavestone Germany AG · Needs verification
-- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-9) · Westhouse Consulting GmbH · Needs verification
-- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-10) · One Day Ahead GmbH · Needs verification
-- [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-11) · FlexQ · Needs verification
-- [Projektanfrage: Frontend UI Angular Entwickler (gn)](#job-needs-verification-13) · Michael Page Contracting GmbH · Needs verification
+- [Senior Developer - C#, .Net, Angular (aktuell), EF Core, KI Tools, Azure DevOps, agil (m/w/d)](#job-needs-verification-3) · Westhouse Consulting GmbH · Needs verification
+- [C#/.NET Entwickler (Angular, EF Core, agile, Azure DevOps &amp; Nutzung KI-Tools) (m/w/d) - 100% Remote](#job-needs-verification-4) · iSAX Consulting GmbH · Needs verification
+- [UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)](#job-needs-verification-5) · iSAX Consulting GmbH · Needs verification
+- [Tech Assurance Lead &#124; Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway &#124; Active SC](#job-needs-verification-6) · Scope AT Limited · Needs verification
+- [AWS Cloud &amp; DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)](#job-needs-verification-7) · CIMPCO GmbH · Needs verification
+- [26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](#job-needs-verification-8) · PROSTAFF Schweiz GmbH · Needs verification
+- [Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](#job-needs-verification-9) · Wavestone Germany AG · Needs verification
+- [UX Designer Angular &amp; Figma (m/w/d)](#job-needs-verification-11) · Westhouse Consulting GmbH · Needs verification
+- [Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-12) · One Day Ahead GmbH · Needs verification
+- [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-13) · FlexQ · Needs verification
 - [Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504](#job-needs-verification-17) · GECO Deutschland GmbH · Needs verification
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
 - [Angular Engineer](#job-needs-verification-20) · SME Careers · Needs verification
@@ -80,13 +79,12 @@ Expand a skill to jump to matching projects. A project can match several skills.
 </details>
 
 <details>
-<summary><strong>Node.js</strong> · 11 listings</summary>
+<summary><strong>Node.js</strong> · 10 listings</summary>
 
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
 - [Sr. NodeJS Developer with 6+ Years](#job-needs-verification-2) · PradeepIT Consulting Services Pvt Ltd · Needs verification
-- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-8) · Amoria Bond GmbH · Needs verification
-- [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-11) · FlexQ · Needs verification
-- [Full Stack Developer (TypeScript, React, Next.js &amp; AWS)](#job-needs-verification-12) · ComTech Europe Limited · Needs verification
+- [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-10) · Amoria Bond GmbH · Needs verification
+- [Contract Full-Stack Engineer (Electron, TypeScript)](#job-needs-verification-13) · FlexQ · Needs verification
 - [Node.JS Developer](#job-needs-verification-14) · Overture Rede · Needs verification
 - [Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504](#job-needs-verification-17) · GECO Deutschland GmbH · Needs verification
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
@@ -116,17 +114,17 @@ These leads have missing or unclear evidence. Open a project title for the origi
 | --- | --- | --- | --- |
 | <a name="job-needs-verification-1"></a>[Frontend TypeScript Engineer](https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer)<br><sub>Alignerr · Himalayas</sub> · [Apply](https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api) | Australia, Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>03 Dec 2026</sub> | Ask about duration — confirm initial term ≥ 6 months |
 | <a name="job-needs-verification-2"></a>[Sr. NodeJS Developer with 6+ Years](https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-nodejs-developer-with-6-years)<br><sub>PradeepIT Consulting Services Pvt Ltd · Himalayas</sub> · [Apply](https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-nodejs-developer-with-6-years?utm_source=api) | India, India<br>Remote · 6 months | Angular, Node.js<br><sub>30 Nov 2026</sub> | Engagement needs verification — B2B/freelance project evidence missing |
-| <a name="job-needs-verification-3"></a>[UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)](https://www.freelancermap.com/project/ux-consultant-figma-angular-typescript-css-m-w-d-100-prozent-remote-onshore-3089315)<br><sub>iSAX Consulting GmbH · Freelancermap</sub> | Frankfurt a.M., Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>22 Dec 2026</sub> | German project language required — verify language fit<br>German project language required |
-| <a name="job-needs-verification-4"></a>[Tech Assurance Lead &#124; Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway &#124; Active SC](https://www.freelancermap.com/project/tech-assurance-lead-java-spring-boot-angular-typescript-postgresql-pl-sql-flyway-active-sc-3089235)<br><sub>Scope AT Limited · Freelancermap</sub> | Not Specified, United Kingdom<br>Hybrid / onsite component · 6 months | Angular, TypeScript<br><sub>22 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-5"></a>[AWS Cloud &amp; DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)](https://www.freelancermap.com/project/aws-cloud-und-devops-engineer-mit-data-engineering-schwerpunkt-m-w-d)<br><sub>CIMPCO GmbH · Freelancermap</sub> | Deutschland, Germany<br>Remote · Term unstated | Angular, TypeScript<br><sub>21 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-6"></a>[26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai)<br><sub>PROSTAFF Schweiz GmbH · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-7"></a>[Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai)<br><sub>Wavestone Germany AG · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-8"></a>[Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](https://www.freelancermap.com/project/senior-fullstack-engineer-m-w-d-headless-cms-migration-contentful-next-js-typescript)<br><sub>Amoria Bond GmbH · Freelancermap</sub> | Remote, Germany<br>Remote · 6 months | Node.js, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
-| <a name="job-needs-verification-9"></a>[UX Designer Angular &amp; Figma (m/w/d)](https://www.freelancermap.com/project/ux-designer-angular-und-figma-m-w-d)<br><sub>Westhouse Consulting GmbH · Freelancermap</sub> | 100% Remote, Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-10"></a>[Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/angular-developer-mit-figma-azure-devops-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
-| <a name="job-needs-verification-11"></a>[Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)<br><sub>FlexQ · Himalayas</sub> · [Apply](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api) | Remote, Remote<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-12"></a>[Full Stack Developer (TypeScript, React, Next.js &amp; AWS)](https://www.freelancermap.com/project/full-stack-developer-typescript-react-next-js-und-aws)<br><sub>ComTech Europe Limited · Freelancermap</sub> | Uusimaa, Finland<br>Hybrid / onsite component · 12 months | Node.js, TypeScript<br><sub>15 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
-| <a name="job-needs-verification-13"></a>[Projektanfrage: Frontend UI Angular Entwickler (gn)](https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn)<br><sub>Michael Page Contracting GmbH · Freelancermap</sub> | Oldenburg, Germany<br>Hybrid / onsite component · 9 months | Angular, TypeScript<br><sub>14 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-3"></a>[Senior Developer - C#, .Net, Angular (aktuell), EF Core, KI Tools, Azure DevOps, agil (m/w/d)](https://www.freelancermap.com/project/senior-developer-c-net-angular-aktuell-ef-core-ki-tools-azure-devops-agil-m-w-d)<br><sub>Westhouse Consulting GmbH · Freelancermap</sub> | Remote/Frankfurt am Main, Germany<br>Remote · 12 months | Angular<br><sub>22 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-4"></a>[C#/.NET Entwickler (Angular, EF Core, agile, Azure DevOps &amp; Nutzung KI-Tools) (m/w/d) - 100% Remote](https://www.freelancermap.com/project/c-net-entwickler-angular-ef-core-agile-azure-devops-und-nutzung-ki-tools-m-w-d-100-prozent-remote-3089524)<br><sub>iSAX Consulting GmbH · Freelancermap</sub> | Frankfurt a.M., Germany<br>Remote · 12 months | Angular<br><sub>22 Dec 2026</sub> | German project language required — verify language fit<br>German project language required |
+| <a name="job-needs-verification-5"></a>[UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)](https://www.freelancermap.com/project/ux-consultant-figma-angular-typescript-css-m-w-d-100-prozent-remote-onshore-3089315)<br><sub>iSAX Consulting GmbH · Freelancermap</sub> | Frankfurt a.M., Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>22 Dec 2026</sub> | German project language required — verify language fit<br>German project language required |
+| <a name="job-needs-verification-6"></a>[Tech Assurance Lead &#124; Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway &#124; Active SC](https://www.freelancermap.com/project/tech-assurance-lead-java-spring-boot-angular-typescript-postgresql-pl-sql-flyway-active-sc-3089235)<br><sub>Scope AT Limited · Freelancermap</sub> | Not Specified, United Kingdom<br>Hybrid / onsite component · 6 months | Angular, TypeScript<br><sub>22 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-7"></a>[AWS Cloud &amp; DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)](https://www.freelancermap.com/project/aws-cloud-und-devops-engineer-mit-data-engineering-schwerpunkt-m-w-d)<br><sub>CIMPCO GmbH · Freelancermap</sub> | Deutschland, Germany<br>Remote · Term unstated | Angular, TypeScript<br><sub>21 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-8"></a>[26373 - Senior Fullstack Engineer – Java, Angular &amp; GenAI](https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai)<br><sub>PROSTAFF Schweiz GmbH · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-9"></a>[Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI](https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai)<br><sub>Wavestone Germany AG · Freelancermap</sub> | Zürich, Switzerland<br>Hybrid / onsite component · 11 months | Angular, TypeScript<br><sub>18 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-10"></a>[Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](https://www.freelancermap.com/project/senior-fullstack-engineer-m-w-d-headless-cms-migration-contentful-next-js-typescript)<br><sub>Amoria Bond GmbH · Freelancermap</sub> | Remote, Germany<br>Remote · 6 months | Node.js, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-11"></a>[UX Designer Angular &amp; Figma (m/w/d)](https://www.freelancermap.com/project/ux-designer-angular-und-figma-m-w-d)<br><sub>Westhouse Consulting GmbH · Freelancermap</sub> | 100% Remote, Germany<br>Remote · 11 months | Angular, TypeScript<br><sub>17 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
+| <a name="job-needs-verification-12"></a>[Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/angular-developer-mit-figma-azure-devops-erfahrung-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Angular, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
+| <a name="job-needs-verification-13"></a>[Contract Full-Stack Engineer (Electron, TypeScript)](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript)<br><sub>FlexQ · Himalayas</sub> · [Apply](https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api) | Remote, Remote<br>Remote · Term unstated | Angular, Node.js, TypeScript<br><sub>16 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-14"></a>[Node.JS Developer](https://himalayas.app/companies/overture-rede/jobs/node-js-developer)<br><sub>Overture Rede · Himalayas</sub> · [Apply](https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api) | India, India<br>Remote · Term unstated | Node.js<br><sub>12 Dec 2026</sub> | Needs verification |
 | <a name="job-needs-verification-15"></a>[Front-End Developer (React / TypeScript)](https://www.freelancermap.com/project/front-end-developer-react-typescript-3085767)<br><sub>Amass Technology · Freelancermap</sub> | Porto, Portugal<br>Hybrid / onsite component · 6 months | TypeScript<br><sub>11 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-16"></a>[SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project)<br><sub>Invisible Technologies · Himalayas</sub> · [Apply](https://himalayas.app/companies/inv/jobs/swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project?utm_source=api) | Remote, Remote<br>Remote · Term unstated | TypeScript<br><sub>06 Dec 2026</sub> | Ask whether the client accepts contractors working from India. |

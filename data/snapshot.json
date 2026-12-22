@@ -151,6 +151,85 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3089532",
+      "title": "Senior Developer - C#, .Net, Angular (aktuell), EF Core, KI Tools, Azure DevOps, agil (m/w/d)",
+      "company": "Westhouse Consulting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-developer-c-net-angular-aktuell-ef-core-ki-tools-azure-devops-agil-m-w-d",
+      "city": "Remote/Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-22T17:00:40.000Z",
+      "summary": "Senior Developer - C#, .Net, Angular (aktuell), EF Core, KI Tools, Azure DevOps, agil (m/w/d) Westhouse ist eines der führenden Recruitment-Unternehmen für die Vermittlung hochqualifizierter Fachexperten aus dem gesamten IT-Lifecycle- und Engineering-Bereich. Für unseren Kunden s",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3089524",
+      "title": "C#/.NET Entwickler (Angular, EF Core, agile, Azure DevOps & Nutzung KI-Tools) (m/w/d) - 100% Remote",
+      "company": "iSAX Consulting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/c-net-entwickler-angular-ef-core-agile-azure-devops-und-nutzung-ki-tools-m-w-d-100-prozent-remote-3089524",
+      "city": " Frankfurt a.M.",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-22T16:39:06.000Z",
+      "summary": "C#/.NET Entwickler (Angular, EF Core, agile, Azure DevOps & Nutzung KI-Tools) (m/w/d) - 100% Remote WICHTIG: Aus Compliance-Gründen können wir für dieses Projekt leider nur festangestellte, sozialversicherungspflichtige Mitarbeitende berücksichtigen!!! Daher bitten wir Sie, uns a",
+      "durationMonths": 12,
+      "durationEvidence": "date range: 15.01.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "German project language required — verify language fit",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "unknown"
+    },
+    {
       "id": "freelancermap-3089315",
       "title": "UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)",
       "company": "iSAX Consulting GmbH",
@@ -562,99 +641,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086851",
-      "title": "Full Stack Developer (TypeScript, React, Next.js & AWS)",
-      "company": "ComTech Europe Limited",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-typescript-react-next-js-und-aws",
-      "city": "Uusimaa",
-      "country": "Finland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-15T12:19:23.000Z",
-      "summary": "Full Stack Developer (TypeScript, React, Next.js & AWS) Minimum requirements (mandatory) Proficiency in English (spoken and written). Atleast 5 years of proven experience in programming with Typescript as the main programming language. Atleast 5 years of proven experience in web ",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086360",
-      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
-      "company": "Michael Page Contracting GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
-      "city": "Oldenburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-14T15:04:15.000Z",
-      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
-      "durationMonths": 9,
-      "durationEvidence": "9 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
