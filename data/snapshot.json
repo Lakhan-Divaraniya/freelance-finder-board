@@ -151,6 +151,99 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3089315",
+      "title": "UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore)",
+      "company": "iSAX Consulting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/ux-consultant-figma-angular-typescript-css-m-w-d-100-prozent-remote-onshore-3089315",
+      "city": "Frankfurt a.M.",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-22T10:46:27.000Z",
+      "summary": "UX Consultant (Figma, Angular, TypeScript, CSS) (m/w/d) - 100% Remote (onshore) WICHTIG: Aus Compliance-Gründen können wir für dieses Projekt leider nur festangestellte, sozialversicherungspflichtige Mitarbeitende berücksichtigen!!! Daher bitten wir Sie, uns ausschließlich Ressou",
+      "durationMonths": 11,
+      "durationEvidence": "date range: 01.02.2027 → 31.12.2027",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "German project language required — verify language fit",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "unknown"
+    },
+    {
+      "id": "freelancermap-3089235",
+      "title": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC",
+      "company": "Scope AT Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/tech-assurance-lead-java-spring-boot-angular-typescript-postgresql-pl-sql-flyway-active-sc-3089235",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-22T08:15:41.000Z",
+      "summary": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC | UK Government Remote | Contract | Outside A major UK public sector organisat",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3088804",
       "title": "AWS Cloud & DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)",
       "company": "CIMPCO GmbH",
@@ -180,43 +273,6 @@
         },
         {
           "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3088799",
-      "title": "Senior Developer (C#, Angular, Entity Framework) (m/w/d) ID03710",
-      "company": "mund consulting AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-developer-c-angular-entity-framework-m-w-d-id03710",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-21T07:51:03.000Z",
-      "summary": "Senior Developer (C#, Angular, Entity Framework) (m/w/d) ID03710 Senior Developer (C#, Angular, Entity Framework) (m/w/d) ID03710 Für ein Projekt im Controlling / Ressourcensteuerung suchen wir einen Senior Developer (m/w/d) mit Erfahrung in C#, Angular und Entity Framework. Proj",
-      "durationMonths": 12,
-      "durationEvidence": "date range: 15.01.2027 → 31.12.2027",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -535,6 +591,55 @@
       "skillMatchEvidence": [
         {
           "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3086360",
+      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
+      "company": "Michael Page Contracting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
+      "city": "Oldenburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-14T15:04:15.000Z",
+      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
+      "durationMonths": 9,
+      "durationEvidence": "9 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
           "inTitle": false,
           "inDescription": false,
           "source": null
@@ -950,49 +1055,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-syd-life-ai-junior-software-engineer",
-      "title": "Junior Software Engineer",
-      "company": "Syd Life AI",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer",
-      "applyUrl": "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer?utm_source=api",
-      "city": "Remote",
-      "country": "Remote",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-23T00:20:27.000Z",
-      "summary": "Junior Software Engineer About Syd Life AI We build life quality infrastructure that compounds validated research and action into better living . Syd , our companion , draws on 2.7 million+ peer-reviewed studies and 14.3 billion+ person-years of longitudinal data , and turns that",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-eventmobi-front-end-engineer-remote-8423163253",
       "title": "Front End Engineer - Remote",
       "company": "EventMobi",
@@ -1208,55 +1270,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087543",
-      "title": "Full-Stack Entwickler (Angular und PHP) - 80%",
-      "company": "RM Group",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/full-stack-entwickler-angular-und-php-80-prozent",
-      "city": "Bern",
-      "country": "Switzerland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-16T15:31:11.000Z",
-      "summary": "Full-Stack Entwickler (Angular und PHP) - 80% Full-Stack Entwickler (Angular und PHP) - 80% Position bei unserem Kunden in Bern zu besetzen. Ihre Aufgaben: Entwickeln und Warten der Frontends des Vulnerability Management Cockpits (VMC) Mitwirken an applikationsspezifischen UI/UX-",
-      "durationMonths": 6,
-      "durationEvidence": "6 monate",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "explicit residency/permit restriction detected",
-      "trustGateCode": "location_restricted",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1521,43 +1534,6 @@
         "hybridRemote": true
       },
       "engagementType": "freelance"
-    },
-    {
-      "id": "jobicy-162115",
-      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch",
-      "company": "Welo Global",
-      "portal": "Jobicy",
-      "portalUrl": "https://jobicy.com/jobs/162115-project-sceptrum-multilingual-ai-coding-evaluation-specialist-dutch",
-      "city": "Netherlands",
-      "country": "Netherlands",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-15T03:23:41.000Z",
-      "summary": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English. Your language skills and technical background decide where you",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Applicant location restricted",
-      "trustGateCode": "location_restricted",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Netherlands"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "contract"
     },
     {
       "id": "freelancermap-3086681",
