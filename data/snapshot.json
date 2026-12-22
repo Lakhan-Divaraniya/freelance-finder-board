@@ -1349,55 +1349,6 @@
       "engagementType": "contract"
     },
     {
-      "id": "freelancermap-3088038",
-      "title": "DevOps Engineer (Senior)",
-      "company": "Akkodis Germany Tech Freelance GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-senior-3088038",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-17T13:38:10.000Z",
-      "summary": "DevOps Engineer (Senior) Für ein spannendes IT-Projekt im Umfeld einer datengetriebenen Analyseplattform suchen wir einen erfahrenen DevOps Engineer (m/w/d) mit fundierten Kenntnissen in AWS-Cloud-Infrastrukturen, Infrastructure as Code und CI/CD. Start: 01.03.2027 Ende: 30.06.20",
-      "durationMonths": 4,
-      "durationEvidence": "4 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3087038",
       "title": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten",
       "company": "nemensis AG",
