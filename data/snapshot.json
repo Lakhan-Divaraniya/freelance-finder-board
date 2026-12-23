@@ -151,6 +151,43 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3089807",
+      "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
+      "company": "i2b pro GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/softwarearchitekt-m-w-d-fuer-microservice-plattform-mit-java-spring-boot-angular-und-kafka",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-23T14:57:43.000Z",
+      "summary": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka Für einen Kunden aus dem Wertpapiergeschäft suchen wir einen Softwarearchitekten (m/w/d). Der Kunde überführt sein hostbasiertes System auf eine Microservice-Plattform in der Cloud. Mehr",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3089532",
       "title": "Senior Developer - C#, .Net, Angular (aktuell), EF Core, KI Tools, Azure DevOps, agil (m/w/d)",
       "company": "Westhouse Consulting GmbH",
@@ -1265,50 +1302,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3088599",
-      "title": "(Senior) Frontend Developer – Angular / UX / AI (m/w/d)",
-      "company": "freelance.de GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-frontend-developer-angular-ux-ai-m-w-d",
-      "city": "München",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-18T16:24:43.000Z",
-      "summary": "(Senior) Frontend Developer – Angular / UX / AI (m/w/d) Für unseren Kunden suchen wir einen erfahrenen freiberuflichen Frontend Developer mit Schwerpunkt Angular sowie einem ausgeprägten Verständnis für Usability und User Experience (UX). Ziel des Projekts ist die Entwicklung und",
-      "durationMonths": 3,
-      "durationEvidence": "3 monate",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "jobicy-169664",
       "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
       "company": "Logz.io",
@@ -1555,6 +1548,47 @@
       "skillMatchEvidence": [
         {
           "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3075535",
+      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
+      "company": "Xcellent Talents XP GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
+      "city": "Nürnberg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-11-19T09:37:10.000Z",
+      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
           "source": null
