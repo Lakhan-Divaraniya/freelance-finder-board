@@ -279,50 +279,6 @@
       "engagementType": "unknown"
     },
     {
-      "id": "freelancermap-3089235",
-      "title": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC",
-      "company": "Scope AT Limited",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/tech-assurance-lead-java-spring-boot-angular-typescript-postgresql-pl-sql-flyway-active-sc-3089235",
-      "city": "Not Specified",
-      "country": "United Kingdom",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-22T08:15:41.000Z",
-      "summary": "Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC Tech Assurance Lead | Java, Spring Boot, Angular, TypeScript, PostgreSQL, PL/SQL, Flyway | Active SC | UK Government Remote | Contract | Outside A major UK public sector organisat",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3088804",
       "title": "AWS Cloud & DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d)",
       "company": "CIMPCO GmbH",
@@ -641,6 +597,55 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3086360",
+      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
+      "company": "Michael Page Contracting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
+      "city": "Oldenburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-14T15:04:15.000Z",
+      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
+      "durationMonths": 9,
+      "durationEvidence": "9 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1397,6 +1402,47 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3089753",
+      "title": "SC Software Engineer, £380 - £420 A Day Outside IR35",
+      "company": "Tria Recruitment",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/sc-software-engineer-380-420-a-day-outside-ir35",
+      "city": "Hampshire",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-23T13:06:27.000Z",
+      "summary": "SC Software Engineer, £380 - £420 A Day Outside IR35 SC Software Engineer £380 - £420 A Day Outside IR35 Farnborough (Hybrid) 3 Month Contract (12 Month Project) Security Clearance: Active SC Clearance Required TRIA are working with an established technology consultancy who are l",
+      "durationMonths": 3,
+      "durationEvidence": "3 month contract",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3082679",
       "title": "Senior AI Engineer (m/w/d)",
       "company": "Randstad Professional GmbH (vorm. GULP)",
@@ -1518,43 +1564,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086681",
-      "title": "UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689",
-      "company": "mund consulting AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/ux-ui-designer-figma-sketch-angular-material-m-w-d-id03689",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-15T09:14:05.000Z",
-      "summary": "UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689 UX/UI Designer (Figma, Sketch, Angular Material) (m/w/d) ID03689 Für ein Projekt im Eisenbahnbetrieb suchen wir einen UX/UI Designer (m/w/d) mit Erfahrung in Figma, Sketch und Angular Material. Projektinformationen ",
-      "durationMonths": 4,
-      "durationEvidence": "date range: 01.02.2027 → 31.05.2027",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
       },
       "engagementType": "freelance"
     }
