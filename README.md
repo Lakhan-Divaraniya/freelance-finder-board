@@ -2,12 +2,12 @@
 
 Browse Angular, Node.js and TypeScript freelance projects across Europe and India. Check whether each listing allows B2B work from India for six months or longer.
 
-[![Confirmed: 1](https://img.shields.io/badge/Confirmed-1-16815D?style=flat)](#confirmed) [![Needs verification: 26](https://img.shields.io/badge/Needs%20verification-26-A55B09?style=flat)](#needs-verification) [![Not eligible: 9](https://img.shields.io/badge/Not%20eligible-9-656D76?style=flat)](#not-eligible)
+[![Confirmed: 1](https://img.shields.io/badge/Confirmed-1-16815D?style=flat)](#confirmed) [![Needs verification: 24](https://img.shields.io/badge/Needs%20verification-24-A55B09?style=flat)](#needs-verification) [![Not eligible: 9](https://img.shields.io/badge/Not%20eligible-9-656D76?style=flat)](#not-eligible)
 
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 24 Dec 2026, 04:27 IST · Scans every six hours</sub>
+<sub>Updated 24 Dec 2026, 11:35 IST · Scans every six hours</sub>
 
 <a name="browse-by-skill"></a>
 
@@ -16,7 +16,7 @@ Europe listings + India-market remote contracts · Working from India · Remote 
 Expand a skill to jump to matching projects. A project can match several skills.
 
 <details>
-<summary><strong>TypeScript</strong> · 29 listings</summary>
+<summary><strong>TypeScript</strong> · 27 listings</summary>
 
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Frontend TypeScript Engineer](#job-needs-verification-1) · Alignerr · Needs verification
@@ -37,8 +37,6 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [AI Training Specialist - Python/Typescript Engineer](#job-needs-verification-22) · Rise Data Labs · Needs verification
 - [Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-23) · One Day Ahead GmbH · Needs verification
 - [Front End Engineer - Remote](#job-needs-verification-24) · EventMobi · Needs verification
-- [Senior Front End Engineer - Remote](#job-needs-verification-25) · EventMobi · Needs verification
-- [Fullstack Engineer (Next.js + TypeScript)](#job-needs-verification-26) · DevFixr · Needs verification
 - [Applikationsentwickler - Java, Angular &amp; GenAI](#job-not-eligible-1) · RM Group · Not eligible
 - [Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends](#job-not-eligible-2) · ElevateX GmbH · Not eligible
 - [Full-Stack Engineer (Mid-Level): Product Application Team](#job-not-eligible-3) · Logz.io · Not eligible
@@ -136,8 +134,6 @@ These leads have missing or unclear evidence. Open a project title for the origi
 | <a name="job-needs-verification-22"></a>[AI Training Specialist - Python/Typescript Engineer](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer)<br><sub>Rise Data Labs · Himalayas</sub> · [Apply](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api) | Remote, Remote<br>Remote · Term unstated | TypeScript<br><sub>30 Nov 2026</sub> | Ask whether the client accepts contractors working from India. |
 | <a name="job-needs-verification-23"></a>[Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027)<br><sub>One Day Ahead GmbH · Freelancermap</sub> | Frankfurt am Main, Germany<br>Remote · 12 months | Node.js, TypeScript<br><sub>25 Nov 2026</sub> | Ask whether the client accepts contractors working from India.<br>German project language required |
 | <a name="job-needs-verification-24"></a>[Front End Engineer - Remote](https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253)<br><sub>EventMobi · Himalayas</sub> · [Apply](https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api) | Argentina, Argentina, Brazil, Colombia, India, Mexico, Pakistan<br>Remote · Term unstated | Angular, TypeScript<br><sub>21 Nov 2026</sub> | Needs verification |
-| <a name="job-needs-verification-25"></a>[Senior Front End Engineer - Remote](https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680)<br><sub>EventMobi · Himalayas</sub> · [Apply](https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680?utm_source=api) | Argentina, Argentina, Brazil, Colombia, India, Mexico, Pakistan<br>Remote · Term unstated | TypeScript<br><sub>19 Nov 2026</sub> | Needs verification |
-| <a name="job-needs-verification-26"></a>[Fullstack Engineer (Next.js + TypeScript)](https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript)<br><sub>DevFixr · Himalayas</sub> · [Apply](https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api) | India, India<br>Remote · Term unstated | TypeScript<br><sub>19 Nov 2026</sub> | Needs verification |
 
 <a name="not-eligible"></a>
 
