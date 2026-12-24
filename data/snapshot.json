@@ -151,6 +151,43 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3089952",
+      "title": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
+      "company": "Scope AT Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-front-office-ui-developer-react-typescript-rxjs-electronic-trading-3089952",
+      "city": "London",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-24T11:49:19.000Z",
+      "summary": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Senior Front Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Location: London (City/1 day per week) Type: Contract (Q1 2027 Start) A leading Tier-1 global investment bank is hiring a Se",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3089807",
       "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
       "company": "i2b pro GmbH",
@@ -634,55 +671,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3086360",
-      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
-      "company": "Michael Page Contracting GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
-      "city": "Oldenburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-14T15:04:15.000Z",
-      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
-      "durationMonths": 9,
-      "durationEvidence": "9 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
@@ -1314,47 +1302,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3089753",
-      "title": "SC Software Engineer, £380 - £420 A Day Outside IR35",
-      "company": "Tria Recruitment",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/sc-software-engineer-380-420-a-day-outside-ir35",
-      "city": "Hampshire",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-23T13:06:27.000Z",
-      "summary": "SC Software Engineer, £380 - £420 A Day Outside IR35 SC Software Engineer £380 - £420 A Day Outside IR35 Farnborough (Hybrid) 3 Month Contract (12 Month Project) Security Clearance: Active SC Clearance Required TRIA are working with an established technology consultancy who are l",
-      "durationMonths": 3,
-      "durationEvidence": "3 month contract",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        }
-      ],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3082679",
       "title": "Senior AI Engineer (m/w/d)",
       "company": "Randstad Professional GmbH (vorm. GULP)",
@@ -1467,47 +1414,6 @@
       "skillMatchEvidence": [
         {
           "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3075535",
-      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
-      "company": "Xcellent Talents XP GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
-      "city": "Nürnberg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-11-19T09:37:10.000Z",
-      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
-      "eligibilityRestrictions": [
-        {
-          "code": "security_clearance_sue2",
-          "label": "Security clearance (SÜ2) required or readiness required"
-        }
-      ],
-      "matchedSkills": [
-        "Node.js"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
           "source": null
