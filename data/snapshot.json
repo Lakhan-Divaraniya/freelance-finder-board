@@ -151,43 +151,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3089952",
-      "title": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
-      "company": "Scope AT Limited",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-front-office-ui-developer-react-typescript-rxjs-electronic-trading-3089952",
-      "city": "London",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-24T11:49:19.000Z",
-      "summary": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Senior Front Office UI Developer (React/TypeScript/RxJS) - Electronic Trading Location: London (City/1 day per week) Type: Contract (Q1 2027 Start) A leading Tier-1 global investment bank is hiring a Se",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3089807",
       "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
       "company": "i2b pro GmbH",
@@ -1207,50 +1170,6 @@
         "hybridRemote": false
       },
       "engagementType": "freelance"
-    },
-    {
-      "id": "jobicy-169664",
-      "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
-      "company": "Logz.io",
-      "portal": "Jobicy",
-      "portalUrl": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
-      "city": "Poland",
-      "country": "Poland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-17T13:59:43.000Z",
-      "summary": "Full-Stack Engineer (Mid-Level): Product Application Team About Logz.io At Logz.io, we’re redefining observability for the age of AI. Trusted by 1,000+ customers worldwide, our platform helps engineering teams monitor, troubleshoot, and secure complex cloud environments. Now, wit",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Applicant location restricted",
-      "trustGateCode": "location_restricted",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Poland"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "contract"
     },
     {
       "id": "freelancermap-3087038",
