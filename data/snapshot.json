@@ -151,6 +151,87 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-devfixr-fullstack-engineer-next-js-typescript",
+      "title": "Fullstack Engineer (Next.js + TypeScript)",
+      "company": "DevFixr",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript",
+      "applyUrl": "https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-24T19:31:51.000Z",
+      "summary": "Fullstack Engineer (Next.js + TypeScript) This is a remote position. Fullstack Engineer (Next.js + TypeScript) 3–6 Years Experience · Remote (India-Based) · Contract ​ ? About the Role We are building a candidate pool of strong Fullstack Engineers for upcoming client projects acr",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-eventmobi-senior-front-end-engineer-remote-8476835680",
+      "title": "Senior Front End Engineer - Remote",
+      "company": "EventMobi",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680",
+      "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680?utm_source=api",
+      "city": "Argentina",
+      "country": "Argentina, Brazil, Colombia, India, Mexico, Pakistan",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-24T19:31:27.000Z",
+      "summary": "Senior Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JO",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": null
+        }
+      ],
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Argentina",
+          "Brazil",
+          "Colombia",
+          "India",
+          "Mexico",
+          "Pakistan"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3089807",
       "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
       "company": "i2b pro GmbH",
