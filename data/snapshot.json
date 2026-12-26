@@ -45,65 +45,6 @@
   ],
   "relevantNeedsVerification": [
     {
-      "id": "himalayas-alignerr-frontend-typescript-engineer",
-      "title": "Frontend TypeScript Engineer",
-      "company": "Alignerr",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer",
-      "applyUrl": "https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api",
-      "city": "Australia",
-      "country": "Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-03T20:24:01.000Z",
-      "summary": "Frontend TypeScript Engineer Frontend TypeScript Engineer (AI Training) About the Role What if your deep expertise in TypeScript could directly influence how AI writes code for millions of developers around the world? We're looking for experienced Frontend TypeScript Engineers to",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
-      "trustGateCode": "ask_about_duration",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Australia",
-          "Brazil",
-          "Canada",
-          "Germany",
-          "India",
-          "Netherlands",
-          "Poland",
-          "Singapore"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-pradeepit-consulting-services-pvt-ltd-sr-nodejs-developer-with-6-years",
       "title": "Sr. NodeJS Developer with 6+ Years",
       "company": "PradeepIT Consulting Services Pvt Ltd",
