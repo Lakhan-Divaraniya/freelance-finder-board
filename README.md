@@ -7,7 +7,7 @@ Browse Angular, Node.js and TypeScript freelance projects across Europe and Indi
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 27 Dec 2026, 18:48 IST · Scans every six hours</sub>
+<sub>Updated 28 Dec 2026, 03:46 IST · Scans every six hours</sub>
 
 <a name="browse-by-skill"></a>
 
@@ -16,7 +16,7 @@ Europe listings + India-market remote contracts · Working from India · Remote 
 Expand a skill to jump to matching projects. A project can match several skills.
 
 <details>
-<summary><strong>TypeScript</strong> · 26 listings</summary>
+<summary><strong>TypeScript</strong> · 25 listings</summary>
 
 - [Backend Entwickler (m/wd) (TypeScript/Azure)](#job-confirmed-1) · Device Insight GmbH · Confirmed
 - [Fullstack Engineer (Next.js + TypeScript)](#job-needs-verification-2) · DevFixr · Needs verification
@@ -43,7 +43,6 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten](#job-not-eligible-4) · nemensis AG · Not eligible
 - [Senior AI Engineer (m/w/d)](#job-not-eligible-5) · Randstad Professional GmbH (vorm. GULP) · Not eligible
 - [AI Developer - Fully Remote &#124; Up to $140/hr](#job-not-eligible-6) · Mercor · Not eligible
-- [Front End Developer (SC)](#job-not-eligible-7) · Stealth IT Consulting · Not eligible
 
 </details>
 
@@ -73,7 +72,7 @@ Expand a skill to jump to matching projects. A project can match several skills.
 </details>
 
 <details>
-<summary><strong>Node.js</strong> · 8 listings</summary>
+<summary><strong>Node.js</strong> · 9 listings</summary>
 
 - [Sr. NodeJS Developer with 6+ Years](#job-needs-verification-1) · PradeepIT Consulting Services Pvt Ltd · Needs verification
 - [Senior Fullstack Engineer (m/w/d) – Headless CMS Migration &#124; Contentful / Next.js / TypeScript](#job-needs-verification-9) · Amoria Bond GmbH · Needs verification
@@ -83,6 +82,7 @@ Expand a skill to jump to matching projects. A project can match several skills.
 - [TypeScript Engineer](#job-needs-verification-18) · SME Careers · Needs verification
 - [Full Stack Engineer (Node.js and React)](#job-needs-verification-19) · SME Careers · Needs verification
 - [Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!](#job-needs-verification-22) · One Day Ahead GmbH · Needs verification
+- [Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)](#job-not-eligible-7) · Xcellent Talents XP GmbH · Not eligible
 
 </details>
 
@@ -142,7 +142,7 @@ These listings have a known conflict with the search criteria. The final column 
 | <a name="job-not-eligible-4"></a>[DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten](https://www.freelancermap.com/project/devops-engineer-datenplattform-m-w-d-unternehmen-mit-sozialversicherungspflichtig-beschaeftigten)<br><sub>nemensis AG · Freelancermap</sub> | Frankfurt am Main, Germany<br>Hybrid / onsite component · 4 months | Angular, TypeScript<br><sub>15 Dec 2026</sub> | Initial term 4 months is below the 6+ month filter<br>German project language required |
 | <a name="job-not-eligible-5"></a>[Senior AI Engineer (m/w/d)](https://www.freelancermap.com/project/senior-ai-engineer-m-w-d-3082679)<br><sub>Randstad Professional GmbH (vorm. GULP) · Freelancermap</sub> | London, United Kingdom<br>Remote · 3 months | TypeScript<br><sub>04 Dec 2026</sub> | Initial term 3 months is below the 6+ month filter |
 | <a name="job-not-eligible-6"></a>[AI Developer - Fully Remote &#124; Up to $140/hr](https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr)<br><sub>Mercor · Himalayas</sub> · [Apply](https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api) | Albania, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d&#x27;Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People&#x27;s Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam<br>Remote · 1 months | TypeScript<br><sub>30 Nov 2026</sub> | Initial term 1 months is below the 6+ month filter |
-| <a name="job-not-eligible-7"></a>[Front End Developer (SC)](https://www.freelancermap.com/project/front-end-developer-sc-3088946)<br><sub>Stealth IT Consulting · Freelancermap</sub> | Not Specified, United Kingdom<br>Hybrid / onsite component · 12 months | TypeScript<br><sub>21 Dec 2026</sub> | Security clearance (SÜ2) required or readiness required |
+| <a name="job-not-eligible-7"></a>[Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)](https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d)<br><sub>Xcellent Talents XP GmbH · Freelancermap</sub> | Nürnberg, Germany<br>Hybrid / onsite component · 12 months | Node.js<br><sub>19 Nov 2026</sub> | Security clearance (SÜ2) required or readiness required |
 
 <a name="scan-details"></a>
 

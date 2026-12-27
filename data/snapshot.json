@@ -1329,18 +1329,18 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3088946",
-      "title": "Front End Developer (SC)",
-      "company": "Stealth IT Consulting",
+      "id": "freelancermap-3075535",
+      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
+      "company": "Xcellent Talents XP GmbH",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/front-end-developer-sc-3088946",
-      "city": "Not Specified",
-      "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
+      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
+      "city": "Nürnberg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-21T11:33:50.000Z",
-      "summary": "Front End Developer (SC) Essential Skills: Active SC Security Clearance (Mandatory) Strong commercial experience as a Front End Developer. Excellent knowledge of JavaScript, TypeScript, React.js, HTML5 and CSS3 . Experience with modern Front End frameworks and component-based arc",
+      "postedAt": "2026-11-19T09:37:10.000Z",
+      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
       "durationMonths": 12,
       "durationEvidence": "12 months (board field)",
       "presentationGroup": "relevantRestricted",
@@ -1352,11 +1352,11 @@
         }
       ],
       "matchedSkills": [
-        "TypeScript"
+        "Node.js"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "typescript",
+          "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
           "source": null
