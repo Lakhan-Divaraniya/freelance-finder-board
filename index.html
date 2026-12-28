@@ -7,6 +7,8 @@
 <title>Freelance Finder · Remote developer contracts from India</title>
 <meta name="description" content="Find remote freelance developer contracts across India and Europe. Filter by technology, India eligibility and duration, save leads and prepare questions for recruiters.">
 <link rel="stylesheet" href="./board.css">
+<link rel="alternate" type="application/rss+xml" title="All freelance leads" href="./feed.xml">
+<link rel="alternate" type="application/rss+xml" title="India allowed, excluding hybrid" href="./india.xml">
 <script defer src="./board.js"></script>
 </head>
 <body>
@@ -14,42 +16,67 @@
 <header>
   <nav class="wrap">
     <a class="brand" href="./"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#d5ff80"/><path d="M7 28l7-15 15-6-7 15z" fill="#102e2b"/><circle cx="18" cy="18" r="3" fill="#d5ff80"/></svg>Freelance Finder</a>
-    <button id="saved" aria-pressed="false">Saved <span id="savedCount">0</span></button>
+    <div class="navigation">
+      <button id="alerts" aria-expanded="false" aria-controls="watch">Searches <span id="changes"></span></button>
+      <button id="saved" aria-pressed="false">Tracker <span id="savedCount">0</span></button>
+    </div>
   </nav>
   <div class="hero wrap">
-    <svg class="globe" viewBox="0 0 400 255" fill="none" stroke="currentColor" aria-hidden="true">
-      <defs><clipPath id="earth"><circle cx="210" cy="132" r="113"/></clipPath></defs>
-      <g transform="rotate(-23 210 132)" clip-path="url(#earth)">
-        <circle cx="210" cy="132" r="112"/><ellipse cx="210" cy="132" rx="92" ry="112"/><ellipse cx="210" cy="132" rx="55" ry="112"/>
-        <path d="M210 20v224M98 132h224M109 83Q210 106 311 83M109 181Q210 158 311 181M134 48Q210 68 286 48M134 216Q210 196 286 216"/>
-      </g>
-      <path stroke="#d5ff80" stroke-width="2" d="M122 89Q210 0 269 139" stroke-dasharray="5 5"/>
-      <g fill="#d5ff80" stroke="#102e2b" stroke-width="4"><circle cx="122" cy="89" r="7"/><circle cx="269" cy="139" r="8"/></g>
-      <ellipse cx="210" cy="132" rx="188" ry="37" transform="rotate(-23 210 132)"/>
-    </svg>
-    <p class="kicker">EUROPE + INDIA &nbsp; / &nbsp; DEVELOPER CONTRACTS</p>
-    <h1>Find remote work<br><em>from India.</em></h1>
-    <p>Looking for 6+ months of B2B work? See what each listing confirms and what to ask.</p>
+    <div class="intro">
+      <p class="kicker">EUROPE + INDIA &nbsp; / &nbsp; DEVELOPER CONTRACTS</p>
+      <h1>Find remote work<br><em>from India.</em></h1>
+      <p>Compare pay, check B2B terms and track your applications.</p>
+    </div>
+    <div class="stats" aria-label="Quick filters">
+      <button id="indiaQuick"><b>—</b>India allowed <span>↗</span></button>
+      <button id="payQuick"><b>—</b>Pay listed <span>↗</span></button>
+      <button id="freshQuick"><b>—</b>Past 7 days <span>↗</span></button>
+    </div>
   </div>
 </header>
 <main class="wrap">
-  <section class="panel" aria-label="Search contracts">
+  <section id="watch" class="panel" hidden>
+    <h2>Saved searches</h2>
+    <p>New counts compare the latest scan with your last visit to each search. Saved searches stay on this device.</p>
+    <div id="watchList"></div>
+    <div class="feeds"><strong>Get updates in your RSS reader</strong>
+      <button id="allFeed">Copy all leads feed</button><button id="indiaFeed">Copy India feed</button>
+      <p>The India feed excludes hybrid listings. Check contract terms separately.</p>
+    </div>
+  </section>
+  <section id="tracker" class="panel" hidden>
+    <div class="info"><h2>Application tracker</h2><button id="back">Back to search</button></div>
+    <p>Stages, notes and follow-ups stay in this browser, even when a listing leaves the board.</p>
+    <div id="stages"></div>
+    <div class="options"><label><input type="checkbox" id="due"> Follow-up due</label><button id="narrow" aria-expanded="false" aria-controls="filters">Filters</button><button id="export">Download tracker CSV</button></div>
+  </section>
+  <section id="filters" class="panel" aria-label="Search contracts">
     <div class="controls">
-      <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input type="search" id="query" placeholder="Search roles, companies or locations" aria-label="Search roles, companies or locations"></label>
+      <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input type="search" id="query" placeholder="Search roles or companies" aria-label="Search roles, companies or locations"></label>
       <select id="status" aria-label="Eligibility">
         <option value="">All leads</option><option value="india">India allowed</option><option value="confirmed">Confirmed matches</option><option value="check">Needs verification</option><option value="excluded">Not eligible</option>
       </select>
       <select id="order" aria-label="Sort listings"><option value="">Best match</option><option value="date">Newest first</option><option value="term">Longest first</option></select>
     </div>
+    <div class="skillHeading"><span>Choose one or more skills</span><label><input type="checkbox" id="all"> Require every selected skill</label></div>
     <div id="skills" aria-label="Filter by skill"></div>
-    <div class="options"><label><input type="checkbox" id="term"> 6+ months listed</label><label><input type="checkbox" id="remote"> Hide hybrid</label><label><input type="checkbox" id="week"> Past 7 days</label><button id="reset">Reset</button></div>
+    <div class="options"><label><input type="checkbox" id="term"> 6+ months listed</label><label><input type="checkbox" id="remote"> Hide hybrid</label><label><input type="checkbox" id="week"> Past 7 days</label><label><input type="checkbox" id="paid"> Pay listed</label><button id="reset">Reset</button></div>
   </section>
-  <div class="info"><h2 id="results" tabindex="-1" aria-live="polite">Loading contracts…</h2><button id="share">Copy search link ↗</button></div>
+  <div class="info"><h2 id="results" tabindex="-1" aria-live="polite">Loading contracts…</h2><div id="tools"><button id="pin">＋ Save search</button><button id="share">Copy search link ↗</button></div></div>
   <details id="scan"><summary id="updated">Scan details</summary><p id="coverage"></p><p>Confirmed matches require evidence of remote work from India, B2B terms, a core skill and a 6+ month term. India allowed covers location only. Check the original posting before applying. The default view hides ineligible roles.</p></details>
   <div id="cards"></div>
   <button id="more" hidden>Show more</button>
-  <footer>Saved leads stay in this browser. <a href="https://github.com/Lakhan-Divaraniya/freelance-finder-board">View listings on GitHub ↗</a></footer>
+  <footer><div>Sources include <a href="https://himalayas.app/">Himalayas</a> and <a href="https://remotejobs.org/">RemoteJobs.org</a>.</div><a href="./feed.xml">RSS feed</a> <a href="https://github.com/Lakhan-Divaraniya/freelance-finder-board">View listings on GitHub ↗</a></footer>
 </main>
+<dialog id="editor">
+  <form id="editForm">
+    <h2>Track application</h2><p id="editing"></p>
+    <label>Stage<select id="stage"></select></label>
+    <label>Follow up on<input type="date" id="follow"></label>
+    <label>Private notes<textarea id="notes" maxlength="4000" rows="5" placeholder="Recruiter, rate, next steps…"></textarea></label>
+    <div class="info"><button type="button" id="cancel">Cancel</button><button class="primary">Save changes</button></div>
+  </form>
+</dialog>
 <dialog id="message"><form method="dialog"><button>Close</button></form><h2>Copy manually</h2><textarea readonly rows="7" aria-label="Text to copy"></textarea></dialog>
 <div role="status" id="toast"></div>
 </body>

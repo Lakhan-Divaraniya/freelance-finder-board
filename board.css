@@ -96,3 +96,84 @@ article a{padding:10px 3px}
 h3{font-size:19px}
 footer{font-size:13px}
 }
+[hidden]{display:none!important}
+.navigation,.stats,.watchRow,.feeds,#stages,.log,#tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.navigation{font-size:14px}
+#changes,.new{color:var(--accent)}
+.hero{flex-direction:row;justify-content:space-between;align-items:center;padding:35px 0 96px;gap:18px}
+.hero .intro p:last-child{max-width:100%;font-size:16px}
+h1{font-size:clamp(42px,5.3vw,68px)}
+.stats{width:39%;gap:8px}
+.stats button{flex:1;background:#ffffff09;border:1px solid #ffffff33;color:#f4fff9;text-align:left;font-size:13px;padding:18px 12px;border-radius:14px;white-space:nowrap}
+.stats button:hover{background:#ffffff17;text-decoration:none}
+.stats b{display:block;font-size:35px;color:var(--accent);line-height:1.2;margin-bottom:7px;letter-spacing:-1px}
+.stats span{color:#a5c5b9;margin-left:3px}
+#skills button{padding:7px 14px}
+.panel + .panel:not([hidden]){margin-top:16px}
+#watch[hidden] + #tracker[hidden] + .panel{margin-top:-60px}
+#watch[hidden] + #tracker:not([hidden]){margin-top:-60px}
+#watch p,#tracker p,dialog p{font-size:14px;color:var(--muted)}
+#watchList{margin:14px 0}
+.watchRow{border-top:1px solid var(--line);padding:6px 0;font-size:14px}
+.watchRow button:first-child{color:var(--green);text-align:left;overflow-wrap:anywhere}
+.watchRow button:last-child,.log button:last-child{margin-left:auto;color:#813f26}
+.feeds{background:#edf4ed;border-radius:12px;padding:14px;font-size:14px}
+.feeds p{width:100%}
+.feeds button,#export,.log button{background:white;border:1px solid var(--line);font-size:13px}
+#tracker .info,dialog .info{margin-top:0}
+#stages{margin:16px 0;font-size:14px}
+#stages button{background:#eff3f2}
+#stages [aria-pressed=true],.primary{background:var(--ink);color:white}
+#export{margin-left:auto}
+button:disabled{opacity:.5;cursor:default}
+.log{grid-column:1/-1;background:#f4f6f2;padding:12px;border-radius:9px;font-size:14px}
+.log p{white-space:pre-wrap;width:100%}
+.due{color:#953917;font-weight:700}
+#editor{color:var(--ink);padding:24px}
+#editor::backdrop{background:#102e2b99}
+#editor label{display:grid;gap:5px;margin:14px 0;font-size:14px;font-weight:600}
+#editor select,#editor input,#editor textarea{border:1px solid #b3c4bd;border-radius:9px;width:100%;padding:10px;font-size:16px;background:white;font-weight:400;min-width:0}
+#tools{gap:20px}
+#tools #pin{border:1px solid #bacfc5;padding:7px 12px;background:white}
+.pay{display:block;color:var(--green);font-size:15px;margin-top:7px}
+.new{background:var(--ink);padding:1px 8px;border-radius:5px}
+.actions a:last-child{background:none;color:var(--muted);font-size:13px;padding:3px 0;font-weight:500}
+@media(max-width:1000px){
+.stats{width:43%}.stats button{padding:14px 9px}.stats span{display:none}
+}
+@media(max-width:820px){
+.hero{flex-direction:column;align-items:flex-start;padding:26px 0 82px}
+.stats{width:100%;max-width:510px}
+.stats button{padding:10px 13px}
+.stats b{font-size:24px;margin:0}
+}
+@media(max-width:700px){
+.navigation{gap:3px;font-size:12px}
+.navigation button,#saved{padding:7px 6px;font-size:12px}
+.brand{font-size:16px;gap:4px}.brand svg{width:22px}
+h1{font-size:clamp(36px,10vw,46px);margin:10px 0}
+.hero .intro p:last-child{font-size:14px}
+.hero{gap:14px}
+.stats button{font-size:12px;padding:9px;white-space:normal}
+#skills button{padding:6px 9px}
+.info{flex-wrap:wrap;gap:8px}
+#tools{gap:12px}#tools #pin{padding:5px 8px}
+#stages{gap:5px}#stages button{padding:6px;font-size:13px}
+.actions a:last-child{flex-basis:100%;text-align:left}
+.watchRow button:first-child{padding-left:0}
+.feeds{gap:5px}
+}
+@media(max-width:380px){
+nav{height:auto;min-height:65px;flex-wrap:wrap;padding:8px 0}.brand svg{display:none}
+.kicker{letter-spacing:.5px}
+}
+.tracking .hero{display:none}
+.tracking nav{height:80px}
+.tracking header{padding-bottom:80px}
+.stats{align-items:stretch}
+.skillHeading{display:flex;align-items:center;flex-wrap:wrap;gap:5px 20px;color:var(--muted);font-size:13px;margin-top:16px}
+.skillHeading label{cursor:pointer;display:flex;align-items:center;gap:5px}
+.skillHeading input{accent-color:var(--green);margin:0;width:15px;height:15px}
+#skills{margin-top:9px}
+#narrow{color:var(--green);font-size:13px}
+@media(max-width:380px){.stats button{font-size:11px;padding:8px 5px}}

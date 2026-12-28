@@ -2,6 +2,85 @@
   "actionableConfirmed": [],
   "relevantNeedsVerification": [
     {
+      "id": "himalayas-icorepioneer-asp-net-developer",
+      "title": "ASP.NET Developer",
+      "company": "iCore",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/icorepioneer/jobs/asp-net-developer",
+      "applyUrl": "https://himalayas.app/companies/icorepioneer/jobs/asp-net-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-26T19:31:53.000Z",
+      "summary": "ASP.NET Developer Graduate of Information Technology/Computer Engineering or any similar course. Has 1+ years of prior work experience in ASP.net. Know how to use version control, can work front-end and back-end and Has a great knowledge of Industry coding standards/best practice",
+      "durationMonths": 6,
+      "durationEvidence": "6 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
+      "trustGateCode": "engagement_not_b2b",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        ".NET"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": ".net",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "remotejobs-fc079c61-7371-44f6-99e2-d7cd211d218d",
+      "title": "Senior PHP Developer, AI-assisted (part-time contract)",
+      "company": "NetworkTigers, Inc.",
+      "portal": "RemoteJobs.org",
+      "portalUrl": "https://remotejobs.org/remote-jobs/senior-php-developer-ai-assisted-part-time-contract-networktigers-inc",
+      "applyUrl": "https://remotejobs.org/remote-jobs/senior-php-developer-ai-assisted-part-time-contract-networktigers-inc",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-22T04:09:26.000Z",
+      "summary": "Senior PHP Developer, AI-assisted (part-time contract) Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, ",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
+      "trustGateCode": "ask_about_duration",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "PHP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "php",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-aida-recruitment-full-stack-java-engineer-india",
       "title": "Full Stack Java Engineer (India)",
       "company": "AIDA Recruitment",
@@ -43,6 +122,51 @@
         },
         {
           "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-databaum-freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-st",
+      "title": "Freelance Flutter Developer: Build Mobile App from Figma, API Integration and St",
+      "company": "databaum",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/databaum/jobs/freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-st",
+      "applyUrl": "https://himalayas.app/companies/databaum/jobs/freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-st?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-07T22:26:27.000Z",
+      "summary": "Freelance Flutter Developer: Build Mobile App from Figma, API Integration and St Freelance Flutter Developer: Build Mobile App from Figma, API Integration and Store Launch Engagement: Fixed-price freelance contract, paid in two instalments, each tied to a live production deployme",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
+      "trustGateCode": "ask_about_duration",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Flutter"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "flutter",
           "inTitle": true,
           "inDescription": false,
           "source": "title"
@@ -132,7 +256,8 @@
       "trustGateCode": "engagement_not_b2b",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "React"
+        "React",
+        "Flutter"
       ],
       "skillMatchEvidence": [
         {
@@ -152,6 +277,12 @@
           "inTitle": false,
           "inDescription": true,
           "source": "responsibilities"
+        },
+        {
+          "skill": "flutter",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
         }
       ],
       "indiaAllowed": true,
@@ -260,6 +391,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-29T13:10:10.000Z",
       "summary": "Java Coding Specialist - Freelance AI Trainer Project Are you a coding expert fluent in Java eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s A",
+      "publicPay": "USD 8–65 / hour",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
       "trustGateCode": "ask_about_duration",
@@ -270,6 +402,45 @@
       "skillMatchEvidence": [
         {
           "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-mactores-aws-devops-engineer-freelancer-3613762119",
+      "title": "AWS DevOps Engineer (Freelancer)",
+      "company": "Mactores",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/mactores/jobs/aws-devops-engineer-freelancer-3613762119",
+      "applyUrl": "https://himalayas.app/companies/mactores/jobs/aws-devops-engineer-freelancer-3613762119?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-19T18:07:03.000Z",
+      "summary": "AWS DevOps Engineer (Freelancer) Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. O",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
+      "trustGateCode": "ask_about_duration",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "devops",
           "inTitle": true,
           "inDescription": false,
           "source": "title"
@@ -311,6 +482,51 @@
       "skillMatchEvidence": [
         {
           "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-icorepioneer-php-developer",
+      "title": "PHP Developer",
+      "company": "iCore",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/icorepioneer/jobs/php-developer",
+      "applyUrl": "https://himalayas.app/companies/icorepioneer/jobs/php-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-27T19:30:41.000Z",
+      "summary": "PHP Developer Brief description : Develop new user-facing features Maintain quality and ensure responsiveness of applications Ensuring cross-browser compatibility and performance Follows coding standards, builds appropriate unit tests Collaborate with cross-functional teams to de",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "PHP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "php",
           "inTitle": true,
           "inDescription": false,
           "source": "title"
@@ -438,6 +654,12 @@
           "inTitle": false,
           "inDescription": true,
           "source": "requirements"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
         }
       ],
       "indiaAllowed": true,
@@ -457,13 +679,13 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680",
       "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/senior-front-end-engineer-remote-8476835680?utm_source=api",
-      "city": "Argentina",
-      "country": "Argentina, Brazil, Colombia, India, Mexico, Pakistan",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
       "postedAt": "2026-12-24T19:31:27.000Z",
       "summary": "Senior Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JO",
+      "publicPay": "CAD 50,000–85,000 / year",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -495,6 +717,102 @@
           "India",
           "Mexico",
           "Pakistan"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-integrated-technology-strategies-sr-devops-platform-engr-2311236902",
+      "title": "SR DevOps Platform Engr.",
+      "company": "Integrated Technology Strategies",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/integrated-technology-strategies/jobs/sr-devops-platform-engr-2311236902",
+      "applyUrl": "https://himalayas.app/companies/integrated-technology-strategies/jobs/sr-devops-platform-engr-2311236902?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-23T19:30:32.000Z",
+      "summary": "SR DevOps Platform Engr. Integrated Technology Strategies is a provider of information technology consulting, digital transformation, improving business performance, developing strategies and enhancing value is at the core of what we are. Integrated Technology Strategies is looki",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "java",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "remotejobs-718d5ec6-cf92-4e2e-913b-e907016a6fdb",
+      "title": "Python Coding AI Trainer",
+      "company": "Code4AI",
+      "portal": "RemoteJobs.org",
+      "portalUrl": "https://remotejobs.org/remote-jobs/python-coding-ai-trainer-code4ai",
+      "applyUrl": "https://remotejobs.org/remote-jobs/python-coding-ai-trainer-code4ai",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-19T19:09:12.000Z",
+      "summary": "Python Coding AI Trainer Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open e",
+      "publicPay": "USD 55–125 / hour",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
         ],
         "remoteAvailability": true,
         "hybridRemote": false
@@ -664,6 +982,51 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-uvation-azure-devops-engineer",
+      "title": "Azure DevOps Engineer",
+      "company": "uvation",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/uvation/jobs/azure-devops-engineer",
+      "applyUrl": "https://himalayas.app/companies/uvation/jobs/azure-devops-engineer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-07T16:53:02.000Z",
+      "summary": "Azure DevOps Engineer Job Overview: We are seeking a skilled and experienced Azure DevOps Engineer with a strong background in Linux administration to join our dynamic team. The ideal candidate will be responsible for managing and optimizing our Azure cloud infrastructure, ensuri",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-newpage-solutions-inc-java-architect-at-100-remote",
       "title": "Java Architect at 100% Remote",
       "company": "NewPage Solutions Inc",
@@ -715,8 +1078,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127",
       "applyUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127?utm_source=api",
-      "city": "American Samoa",
-      "country": "American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia, Bahamas, Bangladesh, Barbados, Belize, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, Cayman Islands, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Fiji, French Polynesia, Grenada, Guam, Guatemala, Guyana, Haiti, Honduras, Hong Kong, India, Indonesia, Jamaica, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Mexico, Micronesia, Federated States of, Mongolia, Montserrat, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Nicaragua, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Puerto Rico, Russian Federation, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, Singapore, Solomon Islands, South Georgia and the South Sandwich Islands, South Korea, Sri Lanka, Suriname, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Trinidad and Tobago, Turks and Caicos Islands, Tuvalu, United States Minor Outlying Islands, Uruguay, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -761,8 +1123,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/java-engineer",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/java-engineer?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -807,8 +1168,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -874,8 +1234,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api",
-      "city": "Germany",
-      "country": "Germany, India, United States",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -923,14 +1282,58 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-sme-careers-c-engineer-364472060",
+      "title": "C# Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060?utm_source=api",
+      "country": "India + other locations",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T08:55:43.000Z",
+      "summary": "C# Engineer This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        ".NET"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": ".net",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Brazil",
+          "Cambodia",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Malaysia"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-sme-careers-angular-engineer",
       "title": "Angular Engineer",
       "company": "SME Careers",
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer?utm_source=api",
-      "city": "Germany",
-      "country": "Germany, India, United States",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -971,14 +1374,58 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-sme-careers-php-engineer",
+      "title": "PHP Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/php-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/php-engineer?utm_source=api",
+      "country": "India + other locations",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T02:06:49.000Z",
+      "summary": "PHP Engineer As a PHP Engineer, you will work remotely on an hourly paid basis to review AI-generated PHP code, backend designs, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engineering problems. You ",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "PHP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "php",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Brazil",
+          "Cambodia",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Malaysia"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-sme-careers-react-native-engineer",
       "title": "React Native Engineer",
       "company": "SME Careers",
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/react-native-engineer",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/react-native-engineer?utm_source=api",
-      "city": "Germany",
-      "country": "Germany, India, United States",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -1025,8 +1472,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/android-engineer-kotlin-and-java",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/android-engineer-kotlin-and-java?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Bhutan, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -1071,8 +1517,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/react-and-next-js-engineer",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/react-and-next-js-engineer?utm_source=api",
-      "city": "Germany",
-      "country": "Germany, India, United States",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -1112,8 +1557,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/python-engineer",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/python-engineer?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -1228,6 +1672,57 @@
       "skillMatchEvidence": [
         {
           "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-applicantz-aws-devops-engineer",
+      "title": "AWS Devops Engineer",
+      "company": "Applicantz",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/applicantz/jobs/aws-devops-engineer",
+      "applyUrl": "https://himalayas.app/companies/applicantz/jobs/aws-devops-engineer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T17:06:29.000Z",
+      "summary": "AWS Devops Engineer Looking for 7 yrs + experience as an AWS Devops Engineer. Nice to have experience with .net , python or other programming languages. 7yrs + AWS Devops Engineer Nice to have exp in programming languages and automation All your information will be kept confident",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "devops",
           "inTitle": true,
           "inDescription": false,
           "source": "title"
@@ -1387,14 +1882,58 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-caminosoft-ai-net-and-c-software-developer",
+      "title": ".NET and C# Software Developer",
+      "company": "Caminosoft AI",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/caminosoft-ai/jobs/net-and-c-software-developer",
+      "applyUrl": "https://himalayas.app/companies/caminosoft-ai/jobs/net-and-c-software-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-27T16:57:55.000Z",
+      "summary": ".NET and C# Software Developer We are seeking a highly skilled .NET and C# Software Developer to join our team in India . In this role, you will work on developing, testing, and maintaining software applications using .NET and C# technologies. Job Description/ Responsibilities: D",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        ".NET"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": ".net",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-tracklings-remote-full-stack-django-react-developer-non-us-non-eu-position-fully-remote-512882290",
       "title": "Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE",
       "company": "Tracklings",
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/tracklings/jobs/remote-full-stack-django-react-developer-non-us-non-eu-position-fully-remote-512882290",
       "applyUrl": "https://himalayas.app/companies/tracklings/jobs/remote-full-stack-django-react-developer-non-us-non-eu-position-fully-remote-512882290?utm_source=api",
-      "city": "Afghanistan",
-      "country": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -1446,13 +1985,13 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253",
       "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api",
-      "city": "Argentina",
-      "country": "Argentina, Brazil, Colombia, India, Mexico, Pakistan",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
       "postedAt": "2026-11-21T19:30:28.000Z",
       "summary": "Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JOIN US? ",
+      "publicPay": "CAD 40,000–65,000 / year",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -1503,8 +2042,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/curotec/jobs/senior-full-stack-engineer-laravel-reactjs",
       "applyUrl": "https://himalayas.app/companies/curotec/jobs/senior-full-stack-engineer-laravel-reactjs?utm_source=api",
-      "city": "Belize",
-      "country": "Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Honduras, India, Mexico, Panama, Paraguay, Peru, United States, Uruguay",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -1523,6 +2061,12 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": "php",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
         }
       ],
       "indiaAllowed": true,
@@ -1652,7 +2196,8 @@
         }
       ],
       "matchedSkills": [
-        "Angular"
+        "Angular",
+        ".NET"
       ],
       "skillMatchEvidence": [
         {
@@ -1660,6 +2205,18 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": ".net",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
         }
       ],
       "indiaAllowed": false,
@@ -1740,11 +2297,25 @@
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular"
+        "Angular",
+        ".NET",
+        "DevOps"
       ],
       "skillMatchEvidence": [
         {
           "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": ".net",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "devops",
           "inTitle": true,
           "inDescription": false,
           "source": "title"
@@ -1777,7 +2348,8 @@
       "eligibilityRestrictions": [],
       "matchedSkills": [
         "TypeScript",
-        "Python"
+        "Python",
+        "DevOps"
       ],
       "skillMatchEvidence": [
         {
@@ -1797,6 +2369,18 @@
           "inTitle": false,
           "inDescription": true,
           "source": "responsibilities"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
       "indiaAllowed": false,
@@ -1842,6 +2426,12 @@
           "inTitle": false,
           "inDescription": true,
           "source": "requirements"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
         }
       ],
       "indiaAllowed": false,
@@ -1922,7 +2512,8 @@
       ],
       "matchedSkills": [
         "Angular",
-        "TypeScript"
+        "TypeScript",
+        "DevOps"
       ],
       "skillMatchEvidence": [
         {
@@ -1936,6 +2527,12 @@
           "inTitle": false,
           "inDescription": true,
           "source": "responsibilities"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
       "indiaAllowed": false,
@@ -1986,6 +2583,12 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
         }
       ],
       "indiaAllowed": false,
@@ -2010,6 +2613,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-16T01:14:04.000Z",
       "summary": "Contract Full-Stack Engineer (Electron, TypeScript) We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints ",
+      "publicPay": "USD 45–60 / hour",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -2096,6 +2700,50 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-motu-novu-llc-php-developer-flex-time-global",
+      "title": "PHP Developer (Flex-Time) (Remote/Global)",
+      "company": "Motu Novu LLC",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global",
+      "applyUrl": "https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-10T00:43:22.000Z",
+      "summary": "PHP Developer (Flex-Time) (Remote/Global) Basics Type: Independent Contractor Schedule: Flex-Time (15-25 hours / week) Education: Bachelor Degree in Computer Science, or a similar field, or equivalent experience Experience: 1-3 years or More Location: Remote (Global) Motu Novu se",
+      "publicPay": "USD 35–50 / hour",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "PHP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "php",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "himalayas-inv-swe-infrastructure-specialist-js-ts-python-freelance-ai-trainer-project",
       "title": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project",
       "company": "Invisible Technologies",
@@ -2109,6 +2757,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-06T17:08:59.000Z",
       "summary": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project Are you a software engineer with deep infrastructure expertise and a systems-level mindset eager to shape the future of AI? Large-scale language models are increasingly responsible for reasoning about rea",
+      "publicPay": "USD 80–150 / hour",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -2129,6 +2778,71 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-micro1-senior-software-engineer-320247539",
+      "title": "Senior Software Engineer",
+      "company": "micro1",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T20:23:44.000Z",
+      "summary": "Senior Software Engineer Job Title: Senior Software Engineer Job Type: Contractor (~15 hrs a week) Location: Remote (Globally) Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perfo",
+      "publicPay": "USD 80–120 / hour",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
       "indiaAllowed": false,
@@ -2271,6 +2985,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T21:47:23.000Z",
       "summary": "AI Training Specialist - Python Developer About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies an",
+      "publicPay": "USD 15–45 / hour",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -2649,7 +3364,8 @@
         "Angular",
         "TypeScript",
         "Python",
-        "Java"
+        "Java",
+        "DevOps"
       ],
       "skillMatchEvidence": [
         {
@@ -2675,6 +3391,12 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
       "indiaAllowed": false,
@@ -2707,7 +3429,8 @@
       "matchedSkills": [
         "Angular",
         "TypeScript",
-        "Java"
+        "Java",
+        "DevOps"
       ],
       "skillMatchEvidence": [
         {
@@ -2733,6 +3456,60 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087773",
+      "title": "Softwareentwickler (m/w/d)",
+      "company": "Tempton Next Level Experts GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/softwareentwickler-m-w-d-3087773",
+      "city": "Grünheide (Mark)",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-17T08:58:12.000Z",
+      "summary": "Softwareentwickler (m/w/d) Für ein Projekt im Automotive- und Produktionsumfeld suchen wir einen erfahrenen Senior Software Development Engineer / Technical Lead (m/w/d) . Im Fokus stehen die Entwicklung und Optimierung skalierbarer Softwareanwendungen mit C#/.NET Core, Angular o",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        ".NET"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
       "indiaAllowed": false,
@@ -2818,7 +3595,8 @@
         "TypeScript",
         "React",
         "Python",
-        "Java"
+        "Java",
+        ".NET"
       ],
       "skillMatchEvidence": [
         {
@@ -2856,6 +3634,18 @@
           "inTitle": false,
           "inDescription": true,
           "source": "requirements"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
         }
       ],
       "indiaAllowed": false,
@@ -2915,6 +3705,12 @@
           "inTitle": true,
           "inDescription": false,
           "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
         }
       ],
       "indiaAllowed": false,
@@ -2946,7 +3742,8 @@
       "eligibilityRestrictions": [],
       "matchedSkills": [
         "Angular",
-        "TypeScript"
+        "TypeScript",
+        ".NET"
       ],
       "skillMatchEvidence": [
         {
@@ -2960,6 +3757,12 @@
           "inTitle": false,
           "inDescription": true,
           "source": "responsibilities"
+        },
+        {
+          "skill": ".net",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
       "indiaAllowed": false,
@@ -2990,7 +3793,8 @@
       "trustGateCode": "duration_short",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "TypeScript",
+        "DevOps"
       ],
       "skillMatchEvidence": [
         {
@@ -3001,6 +3805,18 @@
         },
         {
           "skill": "typescript",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "devops",
           "inTitle": true,
           "inDescription": false,
           "source": "title"
@@ -3015,6 +3831,121 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3087038",
+      "title": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten",
+      "company": "nemensis AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-datenplattform-m-w-d-unternehmen-mit-sozialversicherungspflichtig-beschaeftigten",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-15T16:32:22.000Z",
+      "summary": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten Für unseren Kunden suchen wir einen „Senior DevOps Engineer mit Schwerpunkt Datenplattform“ (m/w/d) WICHTIG: Eine Beauftragung ist ausschließlich über Unternehmen möglich, die sozi",
+      "durationMonths": 4,
+      "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "TypeScript",
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": ".net",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-pradeepit-consulting-services-pvt-ltd-devops",
+      "title": "DevOps",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/devops",
+      "applyUrl": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/devops?utm_source=api",
+      "country": "India + other locations",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-01T16:56:29.000Z",
+      "summary": "DevOps This position is within a project with one of the foundational LLM companies. The goal is to assist these foundational LLM companies in enhancing their Large Language Models. One way we help these companies improve their models is by providing them with high-quality propri",
+      "durationMonths": 1,
+      "durationEvidence": "1 month",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Egypt",
+          "Ghana",
+          "India",
+          "Kenya",
+          "Mexico",
+          "Nigeria",
+          "Pakistan"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "solcom-1086659",
       "title": "Java Entwickler (m/w/d)",
       "company": "SOLCOM",
@@ -3025,7 +3956,7 @@
       "remote": false,
       "remoteJob": false,
       "hybridRemote": false,
-      "postedAt": "2026-12-28T16:17:10.000Z",
+      "postedAt": "2026-12-28T17:15:20.000Z",
       "summary": "Projekt-Nr. 1086659 - Java Entwickler (m/w/d) Ragnar&ouml;k ist ein Projekt zur Anbindung eines neuen Custodians / WP-Verwahrers mit der sp&auml;teren Migration aller WP-Best&auml;nde vom heutigen Verwahrer. Aufgabe: Technische Umsetzung Anforderungen: Java Cloud native Domain & ",
       "durationMonths": 3,
       "durationEvidence": "3 monate",
@@ -3097,8 +4028,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation",
       "applyUrl": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -3145,8 +4075,7 @@
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api",
-      "city": "Albania",
-      "country": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -3154,6 +4083,7 @@
       "summary": "AI Developer - Fully Remote | Up to $140/hr About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack",
       "durationMonths": 1,
       "durationEvidence": "short engagement wording",
+      "publicPay": "USD 40–140 / hour",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -3246,63 +4176,13 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3087038",
-      "title": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten",
-      "company": "nemensis AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-datenplattform-m-w-d-unternehmen-mit-sozialversicherungspflichtig-beschaeftigten",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-15T16:32:22.000Z",
-      "summary": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten Für unseren Kunden suchen wir einen „Senior DevOps Engineer mit Schwerpunkt Datenplattform“ (m/w/d) WICHTIG: Eine Beauftragung ist ausschließlich über Unternehmen möglich, die sozi",
-      "durationMonths": 4,
-      "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": "incidental"
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "requirements"
-        }
-      ],
-      "indiaAllowed": false,
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "himalayas-turing-swe-bench-data-engineer-data-scientist",
       "title": "SWE Bench – Data Engineer/Data Scientist",
       "company": "Turing",
       "portal": "Himalayas",
       "portalUrl": "https://himalayas.app/companies/turing/jobs/swe-bench-data-engineer-data-scientist",
       "applyUrl": "https://himalayas.app/companies/turing/jobs/swe-bench-data-engineer-data-scientist?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "country": "India + other locations",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
@@ -3379,102 +4259,6 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-turing-mle-bench-data-analyst",
-      "title": "MLE Bench – Data Analyst",
-      "company": "Turing",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/turing/jobs/mle-bench-data-analyst",
-      "applyUrl": "https://himalayas.app/companies/turing/jobs/mle-bench-data-analyst?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-04T22:10:13.000Z",
-      "summary": "MLE Bench – Data Analyst Role Overview We are looking for experienced Data Analysts (MLE Bench) to contribute to benchmark-driven evaluation projects focused on real-world machine learning systems. This role involves hands-on analytical work with production-like datasets, metrics",
-      "durationMonths": 3,
-      "durationEvidence": "3 months",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Python"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "python",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "requirements"
-        }
-      ],
-      "indiaAllowed": true,
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Bangladesh",
-          "Brazil",
-          "Egypt",
-          "Ghana",
-          "India",
-          "Kenya",
-          "Mexico",
-          "Nigeria"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-turing-technical-content-writer",
-      "title": "Technical Content Writer",
-      "company": "Turing",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/turing/jobs/technical-content-writer",
-      "applyUrl": "https://himalayas.app/companies/turing/jobs/technical-content-writer?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-04T19:51:19.000Z",
-      "summary": "Technical Content Writer Role Overview We are looking for a Technical Content Writer who can deliver clear, technically accurate content and support data-driven work with hands-on experience using JSON and public datasets . You’ll analyze datasets to extract business insights and",
-      "durationMonths": 3,
-      "durationEvidence": "3 months",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Python"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "python",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "requirements"
-        }
-      ],
-      "indiaAllowed": true,
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Bangladesh",
-          "Brazil",
-          "Egypt",
-          "Ghana",
-          "India",
-          "Kenya",
-          "Mexico",
-          "Nigeria"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
       },
       "engagementType": "freelance"
     }
