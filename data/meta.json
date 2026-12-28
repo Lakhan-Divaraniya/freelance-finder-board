@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulUpdate": "2026-12-28T16:55:04.935Z",
+  "lastSuccessfulUpdate": "2026-12-28T17:19:17.934Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
@@ -118,6 +118,15 @@
       "Appian",
       "Dynamics 365",
       "WordPress",
+      "Network engineering",
+      "IT infrastructure",
+      "Windows",
+      "Full-stack development",
+      "Technical support",
+      "Data science",
+      "Engineering management",
+      "Automation engineering",
+      "Software engineering",
       "Playwright",
       "Cypress",
       "Selenium",
@@ -138,7 +147,7 @@
   },
   "counts": {
     "actionableConfirmed": 0,
-    "relevantNeedsVerification": 349,
+    "relevantNeedsVerification": 369,
     "relevantRestricted": 12
   },
   "discovery": {
@@ -595,6 +604,17 @@
         "Dynamics 365",
         "WordPress"
       ],
+      "IT & engineering roles": [
+        "Network engineering",
+        "IT infrastructure",
+        "Windows",
+        "Full-stack development",
+        "Technical support",
+        "Data science",
+        "Engineering management",
+        "Automation engineering",
+        "Software engineering"
+      ],
       "Testing & security": [
         "Playwright",
         "Cypress",
@@ -619,5 +639,18 @@
         "failed": 0
       }
     }
+  },
+  "careers": {
+    "cycle": 0,
+    "scheduled": 706,
+    "succeeded": 705,
+    "failed": 1,
+    "watchChecked": 45,
+    "vacancies": 20458,
+    "empty": 42,
+    "activeBoards": 2613,
+    "watchBoards": 1049,
+    "platforms": 15,
+    "leads": 14
   }
 }

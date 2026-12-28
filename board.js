@@ -2,6 +2,7 @@
 const $ = id => document.getElementById(id);
 const keys = ["query", "status", "order", "term", "remote", "week", "paid", "all", "market", "track"];
 const params = new URLSearchParams(location.search);
+let originFilter = "";
 let rows = [], skills = new Set(), limit = 12, onlySaved = false, timeout;
 
 function tag(name, text, className) {
@@ -33,6 +34,7 @@ async function copy(text) {
 }
 function shareURL() {
   const url = new URL(location.pathname, location.origin);
+  if (originFilter) url.searchParams.set("source",originFilter);
   for (const name of [...skills].sort()) url.searchParams.append("skill", name);
   for (const key of keys) {
     const input = $(key);
@@ -44,7 +46,7 @@ function shareURL() {
 const format = (value, time = false) => Date.parse(value) ?
   new Date(value).toLocaleString("en-GB", {dateStyle:"medium", timeStyle:time ? "short" : undefined, timeZone:"Asia/Kolkata"}) : "Date unknown";
 function question(r) {
-  if (r.globalLead || ($("market").value && $("market").value !== "IN")) {
+  if (r.careerBoard || r.globalLead || ($("market").value && $("market").value !== "IN")) {
     const code = $("market").value;
     const base = discovery.countries[code] || (r.indiaAllowed && !code ? "India" : "");
     return "Hi, I’m interested in “" + r.title.trim() + "”. Is the role still open to independent B2B contractors" +
@@ -60,6 +62,7 @@ function question(r) {
 function reason(r) {
   if (r.group === "confirmed") return "India, B2B and duration requirements met";
   if (r.group === "excluded") return r.primaryNonActionableReason || "Outside the search criteria";
+  if (r.careerBoard) return r.primaryNonActionableReason || "Check independent contractor terms";
   if (r.globalLead) return r.durationMonths ? "Confirm B2B terms and working hours" : "Confirm B2B terms and contract length";
   if (r.hybridRemote) return "Check whether on-site visits are required";
   if (!r.indiaAllowed) return "Ask if contractors can work from India";
@@ -144,6 +147,7 @@ function exportCSV() {
 }
 function applySearch(search) {
   const state = new URLSearchParams(search);
+  originFilter = ["careers","freelance"].includes(state.get("source")) ? state.get("source") : "";
   skills = new Set(state.getAll("skill").filter(Boolean));
   for (const key of keys) {
     const input = $(key);
@@ -203,7 +207,7 @@ function drawWatches() {
 function pin() {
   const query = new URL(shareURL()).search;
   if (!watches.some(w => w.query === query)) {
-    const label = [$("market").value, $("track").value, [...skills].sort().join($("all").checked ? " + " : " / "), $("query").value.trim(), $("status").selectedOptions[0]?.text,
+    const label = [originFilter === "careers" ? "Career pages" : originFilter === "freelance" ? "Freelance wording" : "", $("market").value, $("track").value, [...skills].sort().join($("all").checked ? " + " : " / "), $("query").value.trim(), $("status").selectedOptions[0]?.text,
       ...["term","remote","week","paid"].filter(k => $(k).checked).map(k => $(k).parentNode.textContent.trim()),
       $("order").selectedOptions[0]?.text].filter(Boolean).join(" · ");
     watches.push({query,label,seen:filterRows(rows,new URLSearchParams(query)).map(r=>r.id)});
@@ -219,6 +223,7 @@ function card(r) {
   const company = r.company || r.portal;
   const line = tag("div", "", "byline");
   line.append(tag("span", company), tag("span", format(r.postedAt)));
+  if (r.careerBoard) line.append(tag("strong","Career page","direct"));
   const heading = tag("h3", r.title.trim());
   const locations = (r.countryCodes || []).map(code=>discovery.countries[code]).filter(Boolean);
   const selectedCountry = discovery.countries[$("market").value];
@@ -234,6 +239,7 @@ function card(r) {
   if (tags.length>5) chips.append(tag("span","+" + (tags.length-5)));
   if (newIds.has(r.id)) line.prepend(tag("strong","New","new"));
   if (r.publicPay) body.append(tag("strong",r.publicPay,"pay"));
+  if (r.careerEvidence) chips.prepend(tag("span",r.careerEvidence,"kind"));
   body.append(chips);
   const check = tag("div", "", "check");
   const label = r.group === "excluded" ? "Not eligible" : r.group === "confirmed" ? "Confirmed" :
@@ -255,7 +261,10 @@ function card(r) {
       actions.append(link);
     } catch { /* Missing or malformed destination. */ }
   }
-  sourceLink(r.applyUrl || r.portalUrl, r.applyUrl ? "Apply ↗" : "View listing ↗");
+  const countryCode = $("market").value;
+  const employerLink = r.locationLinks?.[countryCode] || r.careerUrl || r.portalUrl;
+  if (r.careerBoard) sourceLink(employerLink,"View opening ↗");
+  else sourceLink(r.applyUrl || r.portalUrl, r.applyUrl ? "Apply ↗" : "View listing ↗");
   const record = records.get(r.id);
   const save = action(record ? "★ " + record.stage : "☆ Save", () => {
     if (records.has(r.id)) return edit(r);
@@ -270,7 +279,8 @@ function card(r) {
   save.setAttribute("aria-pressed", !!record);
   save.setAttribute("aria-label", (record ? "Track " : "Save ") + r.title);
   actions.append(save);
-  sourceLink(r.portalUrl,r.portal + " ↗");
+  if (r.portal === "Career page") actions.append(tag("small","via " + r.careerProvider));
+  else sourceLink(r.portalUrl,r.portal + " ↗");
   el.append(body, check, actions);
   if (onlySaved) {
     const log = tag("div","","log");
@@ -285,9 +295,22 @@ function card(r) {
     }));
     el.append(log);
   }
-  if (r.summary || locations.length) {
+  if (r.summary || locations.length || r.careerBoard) {
     const details = tag("details");
     details.append(tag("summary", "Why this matched"), tag("p", (r.summary || "").trim() + (r.summary?.length >= 279 ? "…" : "")));
+    if (r.careerBoard) {
+      details.append(tag("p","Listed on the employer’s " + r.careerProvider + " board. Confirm the role is still open before applying."));
+      if (new Set(Object.values(r.locationLinks || {})).size>1) {
+        for (const [code,href] of Object.entries(r.locationLinks)) {
+          if (!/^https:\/\//.test(href)) continue;
+          const a = tag("a",discovery.countries[code] + " ↗");
+          a.href = href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          details.append(a);
+        }
+      }
+    }
     if (locations.length) details.append(tag("p","Applicant locations · " + locations.join(", ")));
     for (const name of r.matchedSkills || []) {
       const evidence = r.skillMatchEvidence?.find(x => x.skill.toLowerCase() === name.toLowerCase());
@@ -405,6 +428,8 @@ function filterRows(list, state, tracking = false) {
     }
     if (status === "india" ? !r.indiaAllowed || r.group === "excluded" :
         status ? r.group !== status : !tracking && r.group === "excluded") return false;
+    if (state.get("source") === "careers" && !r.careerBoard) return false;
+    if (state.get("source") === "freelance" && r.careerEvidence !== "Freelance wording") return false;
     if (!matchesMarket(r,state.get("market"))) return false;
     const track = state.get("track");
     if (track && !r.matchedSkills?.some(s=>discovery.stacks[track]?.includes(s))) return false;
@@ -426,6 +451,11 @@ function render() {
   updateSaved();
   const list = onlySaved ? [...records.values()].map(x => x.row) : rows;
   const state = new URL(shareURL()).searchParams;
+  for (const btn of $("origins").children) btn.setAttribute("aria-pressed",btn.dataset.origin===originFilter);
+  $("sourceNote").hidden = !originFilter;
+  $("sourceNote").textContent = originFilter === "freelance" ?
+    "Career openings with explicit freelance or independent contractor language. Verify eligibility with each employer." :
+    "These roles come from company hiring pages. A contract can also mean fixed-term employment. Check B2B terms before applying.";
   const status = state.get("status");
   const matches = filterRows(list, state, onlySaved);
   if (!onlySaved) {
@@ -488,6 +518,19 @@ async function start() {
   const stale = Date.now() - Date.parse(meta.lastSuccessfulUpdate) > 24 * 3600000;
   $("updated").textContent = (stale ? "Older snapshot · " : "Updated ") + format(meta.lastSuccessfulUpdate,true) + " IST · " +
     (meta.coverage?.partial ? "Partial scan" : "Scan details") + " · " + data.actionableConfirmed.length + " confirmed";
+  const careerStats = meta.careers;
+  $("directCount").textContent = rows.filter(r=>r.careerBoard).length;
+  $("explicitCount").textContent = rows.filter(r=>r.careerEvidence==="Freelance wording").length;
+  $("careerFeed").onclick = () => copy(new URL("./feeds/careers.xml",location.href).href);
+  for (const btn of $("origins").children) btn.onclick = () => {
+    originFilter = btn.dataset.origin;
+    newIds.clear();
+    limit = 12;
+    render();
+  };
+  if (careerStats) $("careerCoverage").textContent = "Last rotation · " + careerStats.succeeded + " of " +
+    careerStats.scheduled + " career boards read · " + careerStats.vacancies.toLocaleString() +
+    " openings screened. Active boards rotate over four scans and previously empty boards over 28. Boards with published leads are checked each scan.";
   $("coverage").textContent = "Scheduled every six hours. " + (meta.coverageNotice || "");
   setupDiscovery(meta);
   for (const key of keys) {

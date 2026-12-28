@@ -2,6 +2,39 @@
   "actionableConfirmed": [],
   "relevantNeedsVerification": [
     {
+      "id": "himalayas-360dialog-junior-software-engineer-remote",
+      "title": "Junior Software Engineer | Remote",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/360dialog/jobs/junior-software-engineer-remote",
+      "applyUrl": "https://himalayas.app/companies/360dialog/jobs/junior-software-engineer-remote?utm_source=api",
+      "company": "360dialog",
+      "publicPay": "EUR 3,000–6,000 / month",
+      "postedAt": "2026-12-28T15:46:23.000Z",
+      "country": "Poland",
+      "countryCodes": [
+        "PL"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "himalayas-apoddo-llp-senior-ai-engineer",
       "title": "Senior AI Engineer",
       "portal": "Himalayas",
@@ -106,6 +139,7 @@
       "summary": "C#/.NET Developer mit Angular/Entity-Erfahrung (m/w/d) - 100% Remote - Start: 15.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren C#/.NET Developer mit Angular/Entity-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das Projekt: Star",
       "durationMonths": 12,
       "durationEvidence": "12 monate",
+      "careerUrl": "https://www.google.com/search?q=One%20Day%20Ahead%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -163,6 +197,7 @@
       "summary": "Fullstack Developer mit Angular/Kotlin-Erfahrung (m/w/d) - 100% Remote - Start: 15.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Fullstack Developer mit Angular/Kotlin-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das Projekt: ",
       "durationMonths": 12,
       "durationEvidence": "12 monate",
+      "careerUrl": "https://www.google.com/search?q=One%20Day%20Ahead%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -385,6 +420,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-27T19:30:41.000Z",
       "summary": "PHP Developer Brief description : Develop new user-facing features Maintain quality and ensure responsiveness of applications Ensuring cross-browser compatibility and performance Follows coding standards, builds appropriate unit tests Collaborate with cross-functional teams to de",
+      "careerUrl": "https://www.google.com/search?q=iCore%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -433,6 +469,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-27T19:30:41.000Z",
       "summary": "React Native Developer Thorough understanding of React Native and its core Principles Hands on experience on React Native Framework Good Knowledge of HTML5, CSS Familiarity with code versioning tools (Such as Git, SVN or Mercurial) Familiarity with RESTful APIs Job Location : Tri",
+      "careerUrl": "https://www.google.com/search?q=iCore%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -563,6 +600,7 @@
       "summary": "ASP.NET Developer Graduate of Information Technology/Computer Engineering or any similar course. Has 1+ years of prior work experience in ASP.net. Know how to use version control, can work front-end and back-end and Has a great knowledge of Industry coding standards/best practice",
       "durationMonths": 6,
       "durationEvidence": "6 months",
+      "careerUrl": "https://www.google.com/search?q=iCore%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
       "trustGateCode": "engagement_not_b2b",
@@ -605,6 +643,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-26T19:31:52.000Z",
       "summary": "React JS Developer Key Responsibilities Development of new applications and services in an agile and collaborative environment. As a member of the scrum team, you may work on innovative solutions in the area of software testing, software development, operations and maintenance. P",
+      "careerUrl": "https://www.google.com/search?q=iCore%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -836,6 +875,7 @@
       "matchedSkills": [
         "React",
         "Rust",
+        "Software engineering",
         "Claude",
         "PostgreSQL"
       ],
@@ -846,6 +886,10 @@
         },
         {
           "skill": "Rust",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -882,6 +926,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "LLM",
         "AI agents",
         "RAG",
@@ -891,9 +936,14 @@
         "MongoDB",
         "Redis",
         "React",
-        "Node.js"
+        "Node.js",
+        "Data science"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -933,6 +983,10 @@
         {
           "skill": "Node.js",
           "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data science",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -960,6 +1014,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "React",
         "TypeScript",
         "JavaScript",
@@ -967,6 +1022,10 @@
         "GraphQL"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "React",
           "source": "responsibilities or requirements"
@@ -1066,11 +1125,16 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "React",
         "TypeScript",
         "GraphQL"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "React",
           "source": "responsibilities or requirements"
@@ -1282,6 +1346,7 @@
       "globalLead": true,
       "matchedSkills": [
         "Linux",
+        "Software engineering",
         "Kubernetes",
         "Docker",
         "DevOps",
@@ -1292,6 +1357,10 @@
       "skillMatchEvidence": [
         {
           "skill": "Linux",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -1344,12 +1413,17 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "LLM",
         "AI agents",
         "Claude",
         "Java"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -1365,6 +1439,39 @@
         {
           "skill": "Java",
           "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-deal-group-software-engineer-senior",
+      "title": "Software Engineer Sênior",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/deal-group/jobs/software-engineer-senior",
+      "applyUrl": "https://himalayas.app/companies/deal-group/jobs/software-engineer-senior?utm_source=api",
+      "company": "Deal Group",
+      "publicPay": null,
+      "postedAt": "2026-12-25T02:05:18.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Sobre a gente :) A Deal Group é um ecossistema de tecnologia orientado a entregas end-to-end, que integra soluções especializadas em desenvolvimento digital ( Deal Tech ), marketing de experiência ( Alot) , cloud e Devops ( O2B ), inteligência de dados e IA ( Sysvision ) e soluçõ",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -1720,7 +1827,8 @@
       "matchedSkills": [
         "Azure",
         "iOS",
-        "ServiceNow"
+        "ServiceNow",
+        "Windows"
       ],
       "skillMatchEvidence": [
         {
@@ -1733,6 +1841,10 @@
         },
         {
           "skill": "ServiceNow",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Windows",
           "source": "responsibilities or requirements"
         }
       ],
@@ -1754,6 +1866,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-24T19:31:51.000Z",
       "summary": "Fullstack Engineer (Next.js + TypeScript) This is a remote position. Fullstack Engineer (Next.js + TypeScript) 3–6 Years Experience · Remote (India-Based) · Contract ​ ? About the Role We are building a candidate pool of strong Fullstack Engineers for upcoming client projects acr",
+      "careerUrl": "https://www.google.com/search?q=DevFixr%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -1829,6 +1942,7 @@
       "postedAt": "2026-12-24T19:31:27.000Z",
       "summary": "Senior Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JO",
       "publicPay": "CAD 50,000–85,000 / year",
+      "careerUrl": "https://www.google.com/search?q=EventMobi%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -2016,6 +2130,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AWS",
         "Docker",
         "React",
@@ -2024,6 +2139,10 @@
         "Node.js"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AWS",
           "source": "responsibilities or requirements"
@@ -2112,7 +2231,8 @@
         "dbt",
         "Airflow",
         "SQL",
-        "Python"
+        "Python",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -2141,6 +2261,10 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -2271,12 +2395,17 @@
       "globalLead": true,
       "matchedSkills": [
         "DevOps",
+        "Full-stack development",
         "Google Cloud",
         "Python"
       ],
       "skillMatchEvidence": [
         {
           "skill": "DevOps",
+          "source": "title"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "title"
         },
         {
@@ -2433,6 +2562,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AWS",
         "Azure",
         "Docker",
@@ -2444,6 +2574,10 @@
         "QA automation"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AWS",
           "source": "responsibilities or requirements"
@@ -2627,10 +2761,15 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
+        "Technical support",
         "AWS",
         "Azure"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Technical support",
+          "source": "title"
+        },
         {
           "skill": "AWS",
           "source": "responsibilities or requirements"
@@ -2665,6 +2804,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "RAG",
         "MCP",
         "LangChain",
@@ -2676,6 +2816,10 @@
         "Terraform"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "RAG",
           "source": "responsibilities or requirements"
@@ -2738,6 +2882,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "RAG",
         "MCP",
         "LangChain",
@@ -2749,6 +2894,10 @@
         "Terraform"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "RAG",
           "source": "responsibilities or requirements"
@@ -2917,6 +3066,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AI agents",
         "RAG",
         "MCP",
@@ -2927,10 +3077,13 @@
         "Kubernetes",
         "Docker",
         "Terraform",
-        "PostgreSQL",
-        "MongoDB"
+        "PostgreSQL"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AI agents",
           "source": "responsibilities or requirements"
@@ -2973,10 +3126,6 @@
         },
         {
           "skill": "PostgreSQL",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "MongoDB",
           "source": "responsibilities or requirements"
         }
       ],
@@ -3278,6 +3427,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-23T19:30:32.000Z",
       "summary": "SR DevOps Platform Engr. Integrated Technology Strategies is a provider of information technology consulting, digital transformation, improving business performance, developing strategies and enhancing value is at the core of what we are. Integrated Technology Strategies is looki",
+      "careerUrl": "https://www.google.com/search?q=Integrated%20Technology%20Strategies%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -3410,9 +3560,14 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "Claude"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "Claude",
           "source": "responsibilities or requirements"
@@ -3507,6 +3662,8 @@
         "DevOps",
         "CI/CD",
         "SQL",
+        "Full-stack development",
+        "Software engineering",
         "DevSecOps"
       ],
       "skillMatchEvidence": [
@@ -3533,6 +3690,14 @@
         {
           "skill": "SQL",
           "source": "requirements"
+        },
+        {
+          "skill": "Full-stack development",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         },
         {
           "skill": "DevSecOps",
@@ -4234,11 +4399,16 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "Claude",
         "JavaScript",
         "Node.js"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "Claude",
           "source": "responsibilities or requirements"
@@ -4250,6 +4420,39 @@
         {
           "skill": "Node.js",
           "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-emiteai-solucoes-em-tecnologia-ltda-coordenador-de-desenvolvimento-de-software-engineering-manager",
+      "title": "Coordenador de Desenvolvimento de Software (Engineering Manager",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/emiteai-solucoes-em-tecnologia-ltda/jobs/coordenador-de-desenvolvimento-de-software-engineering-manager",
+      "applyUrl": "https://himalayas.app/companies/emiteai-solucoes-em-tecnologia-ltda/jobs/coordenador-de-desenvolvimento-de-software-engineering-manager?utm_source=api",
+      "company": "Emiteai Solucoes em Tecnologia Ltda",
+      "publicPay": null,
+      "postedAt": "2026-12-23T00:23:31.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Descrição da Vaga: A emiteaí é uma logtech que desenvolve uma plataforma de inteligência para operações de transporte, transformando conhecimento operacional, fiscal e financeiro em inteligência aplicada. Buscamos um(a) Engineering Manager (Coordenador(a) de Desenvolvimento de So",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Engineering management"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Engineering management",
+          "source": "title"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -4618,6 +4821,7 @@
       "matchedSkills": [
         "AWS",
         "Java",
+        "Software engineering",
         "Kafka"
       ],
       "skillMatchEvidence": [
@@ -4627,6 +4831,10 @@
         },
         {
           "skill": "Java",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -4827,6 +5035,7 @@
       "summary": "Senior Developer - C#, .Net, Angular (aktuell), EF Core, KI Tools, Azure DevOps, agil (m/w/d) Westhouse ist eines der führenden Recruitment-Unternehmen für die Vermittlung hochqualifizierter Fachexperten aus dem gesamten IT-Lifecycle- und Engineering-Bereich. Für unseren Kunden s",
       "durationMonths": 12,
       "durationEvidence": "12 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Westhouse%20Consulting%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -4887,6 +5096,7 @@
       "globalLead": true,
       "matchedSkills": [
         "Vue.js",
+        "Full-stack development",
         "LLM",
         "MCP",
         "LangGraph",
@@ -4899,6 +5109,10 @@
       "skillMatchEvidence": [
         {
           "skill": "Vue.js",
+          "source": "title"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "title"
         },
         {
@@ -5052,6 +5266,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-22T04:09:26.000Z",
       "summary": "Senior PHP Developer, AI-assisted (part-time contract) Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, ",
+      "careerUrl": "https://remotejobs.org",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
       "trustGateCode": "ask_about_duration",
@@ -5217,7 +5432,8 @@
         "Terraform",
         "DevOps",
         "SRE",
-        "CI/CD"
+        "CI/CD",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -5247,11 +5463,236 @@
         {
           "skill": "CI/CD",
           "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-join-https://join.com/companies/syncvr/17061032-engineering-manager-and-technical-lead",
+      "title": "Engineering Manager & Technical Lead",
+      "company": "SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/syncvr/17061032-engineering-manager-and-technical-lead",
+      "careerBoard": "join:syncvr",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "join",
+      "postedAt": "2026-12-21T19:25:28.464000+00:00",
+      "country": "India",
+      "countryCodes": [
+        "IN"
+      ],
+      "indiaAllowed": true,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": "INR 200,000–400,000 / month",
+      "matchedSkills": [
+        "Engineering management",
+        "C#"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Engineering management",
+          "source": "title"
+        },
+        {
+          "skill": "C#",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IN": "https://join.com/companies/syncvr/17061032-engineering-manager-and-technical-lead"
+      }
+    },
+    {
+      "id": "career-join-https://join.com/companies/prodigy/17059753-network-engineer",
+      "title": "Network Engineer",
+      "company": "it's prodigy",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/prodigy/17059753-network-engineer",
+      "careerBoard": "join:prodigy",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-12-21T13:35:39.005000+00:00",
+      "country": "Italy",
+      "countryCodes": [
+        "IT"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": "EUR 25–35 / hour",
+      "matchedSkills": [
+        "Network engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Network engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IT": "https://join.com/companies/prodigy/17059753-network-engineer"
+      }
+    },
+    {
+      "id": "career-join-https://join.com/companies/prodigy/17059749-cloud-system-engineer",
+      "title": "Cloud System Engineer",
+      "company": "it's prodigy",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/prodigy/17059749-cloud-system-engineer",
+      "careerBoard": "join:prodigy",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-12-21T13:32:57.121000+00:00",
+      "country": "Italy",
+      "countryCodes": [
+        "IT"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": "EUR 25–35 / hour",
+      "matchedSkills": [
+        "IT infrastructure"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "IT infrastructure",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IT": "https://join.com/companies/prodigy/17059749-cloud-system-engineer"
+      }
+    },
+    {
+      "id": "career-join-https://join.com/companies/prodigy/17059594-infrastructure-system-engineer",
+      "title": "Infrastructure System Engineer",
+      "company": "it's prodigy",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/prodigy/17059594-infrastructure-system-engineer",
+      "careerBoard": "join:prodigy",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-12-21T13:27:21.735000+00:00",
+      "country": "Italy",
+      "countryCodes": [
+        "IT"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": "EUR 25–35 / hour",
+      "matchedSkills": [
+        "IT infrastructure"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "IT infrastructure",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IT": "https://join.com/companies/prodigy/17059594-infrastructure-system-engineer"
+      }
+    },
+    {
+      "id": "career-join-https://join.com/companies/prodigy/17059590-sistemista-windows",
+      "title": "Sistemista Windows",
+      "company": "it's prodigy",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/prodigy/17059590-sistemista-windows",
+      "careerBoard": "join:prodigy",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-12-21T13:24:07.697000+00:00",
+      "country": "Italy",
+      "countryCodes": [
+        "IT"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": "EUR 25–35 / hour",
+      "matchedSkills": [
+        "Windows"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Windows",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IT": "https://join.com/companies/prodigy/17059590-sistemista-windows"
+      }
+    },
+    {
+      "id": "career-join-https://join.com/companies/prodigy/17059584-sistemista-linux",
+      "title": "Sistemista Linux",
+      "company": "it's prodigy",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/prodigy/17059584-sistemista-linux",
+      "careerBoard": "join:prodigy",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-12-21T13:18:22.045000+00:00",
+      "country": "Italy",
+      "countryCodes": [
+        "IT"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": "EUR 25–35 / hour",
+      "matchedSkills": [
+        "Linux"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Linux",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IT": "https://join.com/companies/prodigy/17059584-sistemista-linux"
+      }
     },
     {
       "id": "remotejobs-632db2a5-886f-465c-b2f0-3be3c1b7aced",
@@ -5418,6 +5859,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AWS",
         "Docker",
         "GitHub Actions",
@@ -5431,6 +5873,10 @@
         "Python"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AWS",
           "source": "responsibilities or requirements"
@@ -5493,6 +5939,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-21T08:15:23.000Z",
       "summary": "AWS Cloud & DevOps Engineer mit Data-Engineering-Schwerpunkt (m/w/d) CIMPCO sucht eine erfahrene Spezialistin oder einen erfahrenen Spezialisten (m/w/d) für AWS. Du baust Cloud-Plattformen und Datenlösungen auf, automatisierst sie und betreibst sie sicher. Dabei begleitest du die",
+      "careerUrl": "https://www.google.com/search?q=CIMPCO%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -5644,7 +6091,8 @@
         "Hugging Face",
         "MLOps",
         "NLP",
-        "Python"
+        "Python",
+        "Data science"
       ],
       "skillMatchEvidence": [
         {
@@ -5685,6 +6133,10 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data science",
           "source": "responsibilities or requirements"
         }
       ],
@@ -5827,7 +6279,9 @@
         "Machine learning",
         "AI agents",
         "SQL",
-        "Python"
+        "Python",
+        "Data science",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -5844,6 +6298,14 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data science",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -6062,7 +6524,8 @@
         "SQL",
         "Power BI",
         "Python",
-        ".NET"
+        ".NET",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -6096,6 +6559,10 @@
         {
           "skill": ".NET",
           "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -6124,7 +6591,8 @@
       "globalLead": true,
       "matchedSkills": [
         "Python",
-        "ServiceNow"
+        "ServiceNow",
+        "Windows"
       ],
       "skillMatchEvidence": [
         {
@@ -6133,6 +6601,10 @@
         },
         {
           "skill": "ServiceNow",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Windows",
           "source": "responsibilities or requirements"
         }
       ],
@@ -6272,7 +6744,8 @@
         "Databricks",
         "Snowflake",
         "SQL",
-        "Python"
+        "Python",
+        "Data science"
       ],
       "skillMatchEvidence": [
         {
@@ -6289,6 +6762,10 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data science",
           "source": "responsibilities or requirements"
         }
       ],
@@ -6491,6 +6968,7 @@
       "globalLead": true,
       "matchedSkills": [
         "AI agents",
+        "Full-stack development",
         "LLM",
         "RAG",
         "MCP",
@@ -6500,12 +6978,15 @@
         "Vector databases",
         "Docker",
         "CI/CD",
-        "PostgreSQL",
-        "MongoDB"
+        "PostgreSQL"
       ],
       "skillMatchEvidence": [
         {
           "skill": "AI agents",
+          "source": "title"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "title"
         },
         {
@@ -6547,10 +7028,6 @@
         {
           "skill": "PostgreSQL",
           "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "MongoDB",
-          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -6578,11 +7055,16 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
-        "Generative AI"
+        "Generative AI",
+        "Full-stack development"
       ],
       "skillMatchEvidence": [
         {
           "skill": "Generative AI",
+          "source": "title"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "title"
         }
       ],
@@ -6652,6 +7134,39 @@
         {
           "skill": "SQL",
           "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-galaxies-labs-senior-software-engineer-media",
+      "title": "Senior Software Engineer · Media",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/galaxies-labs/jobs/senior-software-engineer-media",
+      "applyUrl": "https://himalayas.app/companies/galaxies-labs/jobs/senior-software-engineer-media?utm_source=api",
+      "company": "Galaxies Labs",
+      "publicPay": null,
+      "postedAt": "2026-12-20T00:53:12.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Sobre a Galaxies A Galaxies é uma empresa brasileira de inteligência artificial (IA) que cria Personas Sintéticas: perfis de consumidor gerados por IA a partir de dados proprietários de pesquisa, que marcas consultam como se estivessem conversando com o próprio público. Nossa pla",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -6817,7 +7332,8 @@
         "AI engineering",
         "Vector databases",
         "Azure",
-        "PostgreSQL"
+        "PostgreSQL",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -6862,6 +7378,10 @@
         },
         {
           "skill": "PostgreSQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -6963,6 +7483,7 @@
       "postedAt": "2026-12-19T19:09:12.000Z",
       "summary": "Python Coding AI Trainer Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open e",
       "publicPay": "USD 55–125 / hour",
+      "careerUrl": "https://remotejobs.org",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -7054,7 +7575,8 @@
         "Cybersecurity",
         "AI agents",
         "DevOps",
-        "Data engineering"
+        "Data engineering",
+        "IT infrastructure"
       ],
       "skillMatchEvidence": [
         {
@@ -7071,6 +7593,10 @@
         },
         {
           "skill": "Data engineering",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "IT infrastructure",
           "source": "responsibilities or requirements"
         }
       ],
@@ -7237,7 +7763,9 @@
         "SQL",
         "Python",
         "Java",
-        "C#"
+        "C#",
+        "Windows",
+        "Technical support"
       ],
       "skillMatchEvidence": [
         {
@@ -7270,6 +7798,14 @@
         },
         {
           "skill": "C#",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Windows",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Technical support",
           "source": "responsibilities or requirements"
         }
       ],
@@ -7330,6 +7866,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AI agents",
         "MCP",
         "Claude",
@@ -7337,6 +7874,10 @@
         "Java"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AI agents",
           "source": "responsibilities or requirements"
@@ -7522,6 +8063,7 @@
       "globalLead": true,
       "matchedSkills": [
         "Java",
+        "Software engineering",
         "CI/CD",
         "PostgreSQL",
         "MongoDB",
@@ -7535,6 +8077,10 @@
       "skillMatchEvidence": [
         {
           "skill": "Java",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -7579,6 +8125,39 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "remotejobs-90d49e67-b71a-4597-8279-c1690b704322",
+      "title": "Contractor - Mechanical Engineer (Plant Systems)",
+      "portal": "RemoteJobs.org",
+      "portalUrl": "https://remotejobs.org/remote-jobs/contractor-mechanical-engineer-plant-systems-nuscale-power-llc",
+      "applyUrl": "https://remotejobs.org/remote-jobs/contractor-mechanical-engineer-plant-systems-nuscale-power-llc",
+      "company": "NuScale Power, LLC",
+      "publicPay": null,
+      "postedAt": "2026-12-19T12:27:15.000Z",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "NOTE: This is a 40 hour/week contract position expected to last through 2027. Work may be performed remotely within the contiguous United States, with travel as needed for business needs. POSITION SUMMARY: Plant Systems Engineering team focuses on the design and integration of th",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Technical support"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Technical support",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "remotejobs-20027fa9-0960-4df5-aff6-4553a8cae899",
       "title": "Senior iOS Software Engineer - Brazil",
       "portal": "RemoteJobs.org",
@@ -7600,12 +8179,17 @@
       "globalLead": true,
       "matchedSkills": [
         "iOS",
+        "Software engineering",
         "CI/CD",
         "Swift"
       ],
       "skillMatchEvidence": [
         {
           "skill": "iOS",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -7643,7 +8227,8 @@
       "globalLead": true,
       "matchedSkills": [
         "Kubernetes",
-        "Linux"
+        "Linux",
+        "Windows"
       ],
       "skillMatchEvidence": [
         {
@@ -7652,6 +8237,10 @@
         },
         {
           "skill": "Linux",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Windows",
           "source": "responsibilities or requirements"
         }
       ],
@@ -7912,6 +8501,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "AWS",
         "CI/CD",
         "Redis",
@@ -7919,6 +8509,10 @@
         "Node.js"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "AWS",
           "source": "requirements"
@@ -8091,12 +8685,17 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Data science",
         "LLM",
         "AI agents",
         "LangGraph",
         "Databricks"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -8262,7 +8861,8 @@
         "Hugging Face",
         "MLOps",
         "NLP",
-        "Python"
+        "Python",
+        "Data science"
       ],
       "skillMatchEvidence": [
         {
@@ -8303,6 +8903,10 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data science",
           "source": "responsibilities or requirements"
         }
       ],
@@ -8365,12 +8969,17 @@
       "globalLead": true,
       "matchedSkills": [
         "Go",
+        "Software engineering",
         "Kubernetes",
         "CI/CD"
       ],
       "skillMatchEvidence": [
         {
           "skill": "Go",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -9073,6 +9682,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "LLM",
         "MCP",
         "OpenAI",
@@ -9085,6 +9695,10 @@
         "Playwright"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -9151,10 +9765,15 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AI agents",
         "Claude"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AI agents",
           "source": "responsibilities or requirements"
@@ -9183,6 +9802,7 @@
       "summary": "UX Designer Angular & Figma (m/w/d) Westhouse ist eines der führenden Recruitment-Unternehmen für die Vermittlung hochqualifizierter Fachexperten aus dem gesamten IT-Lifecycle- und Engineering-Bereich. Für unseren Kunden suchen wir aktuell eine/n UX Designer Angular & Figma (m/w/",
       "durationMonths": 11,
       "durationEvidence": "11 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Westhouse%20Consulting%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -9235,6 +9855,7 @@
       "summary": "Backend Entwickler (m/wd) (TypeScript/Azure) About the team: We are a team of two full-stack developers building a next-generation remote service platform for industrial machines deployed worldwide. Since this is a complete rewrite of an existing solution, you’ll be working on a ",
       "durationMonths": 6,
       "durationEvidence": "6 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Device%20Insight%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -9319,6 +9940,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Automation engineering",
         "QA automation",
         "Salesforce",
         "Playwright",
@@ -9326,6 +9948,10 @@
         "Selenium"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Automation engineering",
+          "source": "title"
+        },
         {
           "skill": "QA automation",
           "source": "title"
@@ -9762,7 +10388,8 @@
         "Go",
         "AWS",
         "Google Cloud",
-        "CI/CD"
+        "CI/CD",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -9783,6 +10410,10 @@
         },
         {
           "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -9805,6 +10436,7 @@
       "summary": "Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Angular Developer mit Figma/Azure-DevOps-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das Proje",
       "durationMonths": 12,
       "durationEvidence": "12 monate",
+      "careerUrl": "https://www.google.com/search?q=One%20Day%20Ahead%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -9869,6 +10501,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Automation engineering",
         "QA automation",
         "SQL",
         "Salesforce",
@@ -9877,6 +10510,10 @@
         "Selenium"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Automation engineering",
+          "source": "title"
+        },
         {
           "skill": "QA automation",
           "source": "title"
@@ -9928,7 +10565,8 @@
       "globalLead": true,
       "matchedSkills": [
         "MCP",
-        "ServiceNow"
+        "ServiceNow",
+        "Network engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -9937,6 +10575,10 @@
         },
         {
           "skill": "ServiceNow",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Network engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -10017,6 +10659,7 @@
       "summary": "Perl & Python Application Developer - 100% Remote Work - EU Citizens ONLY Application Developer – Perl / Python Location: 100% Remote Working Client Location: Luxembourg or Brussels Travel: Occasional travel between sites (approximately one day per month is needed) Budget : €500 ",
       "durationMonths": 6,
       "durationEvidence": "12 months",
+      "careerUrl": "https://www.google.com/search?q=iBSC%20ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -10481,6 +11124,7 @@
       "postedAt": "2026-12-16T01:14:04.000Z",
       "summary": "Contract Full-Stack Engineer (Electron, TypeScript) We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints ",
       "publicPay": "USD 45–60 / hour",
+      "careerUrl": "https://www.google.com/search?q=FlexQ%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -10714,6 +11358,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "Docker",
         "TypeScript",
         "Python",
@@ -10721,6 +11366,10 @@
         "Rust"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "Docker",
           "source": "responsibilities or requirements"
@@ -10761,6 +11410,7 @@
       "summary": "React Native Engineer (DRWN) Job title - React Native Engineer Client Location - Bucharest, Romania Remote work offering - 100% Client Industry - Fintech Contract Length - 6 months (extension likely) Contract type - Freelance / B2B Project focus You'll join a cross functional, AI",
       "durationMonths": 6,
       "durationEvidence": "6 months",
+      "careerUrl": "https://www.google.com/search?q=Darwin%20Recruitment%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -10866,6 +11516,52 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-workable-https://apply.workable.com/j/033890BB0E",
+      "title": "Senior AWS Cloud Security Engineer",
+      "company": "Workana",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/033890BB0E",
+      "careerBoard": "workable:workana-premium",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-15T00:00:00+00:00",
+      "country": "Argentina",
+      "countryCodes": [
+        "AR",
+        "CO",
+        "MX",
+        "BR",
+        "CL",
+        "UY"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "AWS"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "AWS",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "AR": "https://apply.workable.com/j/033890BB0E",
+        "CO": "https://apply.workable.com/j/033890BB0E",
+        "MX": "https://apply.workable.com/j/033890BB0E",
+        "BR": "https://apply.workable.com/j/033890BB0E",
+        "CL": "https://apply.workable.com/j/033890BB0E",
+        "UY": "https://apply.workable.com/j/033890BB0E"
+      }
     },
     {
       "id": "himalayas-exerizon-consultant-technology-strategy-architecture",
@@ -11011,6 +11707,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-13T17:00:03.000Z",
       "summary": "React JS Developer This is a remote position. Exp- Min. 5+yrs Meeting with the development team to discuss user interface ideas and applications. Reviewing application requirements and interface designs. Identifying web-based user interactions. Developing and implementing highly ",
+      "careerUrl": "https://www.google.com/search?q=Overture%20Rede%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -11053,6 +11750,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-13T16:59:53.000Z",
       "summary": "Java Spark Developer This is a remote position. Key Points - Must Have: ● Advanced Java proficient ● Microservices ● Spring boot ● Writing SQL Queries (proficient) ● AWS ● 4-5 Yrs in Java, 2-3 exp - Spark ● Good to have ● Unix Shell scripting JD ● Minimum of 8 years of experience",
+      "careerUrl": "https://www.google.com/search?q=Overture%20Rede%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -11101,6 +11799,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-13T16:59:53.000Z",
       "summary": "Big data engg Java Spark This is a remote position. JD: We are seeking a big data engineer with advance Java experience to join our modernization initiative team. The candidate will be responsible for implementing and maintaining high volume online and offline batch and transacti",
+      "careerUrl": "https://www.google.com/search?q=Overture%20Rede%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -11275,6 +11974,7 @@
       "globalLead": true,
       "matchedSkills": [
         "AWS",
+        "Software engineering",
         "LLM",
         "AI agents",
         "MCP",
@@ -11284,12 +11984,15 @@
         "SQL",
         "PostgreSQL",
         "React",
-        "Angular",
-        "Node.js"
+        "Angular"
       ],
       "skillMatchEvidence": [
         {
           "skill": "AWS",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -11330,10 +12033,6 @@
         },
         {
           "skill": "Angular",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Node.js",
           "source": "responsibilities or requirements"
         }
       ],
@@ -11489,7 +12188,8 @@
         "LLM",
         "LangChain",
         "LangGraph",
-        "MLOps"
+        "MLOps",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -11511,6 +12211,10 @@
         {
           "skill": "MLOps",
           "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -11531,6 +12235,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-12T19:31:17.000Z",
       "summary": "Node.JS Developer This is a remote position. 1.Work as part of a team developing applications and services using Agile development methods. 2.Contribute to the team and organizational improvements in process and infrastructure. Build customer-facing UI and back-end services for p",
+      "careerUrl": "https://www.google.com/search?q=Overture%20Rede%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -11707,7 +12412,8 @@
         "JavaScript",
         "React Native",
         "PHP",
-        "WordPress"
+        "WordPress",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -11753,6 +12459,10 @@
         {
           "skill": "WordPress",
           "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -11785,7 +12495,8 @@
         "Azure",
         "DevOps",
         "CI/CD",
-        "Python"
+        "Python",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -11811,6 +12522,10 @@
         {
           "skill": "Python",
           "source": "requirements"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -11986,6 +12701,7 @@
         "DevOps",
         "CI/CD",
         "Ansible",
+        "Software engineering",
         "Cybersecurity"
       ],
       "skillMatchEvidence": [
@@ -12015,6 +12731,10 @@
         },
         {
           "skill": "Ansible",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         },
         {
@@ -12177,10 +12897,15 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Data science",
         "SQL",
         "Python"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
         {
           "skill": "SQL",
           "source": "requirements"
@@ -12290,6 +13015,7 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "LLM",
         "AI agents",
         "RAG",
@@ -12300,10 +13026,13 @@
         "Airflow",
         "React",
         "Vue.js",
-        "Node.js",
-        "Python"
+        "Node.js"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -12346,10 +13075,6 @@
         },
         {
           "skill": "Node.js",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
           "source": "responsibilities or requirements"
         }
       ],
@@ -12568,6 +13293,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "TypeScript",
         "JavaScript",
         "Python",
@@ -12575,6 +13301,10 @@
         "C++"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "TypeScript",
           "source": "responsibilities or requirements"
@@ -12698,6 +13428,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Data science",
         "Generative AI",
         "LLM",
         "AI agents",
@@ -12708,10 +13439,13 @@
         "Azure",
         "Google Cloud",
         "Kubernetes",
-        "Docker",
-        "DevOps"
+        "Docker"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
         {
           "skill": "Generative AI",
           "source": "responsibilities or requirements"
@@ -12754,10 +13488,6 @@
         },
         {
           "skill": "Docker",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "DevOps",
           "source": "responsibilities or requirements"
         }
       ],
@@ -12968,7 +13698,8 @@
       "globalLead": true,
       "matchedSkills": [
         "Go",
-        "CI/CD"
+        "CI/CD",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -12977,6 +13708,10 @@
         },
         {
           "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -13057,7 +13792,8 @@
         "TypeScript",
         "JavaScript",
         "Java",
-        "Go"
+        "Go",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -13078,6 +13814,10 @@
         },
         {
           "skill": "Go",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -13173,6 +13913,7 @@
       "postedAt": "2026-12-10T00:43:22.000Z",
       "summary": "PHP Developer (Flex-Time) (Remote/Global) Basics Type: Independent Contractor Schedule: Flex-Time (15-25 hours / week) Education: Bachelor Degree in Computer Science, or a similar field, or equivalent experience Experience: 1-3 years or More Location: Remote (Global) Motu Novu se",
       "publicPay": "USD 35–50 / hour",
+      "careerUrl": "https://www.google.com/search?q=Motu%20Novu%20LLC%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -13204,6 +13945,52 @@
       "engagementType": "freelance"
     },
     {
+      "id": "career-workable-https://apply.workable.com/j/81A25EBF70",
+      "title": "Senior Full Stack Developer",
+      "company": "Workana",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/81A25EBF70",
+      "careerBoard": "workable:workana-premium",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-10T00:00:00+00:00",
+      "country": "Mexico",
+      "countryCodes": [
+        "MX",
+        "AR",
+        "UY",
+        "PY",
+        "CO",
+        "PE"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Full-stack development"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "MX": "https://apply.workable.com/j/81A25EBF70",
+        "AR": "https://apply.workable.com/j/81A25EBF70",
+        "UY": "https://apply.workable.com/j/81A25EBF70",
+        "PY": "https://apply.workable.com/j/81A25EBF70",
+        "CO": "https://apply.workable.com/j/81A25EBF70",
+        "PE": "https://apply.workable.com/j/81A25EBF70"
+      }
+    },
+    {
       "id": "himalayas-data-meaning-it-infrastructure-engineer",
       "title": "IT & Infrastructure Engineer",
       "portal": "Himalayas",
@@ -13224,6 +14011,7 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
+        "IT infrastructure",
         "LLM",
         "MCP",
         "Claude",
@@ -13234,6 +14022,10 @@
         "Python"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "IT infrastructure",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -13297,7 +14089,8 @@
         "React",
         "Next.js",
         "Svelte",
-        "Python"
+        "Python",
+        "Full-stack development"
       ],
       "skillMatchEvidence": [
         {
@@ -13323,6 +14116,10 @@
         {
           "skill": "Python",
           "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Full-stack development",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -13343,6 +14140,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-09T19:31:16.000Z",
       "summary": "Full Stack Java Engineer (India) Our client is one of the worlds well-known IT-companies, with portfolio of tools used widely in IT industry. It is multinational company with development offices around the world. Our customer is technically mature company with huge expertise and ",
+      "careerUrl": "https://www.google.com/search?q=AIDA%20Recruitment%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
       "trustGateCode": "ask_about_duration",
@@ -13352,7 +14150,8 @@
         "AWS",
         "Docker",
         "PostgreSQL",
-        "Spring Boot"
+        "Spring Boot",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -13399,6 +14198,10 @@
         },
         {
           "skill": "Spring Boot",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -13687,6 +14490,80 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-workable-https://apply.workable.com/j/10287AEEFD",
+      "title": "(fluent Ukrainian) DevOps Engineer (EU, remote)",
+      "company": "SupportYourApp",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/10287AEEFD",
+      "careerBoard": "workable:supportyourapp",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-09T00:00:00+00:00",
+      "country": "Poland",
+      "countryCodes": [
+        "PL",
+        "ES"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "DevOps",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "PL": "https://apply.workable.com/j/10287AEEFD",
+        "ES": "https://apply.workable.com/j/10287AEEFD"
+      }
+    },
+    {
+      "id": "career-workable-https://apply.workable.com/j/5A26654FD2",
+      "title": "(fluent Ukrainian) DevOps Engineer (Global)",
+      "company": "SupportYourApp",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/5A26654FD2",
+      "careerBoard": "workable:supportyourapp",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-09T00:00:00+00:00",
+      "country": "Ukraine",
+      "countryCodes": [
+        "UA"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "DevOps",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "UA": "https://apply.workable.com/j/5A26654FD2"
+      }
+    },
+    {
       "id": "remotejobs-62ff2176-25f0-45d7-bed6-0da240204539",
       "title": "Azure Data Engineer - freelance",
       "portal": "RemoteJobs.org",
@@ -13818,11 +14695,16 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Data science",
         "dbt",
         "SQL",
         "Python"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
         {
           "skill": "dbt",
           "source": "responsibilities or requirements"
@@ -13854,6 +14736,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-07T22:26:27.000Z",
       "summary": "Freelance Flutter Developer: Build Mobile App from Figma, API Integration and St Freelance Flutter Developer: Build Mobile App from Figma, API Integration and Store Launch Engagement: Fixed-price freelance contract, paid in two instalments, each tied to a live production deployme",
+      "careerUrl": "https://www.google.com/search?q=databaum%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
       "trustGateCode": "ask_about_duration",
@@ -13896,6 +14779,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-07T16:53:02.000Z",
       "summary": "Azure DevOps Engineer Job Overview: We are seeking a skilled and experienced Azure DevOps Engineer with a strong background in Linux administration to join our dynamic team. The ideal candidate will be responsible for managing and optimizing our Azure cloud infrastructure, ensuri",
+      "careerUrl": "https://www.google.com/search?q=uvation%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -13957,7 +14841,8 @@
         "TypeScript",
         "JavaScript",
         "Android",
-        "Python"
+        "Python",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -13986,6 +14871,10 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -14075,6 +14964,42 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "himalayas-abc-education-it-support-specialist-remote-part-time-or-full-time-contract",
+      "title": "IT Support Specialist (Remote, Part-Time or Full-Time Contract)",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/abc-education/jobs/it-support-specialist-remote-part-time-or-full-time-contract",
+      "applyUrl": "https://himalayas.app/companies/abc-education/jobs/it-support-specialist-remote-part-time-or-full-time-contract?utm_source=api",
+      "company": "ABC Education",
+      "publicPay": null,
+      "postedAt": "2026-12-06T21:09:20.000Z",
+      "country": "China, United Kingdom +2",
+      "countryCodes": [
+        "CN",
+        "GB",
+        "IN",
+        "TH"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "IT Support Specialist (Fully Remote) Polaris Global Academy is hiring a fully remote IT Support Specialist to support our school community, bring our tech platforms together, and automate the manual work that slows our team down. About Polaris Global Academy Polaris Global Academ",
+      "indiaAllowed": true,
+      "globalLead": true,
+      "matchedSkills": [
+        "Technical support"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Technical support",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "remotejobs-bd3e57ea-bfdc-4fb4-832a-a6ed623ad0a5",
       "title": "Senior Software Engineer (Java)",
       "portal": "RemoteJobs.org",
@@ -14096,6 +15021,7 @@
       "globalLead": true,
       "matchedSkills": [
         "Java",
+        "Software engineering",
         "MongoDB",
         "Redis",
         "React",
@@ -14104,6 +15030,10 @@
       "skillMatchEvidence": [
         {
           "skill": "Java",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -14148,6 +15078,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "AWS",
         "DevOps",
         "SRE",
@@ -14155,6 +15086,10 @@
         "DevSecOps"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "AWS",
           "source": "responsibilities or requirements"
@@ -14195,6 +15130,7 @@
       "postedAt": "2026-12-06T17:08:59.000Z",
       "summary": "SWE Infrastructure Specialist (JS/TS/Python) – Freelance AI Trainer Project Are you a software engineer with deep infrastructure expertise and a systems-level mindset eager to shape the future of AI? Large-scale language models are increasingly responsible for reasoning about rea",
       "publicPay": "USD 80–150 / hour",
+      "careerUrl": "https://www.google.com/search?q=Invisible%20Technologies%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -14496,6 +15432,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Network engineering",
         "Terraform",
         "DevOps",
         "Linux",
@@ -14503,6 +15440,10 @@
         "Python"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Network engineering",
+          "source": "title"
+        },
         {
           "skill": "Terraform",
           "source": "responsibilities or requirements"
@@ -14549,10 +15490,15 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "C++",
         "Cybersecurity"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "C++",
           "source": "responsibilities or requirements"
@@ -14785,6 +15731,7 @@
       "matchedSkills": [
         "LLM",
         "C#",
+        "Software engineering",
         "Docker"
       ],
       "skillMatchEvidence": [
@@ -14794,6 +15741,10 @@
         },
         {
           "skill": "C#",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -14835,6 +15786,7 @@
       "matchedSkills": [
         "LLM",
         "Go",
+        "Software engineering",
         "Docker"
       ],
       "skillMatchEvidence": [
@@ -14844,6 +15796,10 @@
         },
         {
           "skill": "Go",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -14885,6 +15841,7 @@
       "matchedSkills": [
         "LLM",
         "Ruby",
+        "Software engineering",
         "Docker"
       ],
       "skillMatchEvidence": [
@@ -14897,8 +15854,45 @@
           "source": "title"
         },
         {
+          "skill": "Software engineering",
+          "source": "title"
+        },
+        {
           "skill": "Docker",
           "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-handshake-senior-software-engineer-ai-data-in",
+      "title": "Senior Software Engineer - AI Data (IN)",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/handshake/jobs/senior-software-engineer-ai-data-in",
+      "applyUrl": "https://himalayas.app/companies/handshake/jobs/senior-software-engineer-ai-data-in?utm_source=api",
+      "company": "Handshake",
+      "publicPay": "USD 2,400 / week",
+      "postedAt": "2026-12-04T20:50:27.000Z",
+      "country": "India",
+      "countryCodes": [
+        "IN"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "$2,400/week · 40 hours a week · Paid weekly · Fully remote · 4+ years experience About the role Frontier AI labs are building coding agents that do real engineering work. Before these coding agents ship, Senior Engineers have to work a real problem from a codebase they know, step",
+      "indiaAllowed": true,
+      "globalLead": true,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -14919,6 +15913,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-04T17:01:22.000Z",
       "summary": "Java Architect at 100% Remote Who we need? We are looking for a Java Architect responsible for designing, building and deploying leading-edge digital solutions that meet our client's data science and clinical on-cloud platform needs. Duties and responsibilities Design & Build cut",
+      "careerUrl": "https://www.google.com/search?q=NewPage%20Solutions%20Inc%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -15017,6 +16012,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "Claude",
         "PostgreSQL",
         "React",
@@ -15024,6 +16020,10 @@
         "Java"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "Claude",
           "source": "responsibilities or requirements"
@@ -15182,6 +16182,7 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "LLM",
         "AI agents",
         "LangChain",
@@ -15195,6 +16196,10 @@
         "Rust"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -15328,6 +16333,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "LLM",
         "CI/CD",
         "React",
@@ -15336,6 +16342,10 @@
         "C#"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -15413,6 +16423,7 @@
       "postedAt": "2026-12-03T20:23:44.000Z",
       "summary": "Senior Software Engineer Job Title: Senior Software Engineer Job Type: Contractor (~15 hrs a week) Location: Remote (Globally) Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perfo",
       "publicPay": "USD 80–120 / hour",
+      "careerUrl": "https://www.google.com/search?q=micro1%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -15703,6 +16714,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T12:34:11.000Z",
       "summary": "#106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL Summary We are seeking a backend-focused software engineer to design, build, maintain, and operate scalable cloud-native systems. This role will complete important engineering and product work involving platform mainte",
+      "careerUrl": "https://www.google.com/search?q=Lifted%20(an%20Upwork%20Company)%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -15712,6 +16724,7 @@
         "AWS",
         "Kotlin",
         "GraphQL",
+        "Software engineering",
         "MongoDB",
         "Spring Boot"
       ],
@@ -15732,6 +16745,10 @@
         },
         {
           "skill": "GraphQL",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
           "source": "title"
         },
         {
@@ -15832,6 +16849,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T12:28:43.000Z",
       "summary": "Java Engineer As a Senior Java Engineer, you will work remotely on an hourly paid basis to review AI-generated Java code, architectural solutions, and technical explanations, as well as generate high-quality reference implementations and reasoning steps. You will assess solutions",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -15895,6 +16913,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T12:19:17.000Z",
       "summary": "TypeScript Engineer As a TypeScript Engineer, you will work remotely on an hourly paid basis reviewing AI-generated TypeScript code snippets, design proposals, and technical explanations, as well as generating your own high-quality content and reference solutions. You will evalua",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16014,6 +17033,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T11:56:19.000Z",
       "summary": "Full Stack Engineer (Node.js and React) As a Full Stack Engineer (Node.js + React), you will work remotely on an hourly paid basis to review AI-generated full-stack code, system designs, and technical explanations, as well as produce high-quality reference implementations and ste",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16022,8 +17042,10 @@
         "Node.js",
         "TypeScript",
         "React",
+        "Full-stack development",
         "CI/CD",
         "Next.js",
+        "Software engineering",
         "Playwright",
         "Cypress"
       ],
@@ -16047,11 +17069,19 @@
           "source": "title"
         },
         {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
+        {
           "skill": "CI/CD",
           "source": "responsibilities or requirements"
         },
         {
           "skill": "Next.js",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         },
         {
@@ -16116,12 +17146,17 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
-        "Go"
+        "Go",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
           "skill": "Go",
           "source": "title"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -16174,6 +17209,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T08:55:43.000Z",
       "summary": "C# Engineer This is an hourly-paid, fully remote contractor role where you will review AI-generated responses and/or generate C#/.NET engineering content, evaluating reasoning quality and step-by-step problem-solving. You will assess solutions for accuracy, clarity, and adherence",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16347,6 +17383,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T03:33:30.000Z",
       "summary": "Angular Engineer As an Angular Engineer, you will work remotely on an hourly paid basis to review AI-generated Angular code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engine",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16399,6 +17436,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T02:06:49.000Z",
       "summary": "PHP Engineer As a PHP Engineer, you will work remotely on an hourly paid basis to review AI-generated PHP code, backend designs, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engineering problems. You ",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16462,6 +17500,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T02:05:10.000Z",
       "summary": "React Native Engineer As a React Native Engineer, you will work remotely on an hourly paid basis to review AI-generated React Native code, mobile app architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning fo",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16472,7 +17511,8 @@
         "React Native",
         "CI/CD",
         "Android",
-        "iOS"
+        "iOS",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -16501,6 +17541,10 @@
         },
         {
           "skill": "iOS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -16534,6 +17578,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T02:02:36.000Z",
       "summary": "Android Engineer (Kotlin and Java) As an Android Engineer (Kotlin / Java), you will work remotely on an hourly paid basis to review AI-generated Android code, mobile architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-s",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16596,6 +17641,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-03T00:51:29.000Z",
       "summary": "React and Next.js Engineer As a React / Next.js Engineer, you will work remotely on an hourly paid basis to review AI-generated React/Next.js code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reaso",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -16604,6 +17650,7 @@
         "React",
         "Next.js",
         "CI/CD",
+        "Software engineering",
         "Playwright",
         "Cypress"
       ],
@@ -16620,6 +17667,10 @@
         },
         {
           "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         },
         {
@@ -16647,6 +17698,52 @@
         "hybridRemote": false
       },
       "engagementType": "freelance"
+    },
+    {
+      "id": "career-workable-https://apply.workable.com/j/3D52735501",
+      "title": "AI Engineer - EU (B2B)",
+      "company": "Space Inch",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/3D52735501",
+      "careerBoard": "workable:spaceinch",
+      "careerEvidence": "Full-time and contract wording",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-03T00:00:00+00:00",
+      "country": "Italy",
+      "countryCodes": [
+        "IT",
+        "ES",
+        "PT",
+        "PL",
+        "RO",
+        "HU"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "AI engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "AI engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Full-time also listed. Confirm independent B2B terms",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "IT": "https://apply.workable.com/j/3D52735501",
+        "ES": "https://apply.workable.com/j/3D52735501",
+        "PT": "https://apply.workable.com/j/3D52735501",
+        "PL": "https://apply.workable.com/j/3D52735501",
+        "RO": "https://apply.workable.com/j/3D52735501",
+        "HU": "https://apply.workable.com/j/3D52735501"
+      }
     },
     {
       "id": "remotejobs-b5e74cbd-edb6-44e1-9ae1-1421cb62cc66",
@@ -16793,6 +17890,7 @@
       "hybridRemote": false,
       "postedAt": "2026-12-02T15:25:48.000Z",
       "summary": "Python Engineer As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will ass",
+      "careerUrl": "https://www.google.com/search?q=SME%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -17090,6 +18188,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Automation engineering",
         "QA automation",
         "Azure",
         "DevOps",
@@ -17098,6 +18197,10 @@
         "Selenium"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Automation engineering",
+          "source": "title"
+        },
         {
           "skill": "QA automation",
           "source": "title"
@@ -17198,6 +18301,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Full-stack development",
         "React",
         "TypeScript",
         "Python",
@@ -17207,6 +18311,10 @@
         "Rust"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
         {
           "skill": "React",
           "source": "requirements"
@@ -17269,7 +18377,8 @@
         "Docker",
         "GitHub Actions",
         "CI/CD",
-        "PostgreSQL"
+        "PostgreSQL",
+        "Engineering management"
       ],
       "skillMatchEvidence": [
         {
@@ -17307,6 +18416,10 @@
         {
           "skill": "PostgreSQL",
           "source": "requirements"
+        },
+        {
+          "skill": "Engineering management",
+          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -17531,6 +18644,42 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-smartrecruiters-https://jobs.smartrecruiters.com/JobMobz1/744000164623449",
+      "title": "GTM Automation Engineer",
+      "company": "Job Mobz",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.smartrecruiters.com/JobMobz1/744000164623449",
+      "careerBoard": "smartrecruiters:jobmobz1",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "smartrecruiters",
+      "postedAt": "2026-12-01T17:55:22.172000+00:00",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Automation engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Automation engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "US": "https://jobs.smartrecruiters.com/JobMobz1/744000164623449"
+      }
+    },
+    {
       "id": "himalayas-john-snow-labs-healthcare-data-scientist-remote-international-1010317544",
       "title": "Healthcare Data Scientist (Remote, International)",
       "portal": "Himalayas",
@@ -17551,10 +18700,15 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
+        "Data science",
         "LLM",
         "Machine learning"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -17743,6 +18897,42 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-workable-https://apply.workable.com/j/5C4CE43F4A",
+      "title": "Clinical Data Scientist - Digital Twins & AI/ML",
+      "company": "Workana",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/5C4CE43F4A",
+      "careerBoard": "workable:workana-premium",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-01T00:00:00+00:00",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Data science"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "US": "https://apply.workable.com/j/5C4CE43F4A"
+      }
+    },
+    {
       "id": "himalayas-rise-data-labs-ai-training-python-coding-specialist",
       "title": "AI Training Python Coding Specialist",
       "company": "Rise Data Labs",
@@ -17756,6 +18946,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T23:25:27.000Z",
       "summary": "AI Training Python Coding Specialist About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and res",
+      "careerUrl": "https://www.google.com/search?q=Rise%20Data%20Labs%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -17794,6 +18985,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T22:29:51.000Z",
       "summary": "AI Training Specialist - Java Expert About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and res",
+      "careerUrl": "https://www.google.com/search?q=Rise%20Data%20Labs%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -17839,6 +19031,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T21:54:26.000Z",
       "summary": "AI Training Specialist - Java Coding Expert About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies ",
+      "careerUrl": "https://www.google.com/search?q=Rise%20Data%20Labs%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -17878,6 +19071,7 @@
       "postedAt": "2026-11-30T21:47:23.000Z",
       "summary": "AI Training Specialist - Python Developer About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies an",
       "publicPay": "USD 15–45 / hour",
+      "careerUrl": "https://www.google.com/search?q=Rise%20Data%20Labs%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -17954,6 +19148,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T17:12:21.000Z",
       "summary": "Senior Full Stack Engineer - Web + Java We are looking for strong Full Stack Engineers to work on large-scale systems. Serving millions of users across web, mobile and connected-TV devices. The role will be part of the Subscriptions and Payments engineering team and will contribu",
+      "careerUrl": "https://www.google.com/search?q=Proximity%20Works%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -17962,6 +19157,7 @@
         "TypeScript",
         "React",
         "Java",
+        "Full-stack development",
         "AWS",
         "Kubernetes",
         "Docker",
@@ -17969,8 +19165,7 @@
         "SQL",
         "Redis",
         "Next.js",
-        "JavaScript",
-        "Spring Boot"
+        "JavaScript"
       ],
       "skillMatchEvidence": [
         {
@@ -17989,6 +19184,10 @@
           "skill": "java",
           "inTitle": true,
           "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "title"
         },
         {
@@ -18022,10 +19221,6 @@
         {
           "skill": "JavaScript",
           "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Spring Boot",
-          "source": "responsibilities or requirements"
         }
       ],
       "countryCodes": [
@@ -18055,6 +19250,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T17:09:39.000Z",
       "summary": "#136215 - Senior Backend Software Engineer - Java/Spring Boot We are seeking a hands-on Senior Backend Software Engineer to build and evolve correctness-critical financial services. This role focuses on production Java and Spring Boot 3 microservices that keep billing-account dat",
+      "careerUrl": "https://www.google.com/search?q=Lifted%20(an%20Upwork%20Company)%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -18154,6 +19350,7 @@
       "summary": "Sr. NodeJS Developer with 6+ Years Position: Sr. NodeJS Developer Remote(Yes/No): Yes Duration: 6 months extendable Experience: 6+ yrs Job Description: Developing Products for E-commerce Ecosystems. Design and implement scalable and high-performance backend solutions using Node.j",
       "durationMonths": 6,
       "durationEvidence": "6 months",
+      "careerUrl": "https://www.google.com/search?q=PradeepIT%20Consulting%20Services%20Pvt%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
       "trustGateCode": "engagement_not_b2b",
@@ -18233,6 +19430,7 @@
       "summary": "Senior Mobile developer Accelerate your career with PradeepIT PradeepIT is one of the largest, globally recognized IT Consulting firm to connect India's deeply vetted talent team to global customer. Were headquartered in Bengaluru, Silicon Valley of India. PradeepITs customers in",
       "durationMonths": 12,
       "durationEvidence": "12 months",
+      "careerUrl": "https://www.google.com/search?q=PradeepIT%20Consulting%20Services%20Pvt%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
       "trustGateCode": "engagement_not_b2b",
@@ -18243,7 +19441,8 @@
         "Kotlin",
         "Swift",
         "Android",
-        "iOS"
+        "iOS",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
         {
@@ -18284,6 +19483,10 @@
         },
         {
           "skill": "iOS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -18367,6 +19570,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-30T14:01:35.000Z",
       "summary": "AI Training Specialist - Python/Typescript Engineer About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI co",
+      "careerUrl": "https://www.google.com/search?q=Rise%20Data%20Labs%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
@@ -18635,6 +19839,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-29T17:06:29.000Z",
       "summary": "AWS Devops Engineer Looking for 7 yrs + experience as an AWS Devops Engineer. Nice to have experience with .net , python or other programming languages. 7yrs + AWS Devops Engineer Nice to have exp in programming languages and automation All your information will be kept confident",
+      "careerUrl": "https://www.google.com/search?q=Applicantz%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -18689,6 +19894,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-29T17:06:26.000Z",
       "summary": "Senior Full Stack Engineer - Android + Go/Java We are looking for experienced Full Stack Engineers with Android and backend expertise in Go or Java to work on large-scale systems. The role will be part of the Subscriptions and Payments engineering team and will contribute to buil",
+      "careerUrl": "https://www.google.com/search?q=Proximity%20Works%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -18739,6 +19945,7 @@
       "summary": "Senior Backend Engineer - Java (6-month contract) We are looking for experienced Java Backend Engineers to work on backend systems powering the Subscriptions and Payments ecosystem . The engineers will contribute to Fire TV In-App Purchase (IAP) capabilities and build services re",
       "durationMonths": 6,
       "durationEvidence": "6-month contract",
+      "careerUrl": "https://www.google.com/search?q=Proximity%20Works%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
       "trustGateCode": "engagement_not_b2b",
@@ -18783,6 +19990,7 @@
       "summary": "Backend Engineer - Java (6-month contract) We are looking for experienced Java Backend Engineers to work on backend systems powering the Subscriptions and Payments ecosystem . The engineers will contribute to Fire TV In-App Purchase (IAP) capabilities and build services responsib",
       "durationMonths": 6,
       "durationEvidence": "6-month contract",
+      "careerUrl": "https://www.google.com/search?q=Proximity%20Works%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
       "trustGateCode": "engagement_not_b2b",
@@ -18825,6 +20033,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-29T17:06:24.000Z",
       "summary": "Full Stack Engineer - Web + Java We are looking for strong Full Stack Engineers to work on large-scale systems. Serving millions of users across web, mobile and connected-TV devices. The role will be part of the Subscriptions and Payments engineering team and will contribute to b",
+      "careerUrl": "https://www.google.com/search?q=Proximity%20Works%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -18833,6 +20042,7 @@
         "TypeScript",
         "React",
         "Java",
+        "Full-stack development",
         "AWS",
         "Kubernetes",
         "Docker",
@@ -18840,8 +20050,7 @@
         "SQL",
         "Redis",
         "Next.js",
-        "JavaScript",
-        "Spring Boot"
+        "JavaScript"
       ],
       "skillMatchEvidence": [
         {
@@ -18866,6 +20075,10 @@
           "skill": "java",
           "inTitle": true,
           "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "title"
         },
         {
@@ -18898,10 +20111,6 @@
         },
         {
           "skill": "JavaScript",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Spring Boot",
           "source": "responsibilities or requirements"
         }
       ],
@@ -18998,6 +20207,7 @@
       "postedAt": "2026-11-29T13:10:10.000Z",
       "summary": "Java Coding Specialist - Freelance AI Trainer Project Are you a coding expert fluent in Java eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s A",
       "publicPay": "USD 8–65 / hour",
+      "careerUrl": "https://www.google.com/search?q=Invisible%20Technologies%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
       "trustGateCode": "ask_about_duration",
@@ -19040,6 +20250,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-29T12:27:45.000Z",
       "summary": "Java Developer (Ecommerce & Elasticpath ), 6-12 years of experience Location Wo Participate in the complete product development cycle starting from analysis, architecture, design, coding, unit integration and system testing of software Provide ongoing sustaining support to the pr",
+      "careerUrl": "https://www.google.com/search?q=BayApps%2C%20Inc.%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -19089,12 +20300,18 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Data science",
         "Machine learning",
         "Data engineering",
         "SQL",
-        "Python"
+        "Python",
+        "Software engineering"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
         {
           "skill": "Machine learning",
           "source": "responsibilities or requirements"
@@ -19109,6 +20326,10 @@
         },
         {
           "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         }
       ],
@@ -19394,13 +20615,19 @@
       "indiaAllowed": true,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "CI/CD",
         "PostgreSQL",
         "React",
         "Next.js",
-        "TypeScript"
+        "TypeScript",
+        "Full-stack development"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "CI/CD",
           "source": "responsibilities or requirements"
@@ -19419,6 +20646,10 @@
         },
         {
           "skill": "TypeScript",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Full-stack development",
           "source": "responsibilities or requirements"
         }
       ],
@@ -19440,6 +20671,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-27T16:57:55.000Z",
       "summary": ".NET and C# Software Developer We are seeking a highly skilled .NET and C# Software Developer to join our team in India . In this role, you will work on developing, testing, and maintaining software applications using .NET and C# technologies. Job Description/ Responsibilities: D",
+      "careerUrl": "https://www.google.com/search?q=Caminosoft%20AI%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -19499,6 +20731,7 @@
         "DevOps",
         "SRE",
         "Cloud engineering",
+        "Software engineering",
         "DevSecOps"
       ],
       "skillMatchEvidence": [
@@ -19516,6 +20749,10 @@
         },
         {
           "skill": "Cloud engineering",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Software engineering",
           "source": "responsibilities or requirements"
         },
         {
@@ -19723,6 +20960,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-22T16:59:18.000Z",
       "summary": "Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE We are seeking a highly skilled and motivated Software Engineer to join our team as our Lead Developer. As a Software Engineer at Tracklings , you will play a crucial role in building new features wi",
+      "careerUrl": "https://www.google.com/search?q=Tracklings%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -20033,6 +21271,7 @@
       "postedAt": "2026-11-21T19:30:28.000Z",
       "summary": "Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JOIN US? ",
       "publicPay": "CAD 40,000–65,000 / year",
+      "careerUrl": "https://www.google.com/search?q=EventMobi%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -20097,6 +21336,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-21T18:00:32.000Z",
       "summary": "Senior Full-Stack Engineer (Laravel/ReactJS) About Curotec We are a globally leading software services company specializing in developing enterprise-level projects for clients worldwide. Our team is a unique blend of diverse skill sets, cultures, and backgrounds—a true melting po",
+      "careerUrl": "https://www.google.com/search?q=Curotec%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -20176,6 +21416,7 @@
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
+        "Software engineering",
         "LLM",
         "AI agents",
         "MCP",
@@ -20185,6 +21426,10 @@
         "React Native"
       ],
       "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
         {
           "skill": "LLM",
           "source": "responsibilities or requirements"
@@ -20232,6 +21477,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-19T18:11:42.000Z",
       "summary": "Software Engineer Frontend - React Job Overview : As a React Frontend Software Engineer, you will be responsible for developing and implementing user interface components using React.js and workflows (such as Flux or Redux). You will ensure that these components and the overall a",
+      "careerUrl": "https://www.google.com/search?q=uvation%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -20342,6 +21588,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-19T18:07:03.000Z",
       "summary": "AWS DevOps Engineer (Freelancer) Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. O",
+      "careerUrl": "https://www.google.com/search?q=Mactores%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
       "trustGateCode": "ask_about_duration",
@@ -20535,6 +21782,7 @@
       "summary": "Java Developer About the Role Duration: 12 months Location: Remote Timings: Full Time (As per company timings) Notice Period: 20 days or less Experience: 5-6 Years Must have skill sets: Java, Springboot, Microservices. SQL is required. Qualifications: The ideal candidate for this",
       "durationMonths": 12,
       "durationEvidence": "12 months",
+      "careerUrl": "https://www.google.com/search?q=Talescope%20consulting%20private%20limited%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
       "trustGateCode": "engagement_not_b2b",
@@ -20621,6 +21869,7 @@
       "hybridRemote": false,
       "postedAt": "2026-11-19T16:46:25.000Z",
       "summary": "TLI Mobile Engineer (AI-First / React Native) TLI Mobile Engineer (AI-First / React Native) Rate: (based on competency and experience) Are You an \"AI-First\" Mobile Developer Who Can Build Apps at Warp Speed? Do you treat AI tools (Claude, Gemini, Cursor) not just as autocomplete,",
+      "careerUrl": "https://www.google.com/search?q=Together%20Light%20Inc%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Needs verification",
       "trustGateCode": "needs_verification",
@@ -20689,6 +21938,44 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-greenhouse-https://www.braincorp.com/open-positions?gh_jid=8944155002",
+      "title": "Technical Support Engineer, Spanish Bilingual (6 Month Contract, Remote)",
+      "company": "Brain Corp",
+      "portal": "Career page",
+      "portalUrl": "https://www.braincorp.com/open-positions?gh_jid=8944155002",
+      "careerBoard": "greenhouse:braincorporation",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "greenhouse",
+      "postedAt": "2026-11-15T15:54:51+00:00",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "durationMonths": 6,
+      "durationEvidence": "6 Month Contract",
+      "publicPay": null,
+      "matchedSkills": [
+        "Technical support"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Technical support",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "US": "https://www.braincorp.com/open-positions?gh_jid=8944155002"
+      }
     },
     {
       "id": "remotejobs-f25fabab-a1af-4a1d-b46d-469ecae7051e",
@@ -20839,7 +22126,8 @@
       "matchedSkills": [
         "Swift",
         "C++",
-        "Linux"
+        "Linux",
+        "Windows"
       ],
       "skillMatchEvidence": [
         {
@@ -20852,6 +22140,10 @@
         },
         {
           "skill": "Linux",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Windows",
           "source": "responsibilities or requirements"
         }
       ],
@@ -20874,6 +22166,7 @@
       "summary": "Senior IBM Maximo Developer SC Cleared Role: Senior IBM Maximo Developer SC Cleared Location: London, UK - Hybrid Work Mode: 6 - 12 Months Contract JOB DESCRIPTION: We are looking for an experienced Senior IBM Maximo Developer with 10-12 years of hands-on experience in IBM Maximo",
       "durationMonths": 12,
       "durationEvidence": "12 months",
+      "careerUrl": "https://www.google.com/search?q=Thrive%20IT%20Systems%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -20919,6 +22212,7 @@
       "summary": "Senior Data Engineer BPSS Clearance: Required Responsibilities Design, develop, and maintain scalable ETL/ELT data pipelines. Build and optimize data processing solutions using Python, SQL, and PySpark. Work with large datasets using Apache Spark and distributed processing framew",
       "durationMonths": 12,
       "durationEvidence": "12 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Intuition%20IT%20Solutions%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -20958,6 +22252,7 @@
       "summary": "Softwarearchitekt | Java, Spring Boot and Cloud | Banking (m/w/d) Softwarearchitekt | Java, Spring Boot and Cloud | Banking (m/w/d) Referenz: 5769893a-6b91-46c1-9204-0231ac52c4cb Beginn: asap Dauer: 12 MM Meine Aufgaben: Weiterentwicklung und Dokumentation der Softwarearchitektur",
       "durationMonths": 12,
       "durationEvidence": "12 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Hays%20AG%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -20994,45 +22289,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3089834",
-      "title": "FEL270108P7A1: Energy Market Analyst (Power BI, Python, Data Analytics)",
-      "company": "joyIT Recruiting GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/fel270108p7a1-energy-market-analyst-power-bi-python-data-analytics",
-      "city": "Brussels",
-      "country": "Belgium",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-23T16:05:21.000Z",
-      "summary": "FEL270108P7A1: Energy Market Analyst (Power BI, Python, Data Analytics) An international company in the energy sector is looking for an Energy Market Analyst. You will develop a quantitative view of the electricity market by analysing data, identifying trends and patterns, assess",
-      "durationMonths": 11,
-      "durationEvidence": "11 months",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
-      "trustGateCode": "hybrid",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Python"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "python",
-          "inTitle": true,
-          "inDescription": false,
-          "source": "title"
-        }
-      ],
-      "countryCodes": [],
-      "indiaAllowed": false,
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3089807",
       "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
       "company": "i2b pro GmbH",
@@ -21047,6 +22303,7 @@
       "summary": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka Für einen Kunden aus dem Wertpapiergeschäft suchen wir einen Softwarearchitekten (m/w/d). Der Kunde überführt sein hostbasiertes System auf eine Microservice-Plattform in der Cloud. Mehr",
       "durationMonths": 12,
       "durationEvidence": "12 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=i2b%20pro%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21091,6 +22348,7 @@
       "hybridRemote": true,
       "postedAt": "2026-12-23T07:51:23.000Z",
       "summary": "FEL270111P7A1: IAM Engineer Keycloak & Java (OAuth 2.0, OIDC, Kubernetes) The IAM Engineer designs, develops, integrates, deploys, and supports secure identity and access management solutions based on Keycloak. The role focuses on production-ready custom Java extensions and integ",
+      "careerUrl": "https://www.google.com/search?q=joyIT%20Recruiting%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21130,6 +22388,7 @@
       "summary": "Senior Java Developer (w/m/x) Deine zukünftige Rolle: Anti-Cheat und Anti-Tamper für die größten Online-Games der Welt: Als Teil des Teams für Server Applications sorgst du dafür, dass Spiele geschützt auf den Markt kommen. Folgende Aufgaben übernimmst du im Detail: Fullstack Ent",
       "durationMonths": 12,
       "durationEvidence": "12 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=epunkt%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21169,6 +22428,7 @@
       "summary": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI Aufgaben: Für unseren Kunden aus der Bankenbranche suchen wir einen erfahrenen Fullstack Engineer für die Weiterentwicklung eines bankweiten, internen KI-Chatbots. Weiterentwicklung des LLM-Chatbots mit Java, Spring Boot, ",
       "durationMonths": 11,
       "durationEvidence": "11 monate",
+      "careerUrl": "https://www.google.com/search?q=PROSTAFF%20Schweiz%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21236,6 +22496,7 @@
       "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
       "durationMonths": 11,
       "durationEvidence": "11 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Wavestone%20Germany%20AG%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21300,6 +22561,7 @@
       "hybridRemote": true,
       "postedAt": "2026-12-17T08:58:12.000Z",
       "summary": "Softwareentwickler (m/w/d) Für ein Projekt im Automotive- und Produktionsumfeld suchen wir einen erfahrenen Senior Software Development Engineer / Technical Lead (m/w/d) . Im Fokus stehen die Entwicklung und Optimierung skalierbarer Softwareanwendungen mit C#/.NET Core, Angular o",
+      "careerUrl": "https://www.google.com/search?q=Tempton%20Next%20Level%20Experts%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21351,6 +22613,7 @@
       "summary": "Front-End Developer (React / TypeScript) Front-End Developer (React / TypeScript) Location: Porto, Portugal Working arrangement: Hybrid, 1 day per week onsite (Wednesday or Thursday) Contract duration: 6 months Start date: January 2027 Rate: €35–€40 per hour Commitment: Full-time",
       "durationMonths": 6,
       "durationEvidence": "6 months",
+      "careerUrl": "https://www.google.com/search?q=Amass%20Technology%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21402,6 +22665,7 @@
       "hybridRemote": true,
       "postedAt": "2026-11-30T15:51:24.000Z",
       "summary": "Full Stack Developer - Gen AI J ob Title: Full Stack Developer - Gen AI Location: Utrecht, Netherlands About the Role We are looking for a skilled Full Stack Developer to design, build, and maintain scalable web applications end-to-end. You will work across both front-end user in",
+      "careerUrl": "https://www.google.com/search?q=Open%20Link%20Systems%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -21489,6 +22753,7 @@
       "hybridRemote": true,
       "postedAt": "2026-12-18T14:51:13.000Z",
       "summary": "Applikationsentwickler - Java, Angular & GenAI Applikationsentwickler - Java, Angular & GenAI Position bei unserem Kunden im Bankenumfeld zu besetzen. Ihre Aufgaben: Weiterentwicklung und Wartung eines bankinternen LLM-Chatbots im Backend (Java, Spring Boot, PostgreSQL) und Front",
+      "careerUrl": "https://www.google.com/search?q=RM%20Group%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "explicit residency/permit restriction detected",
       "trustGateCode": "location_restricted",
@@ -21555,6 +22820,7 @@
       "summary": "Senior Angular Developer (m/w/d) - Fullstack .NET mit Micro Frontends Für einen langjährigen Kunden suchen wir ab 11.01. einen erfahrenen Fullstack-Entwickler mit klarem Schwerpunkt Angular. Du bist der einzige Frontend-Spezialist im Team. Wir suchen also niemanden, der Angular n",
       "durationMonths": 3,
       "durationEvidence": "3 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=ElevateX%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21608,6 +22874,7 @@
       "summary": "AWS DevOps Engineer (ECS/Fargate, AWS CDK in TypeScript, Docker, GitLabCI/CD, GitLab Runner) (m/w/d) Mehr als 5 Jahre Erfahrung in Konzeption, Aufbau und Betrieb von AWS-Cloud-Infrastrukturen, insbesondere ECS/Fargate, Application Load Balancer, RDS (PostgreSQL), VPC-Netzwerk und",
       "durationMonths": 4,
       "durationEvidence": "4 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=iSAX%20Consulting%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21666,6 +22933,7 @@
       "summary": "DevOps Engineer / Datenplattform (m/w/d) Unternehmen mit sozialversicherungspflichtig Beschäftigten Für unseren Kunden suchen wir einen „Senior DevOps Engineer mit Schwerpunkt Datenplattform“ (m/w/d) WICHTIG: Eine Beauftragung ist ausschließlich über Unternehmen möglich, die sozi",
       "durationMonths": 4,
       "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
+      "careerUrl": "https://www.google.com/search?q=nemensis%20AG%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21729,6 +22997,7 @@
       "summary": "DevOps This position is within a project with one of the foundational LLM companies. The goal is to assist these foundational LLM companies in enhancing their Large Language Models. One way we help these companies improve their models is by providing them with high-quality propri",
       "durationMonths": 1,
       "durationEvidence": "1 month",
+      "careerUrl": "https://www.google.com/search?q=PradeepIT%20Consulting%20Services%20Pvt%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21788,10 +23057,11 @@
       "remote": false,
       "remoteJob": false,
       "hybridRemote": false,
-      "postedAt": "2026-12-28T17:15:20.000Z",
+      "postedAt": "2026-12-28T18:01:10.000Z",
       "summary": "Projekt-Nr. 1086659 - Java Entwickler (m/w/d) Ragnar&ouml;k ist ein Projekt zur Anbindung eines neuen Custodians / WP-Verwahrers mit der sp&auml;teren Migration aller WP-Best&auml;nde vom heutigen Verwahrer. Aufgabe: Technische Umsetzung Anforderungen: Java Cloud native Domain & ",
       "durationMonths": 3,
       "durationEvidence": "3 monate",
+      "careerUrl": "https://www.google.com/search?q=SOLCOM%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21831,6 +23101,7 @@
       "summary": "Java Devs x2 Freelance Java Engineer - x2 Remote work offering - 100% Initial Contract Length - 3 months (potential to extend) Start Date: Jan Freelance Java Engineer We are currently looking to build a team of Freelance Java Engineers to support our client's upcoming 2027 projec",
       "durationMonths": 3,
       "durationEvidence": "3 months",
+      "careerUrl": "https://www.google.com/search?q=Darwin%20Recruitment%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21870,6 +23141,7 @@
       "summary": "Senior Software Engineer – Python (LLM Evaluation & Repository Validation) Role Overview About the projects: we are building LLM evaluation and training datasets to train LLM to work on realistic software engineering problems. One of our approaches, in this project, is to build v",
       "durationMonths": 3,
       "durationEvidence": "3 month",
+      "careerUrl": "https://www.google.com/search?q=Turing%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -21928,6 +23200,7 @@
       "durationMonths": 1,
       "durationEvidence": "short engagement wording",
       "publicPay": "USD 40–140 / hour",
+      "careerUrl": "https://www.google.com/search?q=Mercor%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -22090,6 +23363,7 @@
       "summary": "Senior AI Engineer (m/w/d) Für unseren Kunden suchen wir ab sofort einen erfahrenen Senior AI Engineer – Agentic Systems (m/w/d) . Das bestehende Engineering-Squad soll dabei unterstützt werden, produktive KI-Agentensysteme (Agentic AI) über AWS und Azure hinweg zu konzipieren, z",
       "durationMonths": 3,
       "durationEvidence": "3 monate",
+      "careerUrl": "https://www.google.com/search?q=Randstad%20Professional%20GmbH%20(vorm.%20GULP)%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -22136,6 +23410,7 @@
       "summary": "SWE Bench – Data Engineer/Data Scientist Role Overview We are looking for experienced Software Engineers (SWE Bench – Data Engineer / Data Science) to contribute to benchmark-driven evaluation projects focused on real-world data engineering and data science workflows. This role i",
       "durationMonths": 3,
       "durationEvidence": "3 months",
+      "careerUrl": "https://www.google.com/search?q=Turing%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
@@ -22192,6 +23467,7 @@
       "hybridRemote": true,
       "postedAt": "2026-12-28T08:53:07.000Z",
       "summary": "Data Engineer - GCP - Contract Opportunity - Outside IR35 I am currently supporting a UK public sector programme looking for two experienced Data Engineering professionals with strong GCP expertise and automotive or transport industry experience. Role 1: Lead Data Engineer & Comp",
+      "careerUrl": "https://www.google.com/search?q=Lawrence%20Harvey%20Group%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
       "eligibilityRestrictions": [
