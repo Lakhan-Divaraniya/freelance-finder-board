@@ -1,49 +1,63 @@
 {
-  "actionableConfirmed": [
+  "actionableConfirmed": [],
+  "relevantNeedsVerification": [
     {
-      "id": "freelancermap-3087818",
-      "title": "Backend Entwickler (m/wd) (TypeScript/Azure)",
-      "company": "Device Insight GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/backend-entwickler-m-wd-typescript-azure",
-      "city": "München",
-      "country": "Germany",
+      "id": "himalayas-aida-recruitment-full-stack-java-engineer-india",
+      "title": "Full Stack Java Engineer (India)",
+      "company": "AIDA Recruitment",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/aida-recruitment/jobs/full-stack-java-engineer-india",
+      "applyUrl": "https://himalayas.app/companies/aida-recruitment/jobs/full-stack-java-engineer-india?utm_source=api",
+      "city": "India",
+      "country": "India",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-12-17T10:02:45.000Z",
-      "summary": "Backend Entwickler (m/wd) (TypeScript/Azure) About the team: We are a team of two full-stack developers building a next-generation remote service platform for industrial machines deployed worldwide. Since this is a complete rewrite of an existing solution, you’ll be working on a ",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "presentationGroup": "actionableConfirmed",
+      "postedAt": "2026-12-09T19:31:16.000Z",
+      "summary": "Full Stack Java Engineer (India) Our client is one of the worlds well-known IT-companies, with portfolio of tools used widely in IT industry. It is multinational company with development offices around the world. Our customer is technically mature company with huge expertise and ",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
+      "trustGateCode": "ask_about_duration",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
-        "TypeScript"
+        "Java"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
           "skill": "typescript",
           "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": true,
       "geoEligibility": {
-        "permittedApplicantLocations": [],
+        "permittedApplicantLocations": [
+          "India"
+        ],
         "remoteAvailability": true,
         "hybridRemote": false
       },
       "engagementType": "freelance"
-    }
-  ],
-  "relevantNeedsVerification": [
+    },
     {
       "id": "himalayas-pradeepit-consulting-services-pvt-ltd-sr-nodejs-developer-with-6-years",
       "title": "Sr. NodeJS Developer with 6+ Years",
@@ -65,7 +79,6 @@
       "trustGateCode": "engagement_not_b2b",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
         "Node.js"
       ],
       "skillMatchEvidence": [
@@ -73,15 +86,315 @@
           "skill": "angular",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
         },
+        {
+          "skill": "node.js",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-pradeepit-consulting-services-pvt-ltd-senior-mobile-developer",
+      "title": "Senior Mobile developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-mobile-developer",
+      "applyUrl": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-mobile-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T17:09:11.000Z",
+      "summary": "Senior Mobile developer Accelerate your career with PradeepIT PradeepIT is one of the largest, globally recognized IT Consulting firm to connect India's deeply vetted talent team to global customer. Were headquartered in Bengaluru, Silicon Valley of India. PradeepITs customers in",
+      "durationMonths": 12,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
+      "trustGateCode": "engagement_not_b2b",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
         {
           "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-proximity-works-senior-backend-engineer-java-6-month-contract",
+      "title": "Senior Backend Engineer - Java (6-month contract)",
+      "company": "Proximity Works",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-backend-engineer-java-6-month-contract",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-backend-engineer-java-6-month-contract?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T17:06:25.000Z",
+      "summary": "Senior Backend Engineer - Java (6-month contract) We are looking for experienced Java Backend Engineers to work on backend systems powering the Subscriptions and Payments ecosystem . The engineers will contribute to Fire TV In-App Purchase (IAP) capabilities and build services re",
+      "durationMonths": 6,
+      "durationEvidence": "6-month contract",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
+      "trustGateCode": "engagement_not_b2b",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-proximity-works-backend-engineer-java-6-month-contract",
+      "title": "Backend Engineer - Java (6-month contract)",
+      "company": "Proximity Works",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/proximity-works/jobs/backend-engineer-java-6-month-contract",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/backend-engineer-java-6-month-contract?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T17:06:24.000Z",
+      "summary": "Backend Engineer - Java (6-month contract) We are looking for experienced Java Backend Engineers to work on backend systems powering the Subscriptions and Payments ecosystem . The engineers will contribute to Fire TV In-App Purchase (IAP) capabilities and build services responsib",
+      "durationMonths": 6,
+      "durationEvidence": "6-month contract",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
+      "trustGateCode": "engagement_not_b2b",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-inv-java-coding-specialist-freelance-ai-trainer-project",
+      "title": "Java Coding Specialist - Freelance AI Trainer Project",
+      "company": "Invisible Technologies",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/inv/jobs/java-coding-specialist-freelance-ai-trainer-project",
+      "applyUrl": "https://himalayas.app/companies/inv/jobs/java-coding-specialist-freelance-ai-trainer-project?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T13:10:10.000Z",
+      "summary": "Java Coding Specialist - Freelance AI Trainer Project Are you a coding expert fluent in Java eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high‑quality training data, tomorrow’s A",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Ask about duration — confirm initial term ≥ 6 months",
+      "trustGateCode": "ask_about_duration",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-talescope-consulting-private-limited-java-developer",
+      "title": "Java Developer",
+      "company": "Talescope consulting private limited",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/talescope-consulting-private-limited/jobs/java-developer",
+      "applyUrl": "https://himalayas.app/companies/talescope-consulting-private-limited/jobs/java-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-19T16:56:37.000Z",
+      "summary": "Java Developer About the Role Duration: 12 months Location: Remote Timings: Full Time (As per company timings) Notice Period: 20 days or less Experience: 5-6 Years Must have skill sets: Java, Springboot, Microservices. SQL is required. Qualifications: The ideal candidate for this",
+      "durationMonths": 12,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Engagement needs verification — B2B/freelance project evidence missing",
+      "trustGateCode": "engagement_not_b2b",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-icorepioneer-react-native-developer",
+      "title": "React Native Developer",
+      "company": "iCore",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/icorepioneer/jobs/react-native-developer",
+      "applyUrl": "https://himalayas.app/companies/icorepioneer/jobs/react-native-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-27T19:30:41.000Z",
+      "summary": "React Native Developer Thorough understanding of React Native and its core Principles Hands on experience on React Native Framework Good Knowledge of HTML5, CSS Familiarity with code versioning tools (Such as Git, SVN or Mercurial) Familiarity with RESTful APIs Job Location : Tri",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-icorepioneer-react-js-developer",
+      "title": "React JS Developer",
+      "company": "iCore",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/icorepioneer/jobs/react-js-developer",
+      "applyUrl": "https://himalayas.app/companies/icorepioneer/jobs/react-js-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-26T19:31:52.000Z",
+      "summary": "React JS Developer Key Responsibilities Development of new applications and services in an agile and collaborative environment. As a member of the scrum team, you may work on innovative solutions in the area of software testing, software development, operations and maintenance. P",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
       "geoEligibility": {
         "permittedApplicantLocations": [
           "India"
@@ -110,16 +423,24 @@
       "trustGateCode": "needs_verification",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "TypeScript",
+        "React"
       ],
       "skillMatchEvidence": [
         {
           "skill": "typescript",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
         }
       ],
+      "indiaAllowed": true,
       "geoEligibility": {
         "permittedApplicantLocations": [
           "India"
@@ -148,16 +469,24 @@
       "trustGateCode": "needs_verification",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "TypeScript",
+        "React"
       ],
       "skillMatchEvidence": [
         {
           "skill": "typescript",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
+      "indiaAllowed": true,
       "geoEligibility": {
         "permittedApplicantLocations": [
           "Argentina",
@@ -173,39 +502,1221 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3089807",
-      "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
-      "company": "i2b pro GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/softwarearchitekt-m-w-d-fuer-microservice-plattform-mit-java-spring-boot-angular-und-kafka",
-      "city": "Frankfurt am Main",
-      "country": "Germany",
+      "id": "himalayas-overture-rede-react-js-developer",
+      "title": "React JS Developer",
+      "company": "Overture Rede",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/react-js-developer",
+      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/react-js-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
       "remote": true,
       "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-23T14:57:43.000Z",
-      "summary": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka Für einen Kunden aus dem Wertpapiergeschäft suchen wir einen Softwarearchitekten (m/w/d). Der Kunde überführt sein hostbasiertes System auf eine Microservice-Plattform in der Cloud. Mehr",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
+      "hybridRemote": false,
+      "postedAt": "2026-12-13T17:00:03.000Z",
+      "summary": "React JS Developer This is a remote position. Exp- Min. 5+yrs Meeting with the development team to discuss user interface ideas and applications. Reviewing application requirements and interface designs. Identifying web-based user interactions. Developing and implementing highly ",
       "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular"
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-overture-rede-java-spark-developer",
+      "title": "Java Spark Developer",
+      "company": "Overture Rede",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/java-spark-developer",
+      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/java-spark-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-13T16:59:53.000Z",
+      "summary": "Java Spark Developer This is a remote position. Key Points - Must Have: ● Advanced Java proficient ● Microservices ● Spring boot ● Writing SQL Queries (proficient) ● AWS ● 4-5 Yrs in Java, 2-3 exp - Spark ● Good to have ● Unix Shell scripting JD ● Minimum of 8 years of experience",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-overture-rede-big-data-engg-java-spark",
+      "title": "Big data engg Java Spark",
+      "company": "Overture Rede",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/big-data-engg-java-spark",
+      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/big-data-engg-java-spark?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-13T16:59:53.000Z",
+      "summary": "Big data engg Java Spark This is a remote position. JD: We are seeking a big data engineer with advance Java experience to join our modernization initiative team. The candidate will be responsible for implementing and maintaining high volume online and offline batch and transacti",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-overture-rede-node-js-developer",
+      "title": "Node.JS Developer",
+      "company": "Overture Rede",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer",
+      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-12T19:31:17.000Z",
+      "summary": "Node.JS Developer This is a remote position. 1.Work as part of a team developing applications and services using Agile development methods. 2.Contribute to the team and organizational improvements in process and infrastructure. Build customer-facing UI and back-end services for p",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-newpage-solutions-inc-java-architect-at-100-remote",
+      "title": "Java Architect at 100% Remote",
+      "company": "NewPage Solutions Inc",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/newpage-solutions-inc/jobs/java-architect-at-100-remote",
+      "applyUrl": "https://himalayas.app/companies/newpage-solutions-inc/jobs/java-architect-at-100-remote?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T17:01:22.000Z",
+      "summary": "Java Architect at 100% Remote Who we need? We are looking for a Java Architect responsible for designing, building and deploying leading-edge digital solutions that meet our client's data science and clinical on-cloud platform needs. Duties and responsibilities Design & Build cut",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-lifted-an-upwork-company-106-backend-software-engineer-java-kotlin-aws-graphql-540743127",
+      "title": "#106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL",
+      "company": "Lifted (an Upwork Company)",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127",
+      "applyUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127?utm_source=api",
+      "city": "American Samoa",
+      "country": "American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia, Bahamas, Bangladesh, Barbados, Belize, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, Cayman Islands, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Fiji, French Polynesia, Grenada, Guam, Guatemala, Guyana, Haiti, Honduras, Hong Kong, India, Indonesia, Jamaica, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Mexico, Micronesia, Federated States of, Mongolia, Montserrat, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Nicaragua, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Puerto Rico, Russian Federation, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, Singapore, Solomon Islands, South Georgia and the South Sandwich Islands, South Korea, Sri Lanka, Suriname, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Trinidad and Tobago, Turks and Caicos Islands, Tuvalu, United States Minor Outlying Islands, Uruguay, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T12:34:11.000Z",
+      "summary": "#106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL Summary We are seeking a backend-focused software engineer to design, build, maintain, and operate scalable cloud-native systems. This role will complete important engineering and product work involving platform mainte",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "American Samoa",
+          "Anguilla",
+          "Antigua and Barbuda",
+          "Argentina",
+          "Aruba",
+          "Australia",
+          "Bahamas",
+          "Bangladesh"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-java-engineer",
+      "title": "Java Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/java-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/java-engineer?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T12:28:43.000Z",
+      "summary": "Java Engineer As a Senior Java Engineer, you will work remotely on an hourly paid basis to review AI-generated Java code, architectural solutions, and technical explanations, as well as generate high-quality reference implementations and reasoning steps. You will assess solutions",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Brazil",
+          "Cambodia",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Malaysia"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-typescript-engineer",
+      "title": "TypeScript Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T12:19:17.000Z",
+      "summary": "TypeScript Engineer As a TypeScript Engineer, you will work remotely on an hourly paid basis reviewing AI-generated TypeScript code snippets, design proposals, and technical explanations, as well as generating your own high-quality content and reference solutions. You will evalua",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript",
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Brazil",
+          "Cambodia",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Malaysia"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-full-stack-engineer-node-js-and-react",
+      "title": "Full Stack Engineer (Node.js and React)",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api",
+      "city": "Germany",
+      "country": "Germany, India, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T11:56:19.000Z",
+      "summary": "Full Stack Engineer (Node.js and React) As a Full Stack Engineer (Node.js + React), you will work remotely on an hourly paid basis to review AI-generated full-stack code, system designs, and technical explanations, as well as produce high-quality reference implementations and ste",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Node.js",
+        "TypeScript",
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Germany",
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-angular-engineer",
+      "title": "Angular Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer?utm_source=api",
+      "city": "Germany",
+      "country": "Germany, India, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T03:33:30.000Z",
+      "summary": "Angular Engineer As an Angular Engineer, you will work remotely on an hourly paid basis to review AI-generated Angular code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engine",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Germany",
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-react-native-engineer",
+      "title": "React Native Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/react-native-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/react-native-engineer?utm_source=api",
+      "city": "Germany",
+      "country": "Germany, India, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T02:05:10.000Z",
+      "summary": "React Native Engineer As a React Native Engineer, you will work remotely on an hourly paid basis to review AI-generated React Native code, mobile app architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning fo",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Germany",
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-android-engineer-kotlin-and-java",
+      "title": "Android Engineer (Kotlin and Java)",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/android-engineer-kotlin-and-java",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/android-engineer-kotlin-and-java?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Bhutan, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T02:02:36.000Z",
+      "summary": "Android Engineer (Kotlin and Java) As an Android Engineer (Kotlin / Java), you will work remotely on an hourly paid basis to review AI-generated Android code, mobile architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-s",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Cambodia",
+          "Germany",
+          "India",
+          "Indonesia",
+          "Malaysia",
+          "Nepal"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-react-and-next-js-engineer",
+      "title": "React and Next.js Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/react-and-next-js-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/react-and-next-js-engineer?utm_source=api",
+      "city": "Germany",
+      "country": "Germany, India, United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-03T00:51:29.000Z",
+      "summary": "React and Next.js Engineer As a React / Next.js Engineer, you will work remotely on an hourly paid basis to review AI-generated React/Next.js code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reaso",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Germany",
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-sme-careers-python-engineer",
+      "title": "Python Engineer",
+      "company": "SME Careers",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/python-engineer",
+      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/python-engineer?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Bhutan, Brazil, Cambodia, China, Germany, Hong Kong, India, Indonesia, Macao, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Taiwan, Thailand, Timor-Leste, United States, Vietnam",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-02T15:25:48.000Z",
+      "summary": "Python Engineer As a Senior Python Engineer, you will work remotely on an hourly paid basis to review AI-generated Python solutions and technical explanations, as well as generate high-quality reference content that demonstrates strong software engineering practices. You will ass",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Bhutan",
+          "Brazil",
+          "Cambodia",
+          "China",
+          "Germany",
+          "Hong Kong",
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-proximity-works-senior-full-stack-engineer-web-java",
+      "title": "Senior Full Stack Engineer - Web + Java",
+      "company": "Proximity Works",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-full-stack-engineer-web-java",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-full-stack-engineer-web-java?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T17:12:21.000Z",
+      "summary": "Senior Full Stack Engineer - Web + Java We are looking for strong Full Stack Engineers to work on large-scale systems. Serving millions of users across web, mobile and connected-TV devices. The role will be part of the Subscriptions and Payments engineering team and will contribu",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "React",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-lifted-an-upwork-company-136215-senior-backend-software-engineer-java-spring-boot",
+      "title": "#136215 - Senior Backend Software Engineer - Java/Spring Boot",
+      "company": "Lifted (an Upwork Company)",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/136215-senior-backend-software-engineer-java-spring-boot",
+      "applyUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/136215-senior-backend-software-engineer-java-spring-boot?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T17:09:39.000Z",
+      "summary": "#136215 - Senior Backend Software Engineer - Java/Spring Boot We are seeking a hands-on Senior Backend Software Engineer to build and evolve correctness-critical financial services. This role focuses on production Java and Spring Boot 3 microservices that keep billing-account dat",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-proximity-works-senior-full-stack-engineer-android-go-java",
+      "title": "Senior Full Stack Engineer - Android + Go/Java",
+      "company": "Proximity Works",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-full-stack-engineer-android-go-java",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-full-stack-engineer-android-go-java?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T17:06:26.000Z",
+      "summary": "Senior Full Stack Engineer - Android + Go/Java We are looking for experienced Full Stack Engineers with Android and backend expertise in Go or Java to work on large-scale systems. The role will be part of the Subscriptions and Payments engineering team and will contribute to buil",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-proximity-works-full-stack-engineer-web-java",
+      "title": "Full Stack Engineer - Web + Java",
+      "company": "Proximity Works",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/proximity-works/jobs/full-stack-engineer-web-java",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/full-stack-engineer-web-java?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T17:06:24.000Z",
+      "summary": "Full Stack Engineer - Web + Java We are looking for strong Full Stack Engineers to work on large-scale systems. Serving millions of users across web, mobile and connected-TV devices. The role will be part of the Subscriptions and Payments engineering team and will contribute to b",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "React",
+        "Java"
       ],
       "skillMatchEvidence": [
         {
           "skill": "angular",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-bayapps-inc-java-developer-ecommerce-elasticpath-6-12-years-of-experience-location-wo",
+      "title": "Java Developer (Ecommerce & Elasticpath  ), 6-12 years of experience Location Wo",
+      "company": "BayApps, Inc.",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/bayapps-inc/jobs/java-developer-ecommerce-elasticpath-6-12-years-of-experience-location-wo",
+      "applyUrl": "https://himalayas.app/companies/bayapps-inc/jobs/java-developer-ecommerce-elasticpath-6-12-years-of-experience-location-wo?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-29T12:27:45.000Z",
+      "summary": "Java Developer (Ecommerce & Elasticpath ), 6-12 years of experience Location Wo Participate in the complete product development cycle starting from analysis, architecture, design, coding, unit integration and system testing of software Provide ongoing sustaining support to the pr",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-tracklings-remote-full-stack-django-react-developer-non-us-non-eu-position-fully-remote-512882290",
+      "title": "Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE",
+      "company": "Tracklings",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/tracklings/jobs/remote-full-stack-django-react-developer-non-us-non-eu-position-fully-remote-512882290",
+      "applyUrl": "https://himalayas.app/companies/tracklings/jobs/remote-full-stack-django-react-developer-non-us-non-eu-position-fully-remote-512882290?utm_source=api",
+      "city": "Afghanistan",
+      "country": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-22T16:59:18.000Z",
+      "summary": "Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE We are seeking a highly skilled and motivated Software Engineer to join our team as our Lead Developer. As a Software Engineer at Tracklings , you will play a crucial role in building new features wi",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Afghanistan",
+          "Albania",
+          "Algeria",
+          "American Samoa",
+          "Andorra",
+          "Angola",
+          "Anguilla",
+          "Antarctica"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-eventmobi-front-end-engineer-remote-8423163253",
+      "title": "Front End Engineer - Remote",
+      "company": "EventMobi",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253",
+      "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api",
+      "city": "Argentina",
+      "country": "Argentina, Brazil, Colombia, India, Mexico, Pakistan",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-21T19:30:28.000Z",
+      "summary": "Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JOIN US? ",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Argentina",
+          "Brazil",
+          "Colombia",
+          "India",
+          "Mexico",
+          "Pakistan"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-curotec-senior-full-stack-engineer-laravel-reactjs",
+      "title": "Senior Full-Stack Engineer (Laravel/ReactJS)",
+      "company": "Curotec",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/curotec/jobs/senior-full-stack-engineer-laravel-reactjs",
+      "applyUrl": "https://himalayas.app/companies/curotec/jobs/senior-full-stack-engineer-laravel-reactjs?utm_source=api",
+      "city": "Belize",
+      "country": "Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Honduras, India, Mexico, Panama, Paraguay, Peru, United States, Uruguay",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-21T18:00:32.000Z",
+      "summary": "Senior Full-Stack Engineer (Laravel/ReactJS) About Curotec We are a globally leading software services company specializing in developing enterprise-level projects for clients worldwide. Our team is a unique blend of diverse skill sets, cultures, and backgrounds—a true melting po",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Belize",
+          "Bolivia",
+          "Brazil",
+          "Chile",
+          "Colombia",
+          "Costa Rica",
+          "Ecuador",
+          "El Salvador"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-uvation-software-engineer-frontend-react-8428193599",
+      "title": "Software Engineer Frontend - React",
+      "company": "uvation",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/uvation/jobs/software-engineer-frontend-react-8428193599",
+      "applyUrl": "https://himalayas.app/companies/uvation/jobs/software-engineer-frontend-react-8428193599?utm_source=api",
+      "city": "India",
+      "country": "India",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-19T18:11:42.000Z",
+      "summary": "Software Engineer Frontend - React Job Overview : As a React Frontend Software Engineer, you will be responsible for developing and implementing user interface components using React.js and workflows (such as Flux or Redux). You will ensure that these components and the overall a",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-together-light-inc-tli-mobile-engineer-ai-first-react-native",
+      "title": "TLI Mobile Engineer (AI-First / React Native)",
+      "company": "Together Light Inc",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/together-light-inc/jobs/tli-mobile-engineer-ai-first-react-native",
+      "applyUrl": "https://himalayas.app/companies/together-light-inc/jobs/tli-mobile-engineer-ai-first-react-native?utm_source=api",
+      "city": "India",
+      "country": "United States",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-19T16:46:25.000Z",
+      "summary": "TLI Mobile Engineer (AI-First / React Native) TLI Mobile Engineer (AI-First / React Native) Rate: (based on competency and experience) Are You an \"AI-First\" Mobile Developer Who Can Build Apps at Warp Speed? Do you treat AI tools (Claude, Gemini, Cursor) not just as autocomplete,",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Needs verification",
+      "trustGateCode": "needs_verification",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "React"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "India",
+          "United States"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3090154",
+      "title": "C#/.NET Developer mit Angular/Entity-Erfahrung (m/w/d) - 100% Remote - Start: 15.01.2027!",
+      "company": "One Day Ahead GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/c-net-developer-mit-angular-entity-erfahrung-m-w-d-100-prozent-remote-start-15-01-2027",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-28T13:58:25.000Z",
+      "summary": "C#/.NET Developer mit Angular/Entity-Erfahrung (m/w/d) - 100% Remote - Start: 15.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren C#/.NET Developer mit Angular/Entity-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das Projekt: Star",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
-        "hybridRemote": true
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3090151",
+      "title": "Fullstack Developer mit Angular/Kotlin-Erfahrung (m/w/d) - 100% Remote - Start: 15.01.2027!",
+      "company": "One Day Ahead GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fullstack-developer-mit-angular-kotlin-erfahrung-m-w-d-100-prozent-remote-start-15-01-2027",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-28T13:50:09.000Z",
+      "summary": "Fullstack Developer mit Angular/Kotlin-Erfahrung (m/w/d) - 100% Remote - Start: 15.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Fullstack Developer mit Angular/Kotlin-Erfahrung (m/w/d) für ein 100% Remote Projekt. Das Projekt: ",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -234,11 +1745,12 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -264,160 +1776,30 @@
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
-        "TypeScript"
+        "TypeScript",
+        "Python"
       ],
       "skillMatchEvidence": [
         {
           "skill": "angular",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "description"
         },
         {
           "skill": "typescript",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3088515",
-      "title": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI",
-      "company": "PROSTAFF Schweiz GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai",
-      "city": "Zürich",
-      "country": "Switzerland",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-18T14:14:08.000Z",
-      "summary": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI Aufgaben: Für unseren Kunden aus der Bankenbranche suchen wir einen erfahrenen Fullstack Engineer für die Weiterentwicklung eines bankweiten, internen KI-Chatbots. Weiterentwicklung des LLM-Chatbots mit Java, Spring Boot, ",
-      "durationMonths": 11,
-      "durationEvidence": "11 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "responsibilities"
         },
         {
-          "skill": "typescript",
+          "skill": "python",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3088454",
-      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI",
-      "company": "Wavestone Germany AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai",
-      "city": "Zürich",
-      "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-18T12:45:02.000Z",
-      "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
-      "durationMonths": 11,
-      "durationEvidence": "11 months (board field)",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087836",
-      "title": "Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript ",
-      "company": "Amoria Bond GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-engineer-m-w-d-headless-cms-migration-contentful-next-js-typescript",
-      "city": "Remote",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-12-17T10:31:09.000Z",
-      "summary": "Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript Senior Fullstack Engineer (m/w/d) – Headless CMS Migration | Contentful / Next.js / TypeScript Im Rahmen der Modernisierung einer komplexen Webplattform suchen wir einen erfahrenen Seni",
-      "durationMonths": 6,
-      "durationEvidence": "6 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -451,17 +1833,62 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         },
         {
           "skill": "typescript",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "requirements"
         }
       ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087818",
+      "title": "Backend Entwickler (m/wd) (TypeScript/Azure)",
+      "company": "Device Insight GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/backend-entwickler-m-wd-typescript-azure",
+      "city": "München",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-17T10:02:45.000Z",
+      "summary": "Backend Entwickler (m/wd) (TypeScript/Azure) About the team: We are a team of two full-stack developers building a next-generation remote service platform for industrial machines deployed worldwide. Since this is a complete rewrite of an existing solution, you’ll be working on a ",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -500,17 +1927,68 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         },
         {
           "skill": "typescript",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3087241",
+      "title": "Perl & Python Application Developer - 100% Remote Work - EU Citizens ONLY",
+      "company": "iBSC ltd",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/perl-und-python-application-developer-100-prozent-remote-work-eu-citizens-only-3087241",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-16T10:07:46.000Z",
+      "summary": "Perl & Python Application Developer - 100% Remote Work - EU Citizens ONLY Application Developer – Perl / Python Location: 100% Remote Working Client Location: Luxembourg or Brussels Travel: Occasional travel between sites (approximately one day per month is needed) Budget : €500 ",
+      "durationMonths": 6,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -537,8 +2015,6 @@
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
-        "Node.js",
         "TypeScript"
       ],
       "skillMatchEvidence": [
@@ -546,21 +2022,28 @@
           "skill": "angular",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
         },
         {
           "skill": "node.js",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
         },
         {
           "skill": "typescript",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "react",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -569,105 +2052,18 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3086360",
-      "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
-      "company": "Michael Page Contracting GmbH",
+      "id": "freelancermap-3086684",
+      "title": "React Native Engineer (DRWN)",
+      "company": "Darwin Recruitment",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/projektanfrage-frontend-ui-angular-entwickler-gn",
-      "city": "Oldenburg",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-14T15:04:15.000Z",
-      "summary": "Projektanfrage: Frontend UI Angular Entwickler (gn) Für unseren Kunden suchen wir einen freiberuflichen Senior Frontend Entwickler (gn) mit Schwerpunkt Angular und Datenvisualisierung, der bei folgendem Projekt unterstützen kann: Start: 01.02.2027 Auslastung: Vollzeit Einsatzort:",
-      "durationMonths": 9,
-      "durationEvidence": "9 monate",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-overture-rede-node-js-developer",
-      "title": "Node.JS Developer",
-      "company": "Overture Rede",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer",
-      "applyUrl": "https://himalayas.app/companies/overture-rede/jobs/node-js-developer?utm_source=api",
-      "city": "India",
-      "country": "India",
+      "portalUrl": "https://www.freelancermap.com/project/react-native-engineer-drwn-3086684",
+      "city": "Bucharest",
+      "country": "Romania",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-12-12T19:31:17.000Z",
-      "summary": "Node.JS Developer This is a remote position. 1.Work as part of a team developing applications and services using Agile development methods. 2.Contribute to the team and organizational improvements in process and infrastructure. Build customer-facing UI and back-end services for p",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Node.js"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [
-          "India"
-        ],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3085767",
-      "title": "Front-End Developer (React / TypeScript)",
-      "company": "Amass Technology",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/front-end-developer-react-typescript-3085767",
-      "city": "Porto",
-      "country": "Portugal",
-      "remote": false,
-      "remoteJob": false,
-      "hybridRemote": true,
-      "postedAt": "2026-12-11T15:35:27.000Z",
-      "summary": "Front-End Developer (React / TypeScript) Front-End Developer (React / TypeScript) Location: Porto, Portugal Working arrangement: Hybrid, 1 day per week onsite (Wednesday or Thursday) Contract duration: 6 months Start date: January 2027 Rate: €35–€40 per hour Commitment: Full-time",
+      "postedAt": "2026-12-15T09:18:20.000Z",
+      "summary": "React Native Engineer (DRWN) Job title - React Native Engineer Client Location - Bucharest, Romania Remote work offering - 100% Client Industry - Fintech Contract Length - 6 months (extension likely) Contract type - Freelance / B2B Project focus You'll join a cross functional, AI",
       "durationMonths": 6,
       "durationEvidence": "6 months",
       "presentationGroup": "relevantNeedsVerification",
@@ -675,20 +2071,27 @@
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "React"
       ],
       "skillMatchEvidence": [
         {
           "skill": "typescript",
           "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "react",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
-        "hybridRemote": true
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -711,16 +2114,24 @@
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "TypeScript",
+        "Python"
       ],
       "skillMatchEvidence": [
         {
           "skill": "typescript",
           "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "python",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -729,200 +2140,155 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3082351",
-      "title": "Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504",
-      "company": "GECO Deutschland GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/java-fullstack-eclipse-rcp-entwickler-m-w-d-in-eschborn-und-remote-zcta238504",
-      "city": "Eschborn",
-      "country": "Germany",
+      "id": "himalayas-rise-data-labs-ai-training-python-coding-specialist",
+      "title": "AI Training Python Coding Specialist",
+      "company": "Rise Data Labs",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-python-coding-specialist",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-python-coding-specialist?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
       "remote": true,
       "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-03T17:09:09.000Z",
-      "summary": "Java Fullstack / Eclipse RCP Entwickler (m/w/d) in Eschborn und Remote / ZCTA238504 Für einen unserer Großkunden suchen wir derzeit eine Unterstützung, die die nachfolgenden Anforderungen erfüllt: Projektrolle: Java Fullstack Entwickler / Java Eclipse RCP Entwickler (m/w/d) Proje",
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T23:25:27.000Z",
+      "summary": "AI Training Python Coding Specialist About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and res",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
       "trustGateCode": "location_unknown",
-      "eligibilityRestrictions": [
-        {
-          "code": "language_german",
-          "label": "German project language required"
-        }
-      ],
+      "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
-        "Node.js"
+        "Python"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "angular",
-          "inTitle": false,
+          "skill": "python",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
-        "hybridRemote": true
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-sme-careers-typescript-engineer",
-      "title": "TypeScript Engineer",
-      "company": "SME Careers",
+      "id": "himalayas-rise-data-labs-ai-training-specialist-java-expert",
+      "title": "AI Training Specialist - Java Expert",
+      "company": "Rise Data Labs",
       "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api",
-      "city": "Bangladesh",
-      "country": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "portalUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-java-expert",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-java-expert?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-12-03T12:19:17.000Z",
-      "summary": "TypeScript Engineer As a TypeScript Engineer, you will work remotely on an hourly paid basis reviewing AI-generated TypeScript code snippets, design proposals, and technical explanations, as well as generating your own high-quality content and reference solutions. You will evalua",
+      "postedAt": "2026-11-30T22:29:51.000Z",
+      "summary": "AI Training Specialist - Java Expert About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and res",
       "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
-        "Node.js",
-        "TypeScript"
+        "Python",
+        "Java"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "angular",
+          "skill": "python",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "requirements"
         },
         {
-          "skill": "node.js",
-          "inTitle": false,
+          "skill": "java",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Bangladesh",
-          "Bhutan",
-          "Brazil",
-          "Cambodia",
-          "Germany",
-          "India",
-          "Indonesia",
-          "Malaysia"
-        ],
+        "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
       },
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-sme-careers-full-stack-engineer-node-js-and-react",
-      "title": "Full Stack Engineer (Node.js and React)",
-      "company": "SME Careers",
+      "id": "himalayas-rise-data-labs-ai-training-specialist-java-coding-expert",
+      "title": "AI Training Specialist - Java Coding Expert",
+      "company": "Rise Data Labs",
       "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api",
-      "city": "Germany",
-      "country": "Germany, India, United States",
+      "portalUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-java-coding-expert",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-java-coding-expert?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-12-03T11:56:19.000Z",
-      "summary": "Full Stack Engineer (Node.js and React) As a Full Stack Engineer (Node.js + React), you will work remotely on an hourly paid basis to review AI-generated full-stack code, system designs, and technical explanations, as well as produce high-quality reference implementations and ste",
+      "postedAt": "2026-11-30T21:54:26.000Z",
+      "summary": "AI Training Specialist - Java Coding Expert About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies ",
       "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Node.js",
-        "TypeScript"
+        "Java"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "node.js",
-          "inTitle": false,
+          "skill": "java",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Germany",
-          "India",
-          "United States"
-        ],
+        "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
       },
       "engagementType": "freelance"
     },
     {
-      "id": "himalayas-sme-careers-angular-engineer",
-      "title": "Angular Engineer",
-      "company": "SME Careers",
+      "id": "himalayas-rise-data-labs-ai-training-specialist-python-developer",
+      "title": "AI Training Specialist - Python Developer",
+      "company": "Rise Data Labs",
       "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer?utm_source=api",
-      "city": "Germany",
-      "country": "Germany, India, United States",
+      "portalUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer?utm_source=api",
+      "city": "Remote",
+      "country": "Remote",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-12-03T03:33:30.000Z",
-      "summary": "Angular Engineer As an Angular Engineer, you will work remotely on an hourly paid basis to review AI-generated Angular code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engine",
+      "postedAt": "2026-11-30T21:47:23.000Z",
+      "summary": "AI Training Specialist - Python Developer About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies an",
       "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
-        "TypeScript"
+        "Python"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "angular",
-          "inTitle": false,
+          "skill": "python",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Germany",
-          "India",
-          "United States"
-        ],
+        "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
       },
@@ -947,16 +2313,24 @@
       "trustGateCode": "location_unknown",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "TypeScript",
+        "Python"
       ],
       "skillMatchEvidence": [
         {
           "skill": "typescript",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
+        },
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -965,23 +2339,105 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3078656",
-      "title": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027!",
-      "company": "One Day Ahead GmbH",
+      "id": "freelancermap-3090155",
+      "title": "Senior IBM Maximo Developer SC Cleared",
+      "company": "Thrive IT Systems Ltd",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/node-js-react-developer-mit-typescript-aws-serverless-m-w-d-100-prozent-remote-start-01-01-2027",
+      "portalUrl": "https://www.freelancermap.com/project/senior-ibm-maximo-developer-sc-cleared",
+      "city": "Not Specified",
+      "country": "India",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-28T14:04:08.000Z",
+      "summary": "Senior IBM Maximo Developer SC Cleared Role: Senior IBM Maximo Developer SC Cleared Location: London, UK - Hybrid Work Mode: 6 - 12 Months Contract JOB DESCRIPTION: We are looking for an experienced Senior IBM Maximo Developer with 10-12 years of hands-on experience in IBM Maximo",
+      "durationMonths": 12,
+      "durationEvidence": "12 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3090111",
+      "title": "Senior Data Engineer",
+      "company": "Intuition IT Solutions Ltd",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-data-engineer-3090111",
+      "city": "West Midlands",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-28T09:56:10.000Z",
+      "summary": "Senior Data Engineer BPSS Clearance: Required Responsibilities Design, develop, and maintain scalable ETL/ELT data pipelines. Build and optimize data processing solutions using Python, SQL, and PySpark. Work with large datasets using Apache Spark and distributed processing framew",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3089978",
+      "title": "Softwarearchitekt | Java, Spring Boot and Cloud | Banking (m/w/d)",
+      "company": "Hays AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/softwarearchitekt-java-spring-boot-and-cloud-banking-m-w-d",
       "city": "Frankfurt am Main",
       "country": "Germany",
       "remote": true,
       "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-25T16:56:38.000Z",
-      "summary": "Node.js/React Developer mit TypeScript/AWS-Serverless (m/w/d) - 100% Remote - Start: 01.01.2027! Momentan suche ich für meinen Kunden aus Frankfurt am Main einen kurzfristig verfügbaren Node.js/React Developer mit TypeScript/AWS-Serverless-Erfahrung (m/w/d) für ein 100% Remote Pr",
+      "hybridRemote": true,
+      "postedAt": "2026-12-24T12:58:38.000Z",
+      "summary": "Softwarearchitekt | Java, Spring Boot and Cloud | Banking (m/w/d) Softwarearchitekt | Java, Spring Boot and Cloud | Banking (m/w/d) Referenz: 5769893a-6b91-46c1-9204-0231ac52c4cb Beginn: asap Dauer: 12 MM Meine Aufgaben: Weiterentwicklung und Dokumentation der Softwarearchitektur",
       "durationMonths": 12,
-      "durationEvidence": "12 monate",
+      "durationEvidence": "12 months (board field)",
       "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
-      "trustGateCode": "location_unknown",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
       "eligibilityRestrictions": [
         {
           "code": "language_german",
@@ -989,77 +2445,424 @@
         }
       ],
       "matchedSkills": [
-        "Node.js",
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "node.js",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-eventmobi-front-end-engineer-remote-8423163253",
-      "title": "Front End Engineer - Remote",
-      "company": "EventMobi",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253",
-      "applyUrl": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api",
-      "city": "Argentina",
-      "country": "Argentina, Brazil, Colombia, India, Mexico, Pakistan",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-21T19:30:28.000Z",
-      "summary": "Front End Engineer - Remote *** EventMobi is an all-remote company and this is a fully remote position, open to all candidates with a focus in Pakistan, India, Brazil, Columbia, Argentina and Mexico. You will need to be able to work in EST time zones. *** WHY YOU SHOULD JOIN US? ",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Needs verification",
-      "trustGateCode": "needs_verification",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript"
+        "Java"
       ],
       "skillMatchEvidence": [
         {
           "skill": "angular",
           "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3089834",
+      "title": "FEL270108P7A1: Energy Market Analyst (Power BI, Python, Data Analytics)",
+      "company": "joyIT Recruiting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fel270108p7a1-energy-market-analyst-power-bi-python-data-analytics",
+      "city": "Brussels",
+      "country": "Belgium",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-23T16:05:21.000Z",
+      "summary": "FEL270108P7A1: Energy Market Analyst (Power BI, Python, Data Analytics) An international company in the energy sector is looking for an Energy Market Analyst. You will develop a quantitative view of the electricity market by analysing data, identifying trends and patterns, assess",
+      "durationMonths": 11,
+      "durationEvidence": "11 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3089807",
+      "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
+      "company": "i2b pro GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/softwarearchitekt-m-w-d-fuer-microservice-plattform-mit-java-spring-boot-angular-und-kafka",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-23T14:57:43.000Z",
+      "summary": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka Für einen Kunden aus dem Wertpapiergeschäft suchen wir einen Softwarearchitekten (m/w/d). Der Kunde überführt sein hostbasiertes System auf eine Microservice-Plattform in der Cloud. Mehr",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3089633",
+      "title": "FEL270111P7A1: IAM Engineer Keycloak & Java (OAuth 2.0, OIDC, Kubernetes)",
+      "company": "joyIT Recruiting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fel270111p7a1-iam-engineer-keycloak-und-java-oauth-2-0-oidc-kubernetes",
+      "city": "Brussels",
+      "country": "Belgium",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-23T07:51:23.000Z",
+      "summary": "FEL270111P7A1: IAM Engineer Keycloak & Java (OAuth 2.0, OIDC, Kubernetes) The IAM Engineer designs, develops, integrates, deploys, and supports secure identity and access management solutions based on Keycloak. The role focuses on production-ready custom Java extensions and integ",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3089254",
+      "title": "Senior Java Developer (w/m/x)",
+      "company": "epunkt",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-java-developer-w-m-x-3089254",
+      "city": "Salzburg",
+      "country": "Austria",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-22T09:06:34.000Z",
+      "summary": "Senior Java Developer (w/m/x) Deine zukünftige Rolle: Anti-Cheat und Anti-Tamper für die größten Online-Games der Welt: Als Teil des Teams für Server Applications sorgst du dafür, dass Spiele geschützt auf den Markt kommen. Folgende Aufgaben übernimmst du im Detail: Fullstack Ent",
+      "durationMonths": 12,
+      "durationEvidence": "12 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088515",
+      "title": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI",
+      "company": "PROSTAFF Schweiz GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/26373-senior-fullstack-engineer-java-angular-und-genai",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-18T14:14:08.000Z",
+      "summary": "26373 - Senior Fullstack Engineer – Java, Angular & GenAI Aufgaben: Für unseren Kunden aus der Bankenbranche suchen wir einen erfahrenen Fullstack Engineer für die Weiterentwicklung eines bankweiten, internen KI-Chatbots. Weiterentwicklung des LLM-Chatbots mit Java, Spring Boot, ",
+      "durationMonths": 11,
+      "durationEvidence": "11 monate",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript",
+        "Python",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         },
         {
           "skill": "typescript",
           "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
-        "permittedApplicantLocations": [
-          "Argentina",
-          "Brazil",
-          "Colombia",
-          "India",
-          "Mexico",
-          "Pakistan"
-        ],
+        "permittedApplicantLocations": [],
         "remoteAvailability": true,
-        "hybridRemote": false
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3088454",
+      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI",
+      "company": "Wavestone Germany AG",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-18T12:45:02.000Z",
+      "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
+      "durationMonths": 11,
+      "durationEvidence": "11 months (board field)",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3085767",
+      "title": "Front-End Developer (React / TypeScript)",
+      "company": "Amass Technology",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/front-end-developer-react-typescript-3085767",
+      "city": "Porto",
+      "country": "Portugal",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-11T15:35:27.000Z",
+      "summary": "Front-End Developer (React / TypeScript) Front-End Developer (React / TypeScript) Location: Porto, Portugal Working arrangement: Hybrid, 1 day per week onsite (Wednesday or Thursday) Contract duration: 6 months Start date: January 2027 Rate: €35–€40 per hour Commitment: Full-time",
+      "durationMonths": 6,
+      "durationEvidence": "6 months",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "React",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "react",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "java",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3080465",
+      "title": "Full Stack Developer - Gen AI",
+      "company": "Open Link Systems Ltd",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/full-stack-developer-gen-ai",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-11-30T15:51:24.000Z",
+      "summary": "Full Stack Developer - Gen AI J ob Title: Full Stack Developer - Gen AI Location: Utrecht, Netherlands About the Role We are looking for a skilled Full Stack Developer to design, build, and maintain scalable web applications end-to-end. You will work across both front-end user in",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript",
+        "React",
+        "Python",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "react",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
       },
       "engagementType": "freelance"
     }
@@ -1084,22 +2887,37 @@
       "eligibilityRestrictions": [],
       "matchedSkills": [
         "Angular",
-        "TypeScript"
+        "TypeScript",
+        "Python",
+        "Java"
       ],
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         },
         {
           "skill": "typescript",
           "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -1133,17 +2951,18 @@
       "skillMatchEvidence": [
         {
           "skill": "angular",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         },
         {
           "skill": "typescript",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "responsibilities"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -1152,26 +2971,25 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3086272",
-      "title": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696",
-      "company": "mund consulting AG",
+      "id": "freelancermap-3090102",
+      "title": "AWS DevOps Engineer (ECS/Fargate, AWS CDK in TypeScript, Docker, GitLabCI/CD, GitLab Runner) (m/w/d)",
+      "company": "iSAX Consulting GmbH",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/devops-engineer-aws-cdk-gitlab-ci-cd-docker-m-w-d-95-prozent-remote-id03696",
-      "city": "Frankfurt Main",
+      "portalUrl": "https://www.freelancermap.com/project/aws-devops-engineer-ecs-fargate-aws-cdk-in-typescript-docker-gitlabci-cd-gitlab-runner-m-w-d",
+      "city": "Frankfurt am Main",
       "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
+      "remote": false,
+      "remoteJob": false,
       "hybridRemote": true,
-      "postedAt": "2026-12-14T13:42:06.000Z",
-      "summary": "DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote ID03696 DevOps Engineer (AWS CDK, GitLab CI/CD, Docker) (m/w/d) 95% remote Für ein Projekt im Transport und Logistik suchen wir einen DevOps Engineer (m/w/d) mit Erfahrung in AWS CDK, GitLab CI/CD und Docker. Proj",
+      "postedAt": "2026-12-28T09:09:37.000Z",
+      "summary": "AWS DevOps Engineer (ECS/Fargate, AWS CDK in TypeScript, Docker, GitLabCI/CD, GitLab Runner) (m/w/d) Mehr als 5 Jahre Erfahrung in Konzeption, Aufbau und Betrieb von AWS-Cloud-Infrastrukturen, insbesondere ECS/Fargate, Application Load Balancer, RDS (PostgreSQL), VPC-Netzwerk und",
       "durationMonths": 4,
-      "durationEvidence": "date range: 01.03.2027 → 30.06.2027",
+      "durationEvidence": "4 months (board field)",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 4 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Angular",
         "TypeScript"
       ],
       "skillMatchEvidence": [
@@ -1179,19 +2997,251 @@
           "skill": "angular",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
         },
         {
           "skill": "typescript",
-          "inTitle": false,
+          "inTitle": true,
           "inDescription": false,
-          "source": null
+          "source": "title"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "solcom-1086659",
+      "title": "Java Entwickler (m/w/d)",
+      "company": "SOLCOM",
+      "portal": "Solcom",
+      "portalUrl": "https://www.solcom.de/fuer-freiberufler/projektliste/1086659-java-entwickler-mwd",
+      "city": "Germany",
+      "country": "Germany",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": false,
+      "postedAt": "2026-12-28T16:17:10.000Z",
+      "summary": "Projekt-Nr. 1086659 - Java Entwickler (m/w/d) Ragnar&ouml;k ist ein Projekt zur Anbindung eines neuen Custodians / WP-Verwahrers mit der sp&auml;teren Migration aller WP-Best&auml;nde vom heutigen Verwahrer. Aufgabe: Technische Umsetzung Anforderungen: Java Cloud native Domain & ",
+      "durationMonths": 3,
+      "durationEvidence": "3 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "unknown"
+    },
+    {
+      "id": "freelancermap-3090168",
+      "title": "Java Devs x2",
+      "company": "Darwin Recruitment",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/java-devs-x2-3090168",
+      "city": "Croatia",
+      "country": "Croatia",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-28T15:17:27.000Z",
+      "summary": "Java Devs x2 Freelance Java Engineer - x2 Remote work offering - 100% Initial Contract Length - 3 months (potential to extend) Start Date: Jan Freelance Java Engineer We are currently looking to build a team of Freelance Java Engineers to support our client's upcoming 2027 projec",
+      "durationMonths": 3,
+      "durationEvidence": "3 months",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-turing-senior-software-engineer-python-llm-evaluation-repository-validation",
+      "title": "Senior Software Engineer – Python (LLM Evaluation & Repository Validation)",
+      "company": "Turing",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation",
+      "applyUrl": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-05T04:57:26.000Z",
+      "summary": "Senior Software Engineer – Python (LLM Evaluation & Repository Validation) Role Overview About the projects: we are building LLM evaluation and training datasets to train LLM to work on realistic software engineering problems. One of our approaches, in this project, is to build v",
+      "durationMonths": 3,
+      "durationEvidence": "3 month",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Egypt",
+          "Ghana",
+          "India",
+          "Kenya",
+          "Mexico",
+          "Nigeria",
+          "Pakistan"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-mercor-ai-developer-fully-remote-up-to-140-hr",
+      "title": "AI Developer - Fully Remote | Up to $140/hr",
+      "company": "Mercor",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api",
+      "city": "Albania",
+      "country": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-11-30T10:45:44.000Z",
+      "summary": "AI Developer - Fully Remote | Up to $140/hr About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack",
+      "durationMonths": 1,
+      "durationEvidence": "short engagement wording",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "Python",
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "java",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Albania",
+          "Algeria",
+          "Angola",
+          "Antigua and Barbuda",
+          "Argentina",
+          "Australia",
+          "Austria",
+          "Bahrain"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3082679",
+      "title": "Senior AI Engineer (m/w/d)",
+      "company": "Randstad Professional GmbH (vorm. GULP)",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/senior-ai-engineer-m-w-d-3082679",
+      "city": "London",
+      "country": "United Kingdom",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T12:47:21.000Z",
+      "summary": "Senior AI Engineer (m/w/d) Für unseren Kunden suchen wir ab sofort einen erfahrenen Senior AI Engineer – Agentic Systems (m/w/d) . Das bestehende Engineering-Squad soll dabei unterstützt werden, produktive KI-Agentensysteme (Agentic AI) über AWS und Azure hinweg zu konzipieren, z",
+      "durationMonths": 3,
+      "durationEvidence": "3 monate",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "TypeScript",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        },
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     },
@@ -1220,7 +3270,6 @@
         }
       ],
       "matchedSkills": [
-        "Angular",
         "TypeScript"
       ],
       "skillMatchEvidence": [
@@ -1228,15 +3277,16 @@
           "skill": "angular",
           "inTitle": false,
           "inDescription": false,
-          "source": null
+          "source": "incidental"
         },
         {
           "skill": "typescript",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "requirements"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
@@ -1245,83 +3295,47 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3082679",
-      "title": "Senior AI Engineer (m/w/d)",
-      "company": "Randstad Professional GmbH (vorm. GULP)",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-ai-engineer-m-w-d-3082679",
-      "city": "London",
-      "country": "United Kingdom",
+      "id": "himalayas-turing-swe-bench-data-engineer-data-scientist",
+      "title": "SWE Bench – Data Engineer/Data Scientist",
+      "company": "Turing",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/turing/jobs/swe-bench-data-engineer-data-scientist",
+      "applyUrl": "https://himalayas.app/companies/turing/jobs/swe-bench-data-engineer-data-scientist?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "postedAt": "2026-12-04T12:47:21.000Z",
-      "summary": "Senior AI Engineer (m/w/d) Für unseren Kunden suchen wir ab sofort einen erfahrenen Senior AI Engineer – Agentic Systems (m/w/d) . Das bestehende Engineering-Squad soll dabei unterstützt werden, produktive KI-Agentensysteme (Agentic AI) über AWS und Azure hinweg zu konzipieren, z",
+      "postedAt": "2026-12-05T04:58:06.000Z",
+      "summary": "SWE Bench – Data Engineer/Data Scientist Role Overview We are looking for experienced Software Engineers (SWE Bench – Data Engineer / Data Science) to contribute to benchmark-driven evaluation projects focused on real-world data engineering and data science workflows. This role i",
       "durationMonths": 3,
-      "durationEvidence": "3 monate",
+      "durationEvidence": "3 months",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
       "trustGateCode": "duration_short",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "TypeScript"
+        "Python"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "typescript",
+          "skill": "python",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "requirements"
         }
       ],
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": false
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-mercor-ai-developer-fully-remote-up-to-140-hr",
-      "title": "AI Developer - Fully Remote | Up to $140/hr",
-      "company": "Mercor",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api",
-      "city": "Albania",
-      "country": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "postedAt": "2026-11-30T10:45:44.000Z",
-      "summary": "AI Developer - Fully Remote | Up to $140/hr About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack",
-      "durationMonths": 1,
-      "durationEvidence": "short engagement wording",
-      "presentationGroup": "relevantRestricted",
-      "primaryNonActionableReason": "Initial term 1 months is below the 6+ month filter",
-      "trustGateCode": "duration_short",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "TypeScript"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": false,
-          "source": null
-        }
-      ],
+      "indiaAllowed": true,
       "geoEligibility": {
         "permittedApplicantLocations": [
-          "Albania",
-          "Algeria",
-          "Angola",
-          "Antigua and Barbuda",
-          "Argentina",
-          "Australia",
-          "Austria",
-          "Bahrain"
+          "Bangladesh",
+          "Brazil",
+          "Egypt",
+          "Ghana",
+          "India",
+          "Kenya",
+          "Mexico",
+          "Nigeria"
         ],
         "remoteAvailability": true,
         "hybridRemote": false
@@ -1329,20 +3343,18 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3075535",
-      "title": "Senior DevOps Engineer – CI/CD  für ein Projekt im Öffentlichen Sektor gesucht (m/w/d)",
-      "company": "Xcellent Talents XP GmbH",
+      "id": "freelancermap-3090093",
+      "title": "Data Engineer - GCP - Contract Opportunity - Outside IR35",
+      "company": "Lawrence Harvey Group",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-devops-engineer-ci-cd-fuer-ein-projekt-im-oeffentlichen-sektor-gesucht-m-w-d",
-      "city": "Nürnberg",
-      "country": "Germany",
+      "portalUrl": "https://www.freelancermap.com/project/data-engineer-gcp-contract-opportunity-outside-ir35-3090093",
+      "city": "London",
+      "country": "United Kingdom",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-11-19T09:37:10.000Z",
-      "summary": "Senior DevOps Engineer – CI/CD für ein Projekt im Öffentlichen Sektor gesucht (m/w/d) Für ein langfristiges IT-Projekt im öffentlichen Sektor suchen wir einen erfahrenen Senior DevOps Engineer mit Schwerpunkt CI/CD und Build Automation. Der Fokus liegt auf der Konzeption, Automat",
-      "durationMonths": 12,
-      "durationEvidence": "12 months (board field)",
+      "postedAt": "2026-12-28T08:53:07.000Z",
+      "summary": "Data Engineer - GCP - Contract Opportunity - Outside IR35 I am currently supporting a UK public sector programme looking for two experienced Data Engineering professionals with strong GCP expertise and automotive or transport industry experience. Role 1: Lead Data Engineer & Comp",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
       "eligibilityRestrictions": [
@@ -1352,20 +3364,117 @@
         }
       ],
       "matchedSkills": [
-        "Node.js"
+        "Python"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "node.js",
+          "skill": "python",
           "inTitle": false,
-          "inDescription": false,
-          "source": null
+          "inDescription": true,
+          "source": "description"
         }
       ],
+      "indiaAllowed": false,
       "geoEligibility": {
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-turing-mle-bench-data-analyst",
+      "title": "MLE Bench – Data Analyst",
+      "company": "Turing",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/turing/jobs/mle-bench-data-analyst",
+      "applyUrl": "https://himalayas.app/companies/turing/jobs/mle-bench-data-analyst?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T22:10:13.000Z",
+      "summary": "MLE Bench – Data Analyst Role Overview We are looking for experienced Data Analysts (MLE Bench) to contribute to benchmark-driven evaluation projects focused on real-world machine learning systems. This role involves hands-on analytical work with production-like datasets, metrics",
+      "durationMonths": 3,
+      "durationEvidence": "3 months",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Brazil",
+          "Egypt",
+          "Ghana",
+          "India",
+          "Kenya",
+          "Mexico",
+          "Nigeria"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-turing-technical-content-writer",
+      "title": "Technical Content Writer",
+      "company": "Turing",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/turing/jobs/technical-content-writer",
+      "applyUrl": "https://himalayas.app/companies/turing/jobs/technical-content-writer?utm_source=api",
+      "city": "Bangladesh",
+      "country": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-04T19:51:19.000Z",
+      "summary": "Technical Content Writer Role Overview We are looking for a Technical Content Writer who can deliver clear, technically accurate content and support data-driven work with hands-on experience using JSON and public datasets . You’ll analyze datasets to extract business insights and",
+      "durationMonths": 3,
+      "durationEvidence": "3 months",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Initial term 3 months is below the 6+ month filter",
+      "trustGateCode": "duration_short",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "indiaAllowed": true,
+      "geoEligibility": {
+        "permittedApplicantLocations": [
+          "Bangladesh",
+          "Brazil",
+          "Egypt",
+          "Ghana",
+          "India",
+          "Kenya",
+          "Mexico",
+          "Nigeria"
+        ],
+        "remoteAvailability": true,
+        "hybridRemote": false
       },
       "engagementType": "freelance"
     }

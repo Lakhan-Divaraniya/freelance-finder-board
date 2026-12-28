@@ -1,11 +1,14 @@
 {
-  "lastSuccessfulUpdate": "2026-12-28T06:35:03.904Z",
+  "lastSuccessfulUpdate": "2026-12-28T16:02:08.799Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
       "angular",
       "node.js",
-      "typescript"
+      "typescript",
+      "react",
+      "python",
+      "java"
     ],
     "skillMatchMode": "any",
     "trustProfile": "india_remote_b2b_6m",
@@ -27,8 +30,8 @@
     "sourcesUnknown": []
   },
   "counts": {
-    "actionableConfirmed": 1,
-    "relevantNeedsVerification": 23,
-    "relevantRestricted": 7
+    "actionableConfirmed": 0,
+    "relevantNeedsVerification": 62,
+    "relevantRestricted": 13
   }
 }

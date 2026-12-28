@@ -1,345 +1,202 @@
-(function () {
-  const PAGE_SIZE = 12;
-  const labels = globalThis.BriefHuntUiLabels || {};
+"use strict";
+const $ = id => document.getElementById(id);
+const keys = ["query", "status", "order", "term", "remote", "week"];
+const params = new URLSearchParams(location.search);
+const saved = new Set();
+const storageKey = "finder:saved";
+let rows = [], skill = params.get("skill") || "", limit = 12, onlySaved = false, timeout;
+try {
+  const stored = JSON.parse(localStorage.getItem(storageKey));
+  if (Array.isArray(stored)) stored.forEach(id => saved.add(id));
+} catch { /* Storage is optional. */ }
 
-  const state = {
-    snapshot: null,
-    meta: null,
-    filter: "",
-    pages: {
-      confirmed: PAGE_SIZE,
-      verify: PAGE_SIZE,
-      restricted: PAGE_SIZE
+function tag(name, text, className) {
+  const el = document.createElement(name);
+  if (text) el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+function action(label, handler, className) {
+  const el = tag("button", label, className);
+  el.onclick = handler;
+  return el;
+}
+function notify(text) {
+  $("toast").textContent = text;
+  clearTimeout(timeout);
+  timeout = setTimeout(() => $("toast").textContent = "", 2600);
+}
+async function copy(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    notify("Copied to clipboard");
+  } catch {
+    const area = $("message").querySelector("textarea");
+    area.value = text;
+    $("message").showModal();
+    area.select();
+  }
+}
+function shareURL() {
+  const url = new URL(location.pathname, location.origin);
+  if (skill) url.searchParams.set("skill", skill);
+  for (const key of keys) {
+    const input = $(key);
+    const value = input.type === "checkbox" ? (input.checked ? "1" : "") : input.value.trim();
+    if (value) url.searchParams.set(key, value);
+  }
+  return url.href;
+}
+const format = (value, time = false) => Date.parse(value) ?
+  new Date(value).toLocaleString("en-GB", {dateStyle:"medium", timeStyle:time ? "short" : undefined, timeZone:"Asia/Kolkata"}) : "Date unknown";
+function question(r) {
+  const asks = [];
+  if (!r.indiaAllowed || r.hybridRemote) asks.push("work entirely remotely from India");
+  if (r.trustGateCode !== "ask_about_duration") asks.push("invoice as an independent B2B contractor");
+  if (!r.durationMonths) asks.push("start with a contract of at least six months");
+  return "Hi, I’m interested in “" + r.title.trim() + "”. Is this role still open? Could I " +
+    asks.join(" and ") + "? Thank you!";
+}
+function reason(r) {
+  if (r.group === "confirmed") return "India, B2B and duration requirements met";
+  if (r.group === "excluded") return r.primaryNonActionableReason || "Outside the search criteria";
+  if (r.hybridRemote) return "Check whether on-site visits are required";
+  if (!r.indiaAllowed) return "Ask if contractors can work from India";
+  if (r.trustGateCode === "ask_about_duration") return "Confirm the initial contract runs for 6+ months";
+  if (r.trustGateCode === "engagement_not_b2b") return "Confirm the client accepts B2B invoices";
+  if (r.primaryNonActionableReason && r.primaryNonActionableReason !== "Needs verification") return r.primaryNonActionableReason;
+  return r.durationMonths ? "Verify B2B terms" : "Verify B2B terms and contract length";
+}
+function updateSaved() {
+  $("savedCount").textContent = rows.filter(r => saved.has(r.id)).length;
+  $("saved").setAttribute("aria-pressed", onlySaved);
+  $("share").hidden = onlySaved;
+}
+function card(r) {
+  const el = tag("article");
+  const body = tag("div", "", "body");
+  const company = r.company || r.portal;
+  const line = tag("div", "", "byline");
+  line.append(tag("span", company), tag("span", format(r.postedAt)));
+  const heading = tag("h3", r.title.trim());
+  const facts = [...new Set([r.city, r.country].filter(x => x && x !== "Remote"))];
+  body.append(line, heading, tag("p", [
+    facts.join(", "), r.hybridRemote ? "Hybrid" : "Remote",
+    r.durationMonths ? r.durationMonths + (r.durationMonths === 1 ? " month" : " months") : "Term unknown"
+  ].filter(Boolean).join(" · ")));
+  const chips = tag("div", "", "chips");
+  for (const name of r.matchedSkills || []) chips.append(tag("span", name));
+  body.append(chips);
+  const check = tag("div", "", "check");
+  const label = r.group === "excluded" ? "Not eligible" : r.group === "confirmed" ? "Confirmed" :
+    r.hybridRemote ? "Hybrid" : r.indiaAllowed ? "India allowed" : "Verify location";
+  check.append(tag("strong", label, label === "Confirmed" || label === "India allowed" ? "yes" : "ask"),
+    tag("p", reason(r)));
+  if (r.group === "check") check.append(action("Copy question", () => copy(question(r)), "link"));
+  const actions = tag("div", "", "actions");
+  try {
+    const url = new URL(r.portalUrl);
+    if (["https:", "http:"].includes(url.protocol)) {
+      const open = tag("a", "View listing ↗");
+      open.href = url.href;
+      open.target = "_blank";
+      open.rel = "noopener noreferrer";
+      actions.append(open);
     }
-  };
-
-  function $(id) {
-    return document.getElementById(id);
+  } catch { /* Never create a link from an invalid source URL. */ }
+  const save = action(saved.has(r.id) ? "★ Saved" : "☆ Save", () => {
+    if (saved.has(r.id)) saved.delete(r.id); else saved.add(r.id);
+    try { localStorage.setItem(storageKey, JSON.stringify([...saved])); }
+    catch { notify("Saved changes last for this tab only"); }
+    if (onlySaved) return render();
+    save.textContent = saved.has(r.id) ? "★ Saved" : "☆ Save";
+    save.setAttribute("aria-pressed", saved.has(r.id));
+    updateSaved();
+  });
+  save.setAttribute("aria-pressed", saved.has(r.id));
+  save.setAttribute("aria-label", "Save " + r.title);
+  actions.append(save, tag("small", r.portal));
+  el.append(body, check, actions);
+  if (r.summary) {
+    const details = tag("details");
+    details.append(tag("summary", "Listing preview"), tag("p", r.summary.trim() + "…"));
+    el.append(details);
   }
-
-  function escapeHtml(value) {
-    return String(value ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+  return el;
+}
+function render() {
+  updateSaved();
+  const tokens = $("query").value.toLowerCase().trim().split(/\s+/);
+  const status = $("status").value;
+  const matches = rows.filter(r => {
+    if (onlySaved && !saved.has(r.id)) return false;
+    if (status === "india" ? !r.indiaAllowed || r.group === "excluded" :
+        status ? r.group !== status : !onlySaved && r.group === "excluded") return false;
+    if (skill && !r.matchedSkills?.includes(skill)) return false;
+    if ($("term").checked && !(r.durationMonths >= 6)) return false;
+    if ($("remote").checked && r.hybridRemote) return false;
+    if ($("week").checked && !(Date.parse(r.postedAt) >= Date.now() - 7 * 86400000)) return false;
+    const blob = [r.title,r.company,r.portal,r.city,r.country,r.summary,...(r.matchedSkills || [])].join(" ").toLowerCase();
+    return tokens.every(t => blob.includes(t));
+  });
+  if ($("order").value === "date") matches.sort((a,b) => (Date.parse(b.postedAt)||0) - (Date.parse(a.postedAt)||0));
+  if ($("order").value === "term") matches.sort((a,b) => (b.durationMonths||0) - (a.durationMonths||0));
+  for (const btn of $("skills").children) btn.setAttribute("aria-pressed", btn.dataset.skill === skill);
+  $("results").textContent = matches.length + (onlySaved ? " saved" : "") + (matches.length === 1 ? " listing" : " listings");
+  $("cards").replaceChildren(...matches.slice(0,limit).map(card));
+  $("more").hidden = matches.length <= limit;
+  if (!matches.length) {
+    const empty = tag("section", "", "empty");
+    empty.append(tag("h3", onlySaved ? "No saved listings in this view" :
+      status === "confirmed" ? "No confirmed matches in this view" : "No listings match these filters"),
+      tag("p", onlySaved ? "Use ☆ Save on a listing to keep it here while it’s on the board." :
+      "Try a broader search and check the questions on each lead."), action("Show all leads", reset));
+    $("cards").append(empty);
   }
-
-  function escapeAttr(value) {
-    return escapeHtml(value).replace(/'/g, "&#39;");
+}
+function reset() {
+  for (const key of keys) {
+    $(key).value = "";
+    $(key).checked = false;
   }
-
-  function safeHref(url) {
-    if (!url || typeof url !== "string") return null;
-    try {
-      const u = new URL(url, window.location.href);
-      if (u.protocol === "http:" || u.protocol === "https:") return u.href;
-    } catch {
-      /* ignore */
-    }
-    return null;
+  skill = "";
+  onlySaved = false;
+  limit = 12;
+  render();
+}
+async function start() {
+  const [meta, data] = await Promise.all(["meta","snapshot"].map(async file => {
+    const response = await fetch("./data/" + file + ".json", {cache:"no-cache"});
+    if (!response.ok) throw Error(file);
+    return response.json();
+  }));
+  for (const [key,group] of [["actionableConfirmed","confirmed"],["relevantNeedsVerification","check"],["relevantRestricted","excluded"]]) {
+    rows.push(...data[key].map(r => ({...r,group})));
   }
-
-  function formatDate(iso) {
-    try {
-      const d = new Date(iso);
-      if (Number.isNaN(d.getTime())) return String(iso);
-      return d.toLocaleString(undefined, {
-        year: "numeric",
-        month: "short",
-        day: "numeric",
-        hour: "2-digit",
-        minute: "2-digit"
-      });
-    } catch {
-      return String(iso);
-    }
+  const stale = Date.now() - Date.parse(meta.lastSuccessfulUpdate) > 24 * 3600000;
+  $("updated").textContent = (stale ? "Older snapshot · " : "Updated ") + format(meta.lastSuccessfulUpdate,true) + " IST · " +
+    (meta.coverage?.partial ? "Partial scan" : "Scan details") + " · " + data.actionableConfirmed.length + " confirmed";
+  $("coverage").textContent = "Scheduled every six hours. " + (meta.coverageNotice || "");
+  const names = ["", ...new Set(rows.flatMap(r => r.matchedSkills || []).sort())];
+  if (!names.includes(skill)) skill = "";
+  for (const name of names) {
+    const btn = action(name || "All skills", () => { skill = name; limit = 12; render(); });
+    btn.dataset.skill = name;
+    $("skills").append(btn);
   }
-
-  function skillMatchLabel(mode) {
-    const m = String(mode || "any").toLowerCase();
-    if (m === "all") return "ALL skills";
-    if (m === "required_any") return "Required (any)";
-    return "ANY skill";
+  for (const key of keys) {
+    const input = $(key);
+    if (input.type === "checkbox") input.checked = params.get(key) === "1";
+    else input.value = params.get(key) || "";
+    input.oninput = () => { limit = 12; render(); };
   }
-
-  function itemMatchesFilter(item, q) {
-    if (!q) return true;
-    const hay = [
-      item.title,
-      item.company,
-      item.portal,
-      item.city,
-      item.country,
-      item.summary,
-      item.primaryNonActionableReason,
-      item.trustGateCode,
-      ...(item.matchedSkills || []),
-      ...(item.employerRequiredSkills || []),
-      ...(item.requiredSkills || [])
-    ]
-      .filter(Boolean)
-      .join(" ")
-      .toLowerCase();
-    return hay.includes(q);
-  }
-
-  function filteredBuckets() {
-    const snap = state.snapshot || {
-      actionableConfirmed: [],
-      relevantNeedsVerification: [],
-      relevantRestricted: []
-    };
-    const q = state.filter.trim().toLowerCase();
-    return {
-      confirmed: (snap.actionableConfirmed || []).filter((i) => itemMatchesFilter(i, q)),
-      verify: (snap.relevantNeedsVerification || []).filter((i) => itemMatchesFilter(i, q)),
-      restricted: (snap.relevantRestricted || []).filter((i) => itemMatchesFilter(i, q))
-    };
-  }
-
-  function eligibilityText(item) {
-    if (labels.eligibilityFriendly) {
-      const friendly = labels.eligibilityFriendly(item);
-      if (friendly) return friendly;
-    }
-    if (item.primaryNonActionableReason) return String(item.primaryNonActionableReason);
-    if (item.presentationGroup === "actionableConfirmed" || item.actionableConfirmed) {
-      return "Meets India-remote · B2B · 6+ months criteria";
-    }
-    return null;
-  }
-
-  function cardHtml(item) {
-    const openUrl =
-      safeHref(item.portalUrl) ||
-      safeHref(item.applyUrl) ||
-      safeHref(item.url);
-    const source = labels.sourceHostLabel
-      ? labels.sourceHostLabel(item.portalUrl, item.portal)
-      : item.portal || "Listing";
-    const remoteMode =
-      item.hybridRemote
-        ? "Hybrid"
-        : item.remoteJob || item.remote
-          ? "Remote"
-          : "On-site";
-    const duration = labels.durationFriendly
-      ? labels.durationFriendly(item)
-      : item.durationMonths
-        ? `About ${item.durationMonths}+ months`
-        : null;
-    const matchLine = labels.matchSentence
-      ? labels.matchSentence(item)
-      : item.summary || "";
-    const restriction = eligibilityText(item);
-    const tech = labels.employerTechChips ? labels.employerTechChips(item) || [] : [];
-    const techChips = tech
-      .slice(0, 6)
-      .map((s) => `<span class="skill-tag">${escapeHtml(s)}</span>`)
-      .join("");
-    const postingLoc = [item.city, item.country].filter(Boolean).join(", ") || "—";
-    const permitted = item.geoEligibility?.permittedApplicantLocations || [];
-    let locationLabel = postingLoc;
-    if (permitted.length) {
-      locationLabel = `${postingLoc} · Applicants: ${permitted.slice(0, 4).join(", ")}`;
-    } else if (item.city || item.country) {
-      locationLabel = `Advertised: ${postingLoc}`;
-    }
-
-    return `
-      <article class="card project-card">
-        <h3>${escapeHtml(item.title || "Untitled listing")}</h3>
-        ${
-          restriction
-            ? `<p class="card-eligibility">${escapeHtml(restriction)}</p>`
-            : ""
-        }
-        <p class="card-listing-link">
-          ${
-            openUrl
-              ? `<a href="${escapeAttr(openUrl)}" target="_blank" rel="noopener noreferrer">Original listing</a>`
-              : `<span>Original listing link missing</span>`
-          }
-          ${item.portal === "Himalayas" && safeHref(item.applyUrl) ? ` · <a href="${escapeAttr(safeHref(item.applyUrl))}" target="_blank" rel="noopener noreferrer">Apply via Himalayas</a>` : ""}
-        </p>
-        <div class="meta-pills">
-          <span class="pill portal">${escapeHtml(source)}</span>
-          <span class="pill">${escapeHtml(remoteMode)}</span>
-          ${duration ? `<span class="pill">${escapeHtml(duration)}</span>` : ""}
-        </div>
-        <p class="history-meta">${escapeHtml(item.company || "Company not listed")} · ${escapeHtml(locationLabel)}</p>
-        ${
-          item.postedAt
-            ? `<p class="history-meta">Posted ${escapeHtml(formatDate(item.postedAt))}</p>`
-            : ""
-        }
-        ${matchLine ? `<p class="match-line">${escapeHtml(matchLine)}</p>` : ""}
-        ${techChips ? `<div class="skills-line">${techChips}</div>` : ""}
-        <details class="card-details">
-          <summary>View details</summary>
-          <div class="card-details-body">
-            ${
-              item.summary
-                ? `<p>${escapeHtml(String(item.summary).slice(0, 400))}</p>`
-                : ""
-            }
-            ${
-              item.durationEvidence
-                ? `<p><strong>Contract evidence:</strong> ${escapeHtml(String(item.durationEvidence).slice(0, 280))}</p>`
-                : ""
-            }
-          </div>
-        </details>
-        <div class="card-actions">
-          ${
-            openUrl
-              ? `<a class="btn primary" href="${escapeAttr(openUrl)}" target="_blank" rel="noopener noreferrer">Open project</a>`
-              : ""
-          }
-        </div>
-      </article>
-    `;
-  }
-
-  function renderPaged(el, moreBtn, items, pageKey) {
-    if (!el) return;
-    const limit = state.pages[pageKey] || PAGE_SIZE;
-    const shown = items.slice(0, limit);
-    el.innerHTML = shown.map(cardHtml).join("");
-    if (moreBtn) {
-      const hasMore = items.length > shown.length;
-      moreBtn.hidden = !hasMore;
-      moreBtn.disabled = !hasMore;
-    }
-  }
-
-  function renderBoard() {
-    const buckets = filteredBuckets();
-    const totalConfirmed = (state.snapshot?.actionableConfirmed || []).length;
-    const filterActive = Boolean(state.filter.trim());
-
-    $("confirmed-count").textContent = String(buckets.confirmed.length);
-    $("verify-count").textContent = String(buckets.verify.length);
-    $("restricted-count").textContent = String(buckets.restricted.length);
-
-    const emptyEl = $("confirmed-empty");
-    if (emptyEl) {
-      const showEmpty =
-        buckets.confirmed.length === 0 && (!filterActive || totalConfirmed === 0);
-      emptyEl.hidden = !showEmpty;
-      if (showEmpty && filterActive && totalConfirmed === 0) {
-        emptyEl.querySelector("p") &&
-          (emptyEl.querySelector("p").textContent =
-            "No scanned listing met every requirement for Confirmed.");
-      } else if (showEmpty && filterActive) {
-        emptyEl.hidden = true;
-      }
-    }
-
-    renderPaged($("confirmed-results"), $("confirmed-more"), buckets.confirmed, "confirmed");
-    renderPaged($("verify-results"), $("verify-more"), buckets.verify, "verify");
-    renderPaged(
-      $("restricted-results"),
-      $("restricted-more"),
-      buckets.restricted,
-      "restricted"
-    );
-
-    const counts = $("counts-line");
-    if (counts) {
-      const prefix = filterActive ? "Showing" : "Snapshot";
-      counts.textContent = `${prefix}: ${buckets.confirmed.length} confirmed · ${buckets.verify.length} need verification · ${buckets.restricted.length} not eligible`;
-    }
-  }
-
-  function renderMeta() {
-    const meta = state.meta || {};
-    const ef = meta.effectiveFilters || {};
-    const summary =
-      meta.marketWorkSummary ||
-      (labels.marketWorkSummary ? labels.marketWorkSummary(ef) : "") ||
-      "Criteria unavailable";
-    $("market-summary").textContent = summary;
-    $("skill-match-mode").textContent = skillMatchLabel(
-      meta.skillMatchMode || ef.skillMatchMode
-    );
-    $("last-update").textContent = meta.lastSuccessfulUpdate
-      ? formatDate(meta.lastSuccessfulUpdate)
-      : "No successful update yet";
-
-    const notice = $("coverage-notice");
-    if (meta.coverageNotice) {
-      notice.hidden = false;
-      notice.textContent = meta.coverageNotice;
-    } else {
-      notice.hidden = true;
-      notice.textContent = "";
-    }
-  }
-
-  async function loadJson(relPath) {
-    const res = await fetch(relPath, { cache: "no-store" });
-    if (!res.ok) throw new Error(`Failed to load ${relPath} (${res.status})`);
-    return res.json();
-  }
-
-  function wireControls() {
-    const filter = $("board-filter");
-    if (filter) {
-      filter.addEventListener("input", () => {
-        state.filter = filter.value || "";
-        state.pages.confirmed = PAGE_SIZE;
-        state.pages.verify = PAGE_SIZE;
-        state.pages.restricted = PAGE_SIZE;
-        renderBoard();
-      });
-    }
-
-    const moreMap = [
-      ["confirmed-more", "confirmed"],
-      ["verify-more", "verify"],
-      ["restricted-more", "restricted"]
-    ];
-    for (const [id, key] of moreMap) {
-      const btn = $(id);
-      if (!btn) continue;
-      btn.addEventListener("click", () => {
-        state.pages[key] += PAGE_SIZE;
-        renderBoard();
-        btn.focus();
-      });
-    }
-  }
-
-  async function init() {
-    wireControls();
-    try {
-      const [meta, snapshot] = await Promise.all([
-        loadJson("./data/meta.json"),
-        loadJson("./data/snapshot.json")
-      ]);
-      state.meta = meta;
-      state.snapshot = snapshot;
-      renderMeta();
-      renderBoard();
-    } catch (err) {
-      $("market-summary").textContent =
-        "Board data is missing. Run npm run export:public-board first.";
-      $("coverage-notice").hidden = false;
-      $("coverage-notice").textContent = err.message || String(err);
-      state.snapshot = {
-        actionableConfirmed: [],
-        relevantNeedsVerification: [],
-        relevantRestricted: []
-      };
-      renderBoard();
-    }
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
-})();
+  $("reset").onclick = reset;
+  $("saved").onclick = () => { const next = !onlySaved; reset(); onlySaved = next; render(); };
+  $("share").onclick = () => copy(shareURL());
+  $("more").onclick = () => { limit += 12; render(); };
+  render();
+}
+start().catch(() => {
+  $("results").textContent = "Couldn’t load the board";
+  $("cards").replaceChildren(action("Try again", () => location.reload()));
+});

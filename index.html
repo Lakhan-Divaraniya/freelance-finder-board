@@ -1,128 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Remote Angular, Node.js &amp; TypeScript Freelance Jobs | Freelance Finder</title>
-    <meta name="description" content="Browse remote freelance contracts across Europe and India. Check Angular, Node.js and TypeScript requirements, B2B terms, duration and eligibility to work from India." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./board.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#board-main">Skip to listings</a>
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="bg-wash" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <p class="brand">Freelance Finder</p>
-      <h1>Which contracts can I apply for from India?</h1>
-      <p class="lede">
-        Explore freelance contracts across Europe and India. Check each listing for remote eligibility, B2B terms and a six-month minimum.
-      </p>
-    </header>
-
-    <main id="board-main" class="board-main" tabindex="-1">
-      <section class="criteria-panel" aria-labelledby="criteria-heading">
-        <h2 id="criteria-heading" class="visually-hidden">Scan criteria</h2>
-        <p id="market-summary" class="market-summary">Loading criteria…</p>
-        <dl class="criteria-meta">
-          <div>
-            <dt>Skill match</dt>
-            <dd id="skill-match-mode">—</dd>
-          </div>
-          <div>
-            <dt>Last successful update</dt>
-            <dd id="last-update">—</dd>
-          </div>
-        </dl>
-        <p id="coverage-notice" class="coverage-notice" hidden></p>
-        <p id="counts-line" class="counts-line" aria-live="polite"></p>
-      </section>
-
-      <section class="filters" aria-label="Filter listings">
-        <label class="filter-label" for="board-filter">
-          Filter listings
-          <input
-            id="board-filter"
-            type="search"
-            autocomplete="off"
-            placeholder="Skill, company, or keyword"
-          />
-        </label>
-      </section>
-
-      <section
-        id="confirmed-section"
-        class="bucket"
-        aria-labelledby="confirmed-heading"
-      >
-        <div class="bucket-head">
-          <h2 id="confirmed-heading">Confirmed <span id="confirmed-count" class="count-pill">0</span></h2>
-          <p class="bucket-lead">
-            Listings that met every India-remote · B2B · 6+ months requirement in this scan.
-          </p>
-        </div>
-        <div id="confirmed-empty" class="empty-confirmed" hidden>
-          <p>No scanned listing met every requirement for Confirmed.</p>
-          <p>
-            <a href="#verify-section">Review Needs verification</a>
-            for listings that may still work after you check location or duration.
-          </p>
-        </div>
-        <div id="confirmed-results" class="results"></div>
-        <button type="button" id="confirmed-more" class="btn ghost more-btn" hidden>
-          Show more Confirmed
-        </button>
-      </section>
-
-      <section
-        id="verify-section"
-        class="bucket"
-        aria-labelledby="verify-heading"
-      >
-        <div class="bucket-head">
-          <h2 id="verify-heading">Needs verification <span id="verify-count" class="count-pill">0</span></h2>
-          <p class="bucket-lead">
-            Relevant listings where residence, duration, or another gate still needs a human check.
-          </p>
-        </div>
-        <div id="verify-results" class="results"></div>
-        <button type="button" id="verify-more" class="btn ghost more-btn" hidden>
-          Show more Needs verification
-        </button>
-      </section>
-
-      <section
-        id="restricted-section"
-        class="bucket"
-        aria-labelledby="restricted-heading"
-      >
-        <details class="restricted-details" id="restricted-details">
-          <summary>
-            <span id="restricted-heading">Not eligible</span>
-            <span id="restricted-count" class="count-pill">0</span>
-          </summary>
-          <p class="bucket-lead">
-            Scanned listings that are relevant but not eligible under the India-remote criteria.
-          </p>
-          <div id="restricted-results" class="results"></div>
-          <button type="button" id="restricted-more" class="btn ghost more-btn" hidden>
-            Show more Not eligible
-          </button>
-        </details>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>Static public snapshot · Express backend not required</p>
-    </footer>
-
-    <script src="./labels.js"></script>
-    <script src="./board.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102e2b">
+<title>Freelance Finder · Remote developer contracts from India</title>
+<meta name="description" content="Find remote freelance developer contracts across India and Europe. Filter by technology, India eligibility and duration, save leads and prepare questions for recruiters.">
+<link rel="stylesheet" href="./board.css">
+<script defer src="./board.js"></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to contracts</a>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="./"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#d5ff80"/><path d="M7 28l7-15 15-6-7 15z" fill="#102e2b"/><circle cx="18" cy="18" r="3" fill="#d5ff80"/></svg>Freelance Finder</a>
+    <button id="saved" aria-pressed="false">Saved <span id="savedCount">0</span></button>
+  </nav>
+  <div class="hero wrap">
+    <svg class="globe" viewBox="0 0 400 255" fill="none" stroke="currentColor" aria-hidden="true">
+      <defs><clipPath id="earth"><circle cx="210" cy="132" r="113"/></clipPath></defs>
+      <g transform="rotate(-23 210 132)" clip-path="url(#earth)">
+        <circle cx="210" cy="132" r="112"/><ellipse cx="210" cy="132" rx="92" ry="112"/><ellipse cx="210" cy="132" rx="55" ry="112"/>
+        <path d="M210 20v224M98 132h224M109 83Q210 106 311 83M109 181Q210 158 311 181M134 48Q210 68 286 48M134 216Q210 196 286 216"/>
+      </g>
+      <path stroke="#d5ff80" stroke-width="2" d="M122 89Q210 0 269 139" stroke-dasharray="5 5"/>
+      <g fill="#d5ff80" stroke="#102e2b" stroke-width="4"><circle cx="122" cy="89" r="7"/><circle cx="269" cy="139" r="8"/></g>
+      <ellipse cx="210" cy="132" rx="188" ry="37" transform="rotate(-23 210 132)"/>
+    </svg>
+    <p class="kicker">EUROPE + INDIA &nbsp; / &nbsp; DEVELOPER CONTRACTS</p>
+    <h1>Find remote work<br><em>from India.</em></h1>
+    <p>Looking for 6+ months of B2B work? See what each listing confirms and what to ask.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel" aria-label="Search contracts">
+    <div class="controls">
+      <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input type="search" id="query" placeholder="Search roles, companies or locations" aria-label="Search roles, companies or locations"></label>
+      <select id="status" aria-label="Eligibility">
+        <option value="">All leads</option><option value="india">India allowed</option><option value="confirmed">Confirmed matches</option><option value="check">Needs verification</option><option value="excluded">Not eligible</option>
+      </select>
+      <select id="order" aria-label="Sort listings"><option value="">Best match</option><option value="date">Newest first</option><option value="term">Longest first</option></select>
+    </div>
+    <div id="skills" aria-label="Filter by skill"></div>
+    <div class="options"><label><input type="checkbox" id="term"> 6+ months listed</label><label><input type="checkbox" id="remote"> Hide hybrid</label><label><input type="checkbox" id="week"> Past 7 days</label><button id="reset">Reset</button></div>
+  </section>
+  <div class="info"><h2 id="results" tabindex="-1" aria-live="polite">Loading contracts…</h2><button id="share">Copy search link ↗</button></div>
+  <details id="scan"><summary id="updated">Scan details</summary><p id="coverage"></p><p>Confirmed matches require evidence of remote work from India, B2B terms, a core skill and a 6+ month term. India allowed covers location only. Check the original posting before applying. The default view hides ineligible roles.</p></details>
+  <div id="cards"></div>
+  <button id="more" hidden>Show more</button>
+  <footer>Saved leads stay in this browser. <a href="https://github.com/Lakhan-Divaraniya/freelance-finder-board">View listings on GitHub ↗</a></footer>
+</main>
+<dialog id="message"><form method="dialog"><button>Close</button></form><h2>Copy manually</h2><textarea readonly rows="7" aria-label="Text to copy"></textarea></dialog>
+<div role="status" id="toast"></div>
+</body>
 </html>
