@@ -7,7 +7,7 @@ Search developer contracts across Europe and India. Filter by technology, pay di
 **[Browse the interactive board ↗](https://Lakhan-Divaraniya.github.io/freelance-finder-board/)** · [Browse by skill](#browse-by-skill) · [Scan details](#scan-details)
 
 Europe listings + India-market remote contracts · Working from India · Remote · 6+ months  
-<sub>Updated 28 Dec 2026, 21:48 IST · Scans every six hours</sub>
+<sub>Updated 28 Dec 2026, 21:50 IST · Scans every six hours</sub>
 
 [Pay listed](https://Lakhan-Divaraniya.github.io/freelance-finder-board/?paid=1) · [All leads RSS](https://Lakhan-Divaraniya.github.io/freelance-finder-board/feed.xml) · [India allowed RSS, excluding hybrid](https://Lakhan-Divaraniya.github.io/freelance-finder-board/india.xml)
 
