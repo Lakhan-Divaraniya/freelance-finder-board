@@ -1052,6 +1052,79 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "remotejobs-e99718fa-e58a-492a-b920-8b14d30c4ae0",
+      "title": "Platform Engineer",
+      "portal": "RemoteJobs.org",
+      "portalUrl": "https://remotejobs.org/remote-jobs/platform-engineer-people10-technologies-inc",
+      "applyUrl": "https://remotejobs.org/remote-jobs/platform-engineer-people10-technologies-inc",
+      "company": "People10 Technologies, Inc.",
+      "publicPay": null,
+      "postedAt": "2026-12-25T19:31:31.000Z",
+      "country": "India",
+      "countryCodes": [
+        "IN"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "This is a remote position. Platform Engineer (DevSecOps / AWS / MySQL)@ PEOPLE10 JOB LOCATION : Bangalore, India (Remote) EXPERIENCE : 5–6 Years SHIFT : 4PM -12AM IST Requirement Type :Contract :3-6 Months Role Summary : We are seeking a hands-on Platform Engineer with strong tec",
+      "indiaAllowed": true,
+      "globalLead": true,
+      "matchedSkills": [
+        "AWS",
+        "Kubernetes",
+        "Docker",
+        "DevOps",
+        "SRE",
+        "Linux",
+        "GitHub Actions",
+        "CI/CD",
+        "DevSecOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "AWS",
+          "source": "requirements"
+        },
+        {
+          "skill": "Kubernetes",
+          "source": "requirements"
+        },
+        {
+          "skill": "Docker",
+          "source": "requirements"
+        },
+        {
+          "skill": "DevOps",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SRE",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Linux",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "GitHub Actions",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "DevSecOps",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "himalayas-jimmy-technologies-senior-ai-engineer",
       "title": "Senior AI Engineer",
       "portal": "Himalayas",
@@ -1102,7 +1175,14 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:jimmytechnologies",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Contract listing",
+      "careerUrl": "https://jobs.fromjimmy.com/o/senior-ai-engineer-4",
+      "locationLinks": {
+        "CZ": "https://jobs.fromjimmy.com/o/senior-ai-engineer-4"
+      }
     },
     {
       "id": "himalayas-re-partners-full-stack-engineer-frontend-leaning",
@@ -3706,7 +3786,14 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:8westconsulting",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Contract listing",
+      "careerUrl": "https://8westconsulting.recruitee.com/o/senior-net-developer",
+      "locationLinks": {
+        "IE": "https://8westconsulting.recruitee.com/o/senior-net-developer"
+      }
     },
     {
       "id": "himalayas-lifted-an-upwork-company-147305-data-analyst-sql-snowflake-and-dashboard-reporting",
@@ -6379,7 +6466,14 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:jimmytechnologies",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Contract listing",
+      "careerUrl": "https://jobs.fromjimmy.com/o/senior-genai-engineer",
+      "locationLinks": {
+        "CZ": "https://jobs.fromjimmy.com/o/senior-genai-engineer"
+      }
     },
     {
       "id": "himalayas-zallpy-software-ltda-sr-devops-engineer-colombia-peru-chile",
@@ -11694,6 +11788,49 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-join-https://join.com/companies/sidekick-network/17038789-senior-go-kubernetes-platform-engineer-m-f-d-freelance-remote",
+      "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+      "company": "Sidekick Network GmbH & Co. KG",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/sidekick-network/17038789-senior-go-kubernetes-platform-engineer-m-f-d-freelance-remote",
+      "careerBoard": "join:sidekick-network",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-12-14T08:51:10.090000+00:00",
+      "country": "Germany",
+      "countryCodes": [
+        "DE"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "durationMonths": 6,
+      "durationEvidence": "duration: 6 months",
+      "publicPay": null,
+      "matchedSkills": [
+        "Kubernetes",
+        "Go"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Kubernetes",
+          "source": "title"
+        },
+        {
+          "skill": "Go",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "DE": "https://join.com/companies/sidekick-network/17038789-senior-go-kubernetes-platform-engineer-m-f-d-freelance-remote"
+      }
+    },
+    {
       "id": "himalayas-overture-rede-react-js-developer",
       "title": "React JS Developer",
       "company": "Overture Rede",
@@ -13720,6 +13857,52 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-breezy-https://cvedia.breezy.hr/p/6c3db5d0f390-agentic-ai-engineer-computer-vision-remote",
+      "title": "Agentic AI Engineer (Computer Vision) - Remote",
+      "company": "CVEDIA",
+      "portal": "Career page",
+      "portalUrl": "https://cvedia.breezy.hr/p/6c3db5d0f390-agentic-ai-engineer-computer-vision-remote",
+      "careerBoard": "breezy:cvedia",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "breezy",
+      "postedAt": "2026-12-10T09:40:54.357000+00:00",
+      "country": "Spain",
+      "countryCodes": [
+        "ES"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "AI agents",
+        "Computer vision",
+        "AI engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "AI agents",
+          "source": "title"
+        },
+        {
+          "skill": "Computer vision",
+          "source": "title"
+        },
+        {
+          "skill": "AI engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "ES": "https://cvedia.breezy.hr/p/6c3db5d0f390-agentic-ai-engineer-computer-vision-remote"
+      }
+    },
+    {
       "id": "himalayas-blite-desenvolvedor-a-fullstack-senior-net-angular-react-native",
       "title": "Desenvolvedor(a) Fullstack Sênior .NET | Angular | React Native",
       "portal": "Himalayas",
@@ -14125,6 +14308,90 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-ashby-https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a",
+      "title": "Senior QA Engineer",
+      "company": "Makai Labs",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a",
+      "careerBoard": "ashby:makai-labs",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "ashby",
+      "postedAt": "2026-12-09T19:50:23.350000+00:00",
+      "country": "Bulgaria",
+      "countryCodes": [
+        "BG",
+        "HR",
+        "RO",
+        "RS",
+        "UY"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "SQL",
+        "PostgreSQL",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Playwright",
+        "Cypress",
+        "Selenium",
+        "QA automation"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "PostgreSQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "TypeScript",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "JavaScript",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Playwright",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Cypress",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Selenium",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "QA automation",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "BG": "https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a",
+        "HR": "https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a",
+        "RO": "https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a",
+        "RS": "https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a",
+        "UY": "https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a"
+      }
     },
     {
       "id": "himalayas-aida-recruitment-full-stack-java-engineer-india",
@@ -14919,6 +15186,47 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-workable-https://apply.workable.com/j/DC8C5B507D",
+      "title": "Senior Test Automation Engineer (AI Systems) - REMOTE",
+      "company": "Gramian Consulting Group",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/DC8C5B507D",
+      "careerBoard": "workable:gramian",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-07T00:00:00+00:00",
+      "country": "Czechia",
+      "countryCodes": [
+        "CZ"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Automation engineering",
+        "QA automation"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Automation engineering",
+          "source": "title"
+        },
+        {
+          "skill": "QA automation",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CZ": "https://apply.workable.com/j/DC8C5B507D"
+      }
     },
     {
       "id": "himalayas-grow-up-hr-senior-platform-engineer-python-aws-react",
@@ -16047,7 +16355,14 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "smartrecruiters:dhis2",
+      "careerProvider": "smartrecruiters",
+      "careerEvidence": "Contract listing",
+      "careerUrl": "https://jobs.smartrecruiters.com/DHIS2/744000164787709",
+      "locationLinks": {
+        "NO": "https://jobs.smartrecruiters.com/DHIS2/744000164787709"
+      }
     },
     {
       "id": "remotejobs-95e17313-f615-466e-9dbd-60049c29e258",
@@ -18505,6 +18820,42 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-workable-https://apply.workable.com/j/C1CD4C8581",
+      "title": "Contract Finance Software Engineer/Developer",
+      "company": "AND Digital",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/C1CD4C8581",
+      "careerBoard": "workable:and-digital",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-02T00:00:00+00:00",
+      "country": "United Kingdom",
+      "countryCodes": [
+        "GB"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "GB": "https://apply.workable.com/j/C1CD4C8581"
+      }
+    },
+    {
       "id": "remotejobs-314bc35c-43a4-44c2-a731-aa9bf21652d8",
       "title": "Teacher/Lehrer (m/w/d) AWS Solutions Architect",
       "portal": "RemoteJobs.org",
@@ -18720,7 +19071,21 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "smartrecruiters:johnsnowlabs",
+      "careerProvider": "smartrecruiters",
+      "careerEvidence": "Contract listing",
+      "careerUrl": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163918439",
+      "locationLinks": {
+        "GB": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163918439",
+        "DE": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163921649",
+        "US": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163922429",
+        "PL": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163922634",
+        "ES": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163922929",
+        "TR": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000163964059",
+        "UA": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000164185099",
+        "IN": "https://jobs.smartrecruiters.com/JohnSnowLabs/744000164185139"
+      }
     },
     {
       "id": "himalayas-infomediji-senior-golang-developer",
@@ -20707,6 +21072,118 @@
       "engagementType": "freelance"
     },
     {
+      "id": "career-recruitee-https://jobs.fromjimmy.com/o/snowflake-data-engineer-with-fluent-german",
+      "title": "Snowflake Data Engineer with fluent German",
+      "company": "Jimmy Technologies",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.fromjimmy.com/o/snowflake-data-engineer-with-fluent-german",
+      "careerBoard": "recruitee:jimmytechnologies",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "recruitee",
+      "postedAt": "2026-11-27T15:00:58+00:00",
+      "country": "Czechia",
+      "countryCodes": [
+        "CZ"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Data engineering",
+        "Snowflake",
+        "dbt",
+        "SQL",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data engineering",
+          "source": "title"
+        },
+        {
+          "skill": "Snowflake",
+          "source": "title"
+        },
+        {
+          "skill": "dbt",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CZ": "https://jobs.fromjimmy.com/o/snowflake-data-engineer-with-fluent-german"
+      }
+    },
+    {
+      "id": "career-recruitee-https://jobs.fromjimmy.com/o/databricks-data-engineer-with-fluent-german",
+      "title": "Databricks Data Engineer with fluent German",
+      "company": "Jimmy Technologies",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.fromjimmy.com/o/databricks-data-engineer-with-fluent-german",
+      "careerBoard": "recruitee:jimmytechnologies",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "recruitee",
+      "postedAt": "2026-11-27T14:45:37+00:00",
+      "country": "Czechia",
+      "countryCodes": [
+        "CZ"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Data engineering",
+        "Databricks",
+        "Azure",
+        "SQL",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data engineering",
+          "source": "title"
+        },
+        {
+          "skill": "Databricks",
+          "source": "title"
+        },
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CZ": "https://jobs.fromjimmy.com/o/databricks-data-engineer-with-fluent-german"
+      }
+    },
+    {
       "id": "himalayas-sitehost-consultant-engineer-senior-or-principal-microsoft-foundry",
       "title": "Consultant Engineer (Senior or Principal) - Microsoft Foundry",
       "portal": "Himalayas",
@@ -20796,6 +21273,527 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-join-https://join.com/companies/sidekick-network/17031584-senior-sap-s-4hana-interface-cutover-lead-freelance",
+      "title": "Senior SAP S/4HANA Interface Cutover Lead (Freelance)",
+      "company": "Sidekick Network GmbH & Co. KG",
+      "portal": "Career page",
+      "portalUrl": "https://join.com/companies/sidekick-network/17031584-senior-sap-s-4hana-interface-cutover-lead-freelance",
+      "careerBoard": "join:sidekick-network",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "join",
+      "postedAt": "2026-11-26T14:32:53.110000+00:00",
+      "country": "Germany",
+      "countryCodes": [
+        "DE"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "SAP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "SAP",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "DE": "https://join.com/companies/sidekick-network/17031584-senior-sap-s-4hana-interface-cutover-lead-freelance"
+      }
+    },
+    {
+      "id": "career-ashby-https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+      "title": "AI Product Engineer",
+      "company": "3Y Health",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+      "careerBoard": "ashby:3y-health",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "ashby",
+      "postedAt": "2026-11-25T15:52:18.289000+00:00",
+      "country": "Czechia",
+      "countryCodes": [
+        "CZ",
+        "EE",
+        "ES",
+        "GE",
+        "HU",
+        "LT",
+        "LV",
+        "PL",
+        "PT",
+        "RO",
+        "UA",
+        "CL",
+        "CO",
+        "CR",
+        "MX"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "LLM",
+        "AI agents",
+        "MCP",
+        "LangGraph",
+        "Claude",
+        "React",
+        "React Native"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AI agents",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MCP",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "LangGraph",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Claude",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React Native",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CZ": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "EE": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "ES": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "GE": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "HU": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "LT": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "LV": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "PL": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "PT": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "RO": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "UA": "https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
+        "CL": "https://jobs.ashbyhq.com/3y-health/e604c600-2e4e-4da5-87b0-bfa1eee889fa",
+        "CO": "https://jobs.ashbyhq.com/3y-health/e604c600-2e4e-4da5-87b0-bfa1eee889fa",
+        "CR": "https://jobs.ashbyhq.com/3y-health/e604c600-2e4e-4da5-87b0-bfa1eee889fa",
+        "MX": "https://jobs.ashbyhq.com/3y-health/e604c600-2e4e-4da5-87b0-bfa1eee889fa"
+      }
+    },
+    {
+      "id": "career-ashby-https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+      "title": "Founding Engineer",
+      "company": "3Y Health",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+      "careerBoard": "ashby:3y-health",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "ashby",
+      "postedAt": "2026-11-25T15:52:13.700000+00:00",
+      "country": "Czechia",
+      "countryCodes": [
+        "CZ",
+        "EE",
+        "ES",
+        "GE",
+        "HU",
+        "LT",
+        "LV",
+        "PL",
+        "PT",
+        "RO",
+        "UA",
+        "CL",
+        "CO",
+        "CR",
+        "MX"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "LLM",
+        "AI agents",
+        "MCP",
+        "LangGraph",
+        "Claude",
+        "React",
+        "React Native"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AI agents",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MCP",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "LangGraph",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Claude",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React Native",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CZ": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "EE": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "ES": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "GE": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "HU": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "LT": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "LV": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "PL": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "PT": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "RO": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "UA": "https://jobs.ashbyhq.com/3y-health/2f26eaf3-114a-4282-ad23-8380e02a6541",
+        "CL": "https://jobs.ashbyhq.com/3y-health/78a21fdd-a1fc-4711-8f7e-cfabb599ca06",
+        "CO": "https://jobs.ashbyhq.com/3y-health/78a21fdd-a1fc-4711-8f7e-cfabb599ca06",
+        "CR": "https://jobs.ashbyhq.com/3y-health/78a21fdd-a1fc-4711-8f7e-cfabb599ca06",
+        "MX": "https://jobs.ashbyhq.com/3y-health/78a21fdd-a1fc-4711-8f7e-cfabb599ca06"
+      }
+    },
+    {
+      "id": "career-ashby-https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+      "title": "Full Stack Engineer",
+      "company": "3Y Health",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+      "careerBoard": "ashby:3y-health",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "ashby",
+      "postedAt": "2026-11-25T15:52:09.038000+00:00",
+      "country": "Czechia",
+      "countryCodes": [
+        "CZ",
+        "EE",
+        "ES",
+        "GE",
+        "HU",
+        "LT",
+        "LV",
+        "PL",
+        "PT",
+        "RO",
+        "UA",
+        "CL",
+        "CO",
+        "CR",
+        "MX"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Full-stack development",
+        "LLM",
+        "AI agents",
+        "MCP",
+        "LangGraph",
+        "Claude",
+        "React",
+        "React Native"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Full-stack development",
+          "source": "title"
+        },
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AI agents",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MCP",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "LangGraph",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Claude",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React Native",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CZ": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "EE": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "ES": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "GE": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "HU": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "LT": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "LV": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "PL": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "PT": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "RO": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "UA": "https://jobs.ashbyhq.com/3y-health/9a3e3338-e093-46b9-83b5-507c0bf02980",
+        "CL": "https://jobs.ashbyhq.com/3y-health/eb262054-63a8-486c-ac2d-e2da66aa3616",
+        "CO": "https://jobs.ashbyhq.com/3y-health/eb262054-63a8-486c-ac2d-e2da66aa3616",
+        "CR": "https://jobs.ashbyhq.com/3y-health/eb262054-63a8-486c-ac2d-e2da66aa3616",
+        "MX": "https://jobs.ashbyhq.com/3y-health/eb262054-63a8-486c-ac2d-e2da66aa3616"
+      }
+    },
+    {
+      "id": "career-ashby-https://jobs.ashbyhq.com/3y-health/1487af22-7382-42d3-bad7-61aad8667da4",
+      "title": "Full Stack AI Engineer",
+      "company": "3Y Health",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.ashbyhq.com/3y-health/1487af22-7382-42d3-bad7-61aad8667da4",
+      "careerBoard": "ashby:3y-health",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "ashby",
+      "postedAt": "2026-11-25T15:51:13.233000+00:00",
+      "country": "Chile",
+      "countryCodes": [
+        "CL",
+        "CO",
+        "CR",
+        "MX",
+        "CZ",
+        "EE",
+        "ES",
+        "GE",
+        "HU",
+        "LT",
+        "LV",
+        "PL",
+        "PT",
+        "RO",
+        "UA"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "AI engineering",
+        "LLM",
+        "AI agents",
+        "MCP",
+        "LangGraph",
+        "Claude",
+        "React",
+        "React Native"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "AI engineering",
+          "source": "title"
+        },
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AI agents",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MCP",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "LangGraph",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Claude",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React Native",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CL": "https://jobs.ashbyhq.com/3y-health/1487af22-7382-42d3-bad7-61aad8667da4",
+        "CO": "https://jobs.ashbyhq.com/3y-health/1487af22-7382-42d3-bad7-61aad8667da4",
+        "CR": "https://jobs.ashbyhq.com/3y-health/1487af22-7382-42d3-bad7-61aad8667da4",
+        "MX": "https://jobs.ashbyhq.com/3y-health/1487af22-7382-42d3-bad7-61aad8667da4",
+        "CZ": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "EE": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "ES": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "GE": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "HU": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "LT": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "LV": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "PL": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "PT": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "RO": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932",
+        "UA": "https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932"
+      }
+    },
+    {
+      "id": "career-ashby-https://jobs.ashbyhq.com/3y-health/daafa361-243b-49bb-b643-22531190b900",
+      "title": "Senior Software Engineer",
+      "company": "3Y Health",
+      "portal": "Career page",
+      "portalUrl": "https://jobs.ashbyhq.com/3y-health/daafa361-243b-49bb-b643-22531190b900",
+      "careerBoard": "ashby:3y-health",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "ashby",
+      "postedAt": "2026-11-25T15:51:08.303000+00:00",
+      "country": "Chile",
+      "countryCodes": [
+        "CL",
+        "CO",
+        "CR",
+        "MX",
+        "CZ",
+        "EE",
+        "ES",
+        "GE",
+        "HU",
+        "LT",
+        "LV",
+        "PL",
+        "PT",
+        "RO",
+        "UA"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Software engineering",
+        "LLM",
+        "AI agents",
+        "MCP",
+        "LangGraph",
+        "Claude",
+        "React",
+        "React Native"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AI agents",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MCP",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "LangGraph",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Claude",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React Native",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "CL": "https://jobs.ashbyhq.com/3y-health/daafa361-243b-49bb-b643-22531190b900",
+        "CO": "https://jobs.ashbyhq.com/3y-health/daafa361-243b-49bb-b643-22531190b900",
+        "CR": "https://jobs.ashbyhq.com/3y-health/daafa361-243b-49bb-b643-22531190b900",
+        "MX": "https://jobs.ashbyhq.com/3y-health/daafa361-243b-49bb-b643-22531190b900",
+        "CZ": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "EE": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "ES": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "GE": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "HU": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "LT": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "LV": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "PL": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "PT": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "RO": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582",
+        "UA": "https://jobs.ashbyhq.com/3y-health/e130626b-5215-4837-b5ff-5c473504d582"
+      }
     },
     {
       "id": "himalayas-rekluti-desarrollador-fullstack-go-react-node-espanol",
@@ -21464,6 +22462,57 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-teamtailor-https://goodgamestudios.teamtailor.com/jobs/8776394-qa-automation-engineer-mobile-games-freelance",
+      "title": "QA Automation Engineer, Mobile Games - Freelance",
+      "company": "Stillfront",
+      "portal": "Career page",
+      "portalUrl": "https://goodgamestudios.teamtailor.com/jobs/8776394-qa-automation-engineer-mobile-games-freelance",
+      "careerBoard": "teamtailor:stillfrontgroup",
+      "careerEvidence": "Freelance wording",
+      "careerProvider": "teamtailor",
+      "postedAt": "2026-11-20T14:48:06+00:00",
+      "country": "Germany",
+      "countryCodes": [
+        "DE"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Automation engineering",
+        "QA automation",
+        "Python",
+        "C#"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Automation engineering",
+          "source": "title"
+        },
+        {
+          "skill": "QA automation",
+          "source": "title"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "C#",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Verify the rate, duration and permitted location",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "DE": "https://goodgamestudios.teamtailor.com/jobs/8776394-qa-automation-engineer-mobile-games-freelance"
+      }
+    },
+    {
       "id": "himalayas-uvation-software-engineer-frontend-react-8428193599",
       "title": "Software Engineer Frontend - React",
       "company": "uvation",
@@ -22054,97 +23103,6 @@
         {
           "skill": "AWS",
           "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "remotejobs-a9f922c0-e133-49f1-8463-e8f134a6a20b",
-      "title": "SME Task Creator – IT and Software - Vietnam",
-      "portal": "RemoteJobs.org",
-      "portalUrl": "https://remotejobs.org/remote-jobs/sme-task-creator-it-and-software-vietnam-transperfect",
-      "applyUrl": "https://remotejobs.org/remote-jobs/sme-task-creator-it-and-software-vietnam-transperfect",
-      "company": "TransPerfect",
-      "publicPay": null,
-      "postedAt": "2026-11-13T20:47:34.000Z",
-      "country": "Vietnam",
-      "countryCodes": [
-        "VN"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Work Location: Remote in Vietnam Engagement model: Independent Contractor/Freelance Project start: November 2026 Estimated project duration: until end of 2026 Estimated workload: up to 20 hours in total Required Languages: English About the Role We are looking for experienced pro",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "LLM",
-        "Claude",
-        "Gemini"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "LLM",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Claude",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Gemini",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "remotejobs-4571311a-01c8-43bc-9e5f-cdb80915aa09",
-      "title": "MacOS Cyber Security Engineer, Endpoint Security (C++/Swift)",
-      "portal": "RemoteJobs.org",
-      "portalUrl": "https://remotejobs.org/remote-jobs/macos-cyber-security-engineer-endpoint-security-cswift-inabia-software-consulting-inc",
-      "applyUrl": "https://remotejobs.org/remote-jobs/macos-cyber-security-engineer-endpoint-security-cswift-inabia-software-consulting-inc",
-      "company": "Inabia Software & Consulting Inc.",
-      "publicPay": "USD 65–70 / hour",
-      "postedAt": "2026-11-13T20:32:49.000Z",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Hello, Role: Senior macOS Cyber Security Engineer, Endpoint Security (C++/Swift) Location: Remote (PST working hours) Client: Accenture/Amazon Work Authorization: U.S. Citizen (USC) or Green Card (GC) holders only Requirement Type: Contractual Experience: 6-10 years, we can evalu",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Swift",
-        "C++",
-        "Linux",
-        "Windows"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Swift",
-          "source": "title"
-        },
-        {
-          "skill": "C++",
-          "source": "title"
-        },
-        {
-          "skill": "Linux",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Windows",
-          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
