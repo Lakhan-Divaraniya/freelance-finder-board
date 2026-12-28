@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102e2b">
-<title>Freelance Finder · Remote developer contracts from India</title>
-<meta name="description" content="Find remote freelance developer contracts across India and Europe. Filter by technology, India eligibility and duration, save leads and prepare questions for recruiters.">
+<title>Freelance Finder · Global remote developer contracts</title>
+<meta name="description" content="Find remote contracts in AI, cloud, data, web, mobile and security. Filter by applicant country, technology and pay, save leads and prepare questions for recruiters.">
 <link rel="stylesheet" href="./board.css">
 <link rel="alternate" type="application/rss+xml" title="All freelance leads" href="./feed.xml">
 <link rel="alternate" type="application/rss+xml" title="India allowed, excluding hybrid" href="./india.xml">
@@ -23,9 +23,9 @@
   </nav>
   <div class="hero wrap">
     <div class="intro">
-      <p class="kicker">EUROPE + INDIA &nbsp; / &nbsp; DEVELOPER CONTRACTS</p>
-      <h1>Find remote work<br><em>from India.</em></h1>
-      <p>Compare pay, check B2B terms and track your applications.</p>
+      <p class="kicker">GLOBAL SEARCH &nbsp; / &nbsp; DEVELOPER CONTRACTS</p>
+      <h1>Remote contracts<br><em>worldwide.</em></h1>
+      <p>Explore markets, compare pay and track your applications.</p>
     </div>
     <div class="stats" aria-label="Quick filters">
       <button id="indiaQuick"><b>—</b>India allowed <span>↗</span></button>
@@ -41,6 +41,7 @@
     <div id="watchList"></div>
     <div class="feeds"><strong>Get updates in your RSS reader</strong>
       <button id="allFeed">Copy all leads feed</button><button id="indiaFeed">Copy India feed</button>
+      <div id="subscriptions"></div>
       <p>The India feed excludes hybrid listings. Check contract terms separately.</p>
     </div>
   </section>
@@ -53,17 +54,25 @@
   <section id="filters" class="panel" aria-label="Search contracts">
     <div class="controls">
       <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input type="search" id="query" placeholder="Search roles or companies" aria-label="Search roles, companies or locations"></label>
+      <select id="market" aria-label="Applicant location"><option value="">All markets</option></select>
       <select id="status" aria-label="Eligibility">
-        <option value="">All leads</option><option value="india">India allowed</option><option value="confirmed">Confirmed matches</option><option value="check">Needs verification</option><option value="excluded">Not eligible</option>
+        <option value="">All leads</option><option value="india">India allowed</option><option value="confirmed">Confirmed for India</option><option value="check">Needs verification</option><option value="excluded">Not eligible</option>
       </select>
       <select id="order" aria-label="Sort listings"><option value="">Best match</option><option value="date">Newest first</option><option value="term">Longest first</option></select>
     </div>
-    <div class="skillHeading"><span>Choose one or more skills</span><label><input type="checkbox" id="all"> Require every selected skill</label></div>
+    <div class="skillHeading">
+      <select id="track" aria-label="Technology category"><option value="">All specialties</option></select>
+      <button id="browse" aria-expanded="false" aria-controls="catalog">Browse technologies</button><label><input type="checkbox" id="all"> Require every selected skill</label></div>
     <div id="skills" aria-label="Filter by skill"></div>
+    <div id="catalog" hidden>
+      <input id="findSkill" type="search" placeholder="Find a technology, e.g. LangGraph" aria-label="Find technology">
+      <div id="groups"></div>
+      <button id="done" class="primary">Show results</button>
+    </div>
     <div class="options"><label><input type="checkbox" id="term"> 6+ months listed</label><label><input type="checkbox" id="remote"> Hide hybrid</label><label><input type="checkbox" id="week"> Past 7 days</label><label><input type="checkbox" id="paid"> Pay listed</label><button id="reset">Reset</button></div>
   </section>
   <div class="info"><h2 id="results" tabindex="-1" aria-live="polite">Loading contracts…</h2><div id="tools"><button id="pin">＋ Save search</button><button id="share">Copy search link ↗</button></div></div>
-  <details id="scan"><summary id="updated">Scan details</summary><p id="coverage"></p><p>Confirmed matches require evidence of remote work from India, B2B terms, a core skill and a 6+ month term. India allowed covers location only. Check the original posting before applying. The default view hides ineligible roles.</p></details>
+  <details id="scan"><summary id="updated">Scan details</summary><p id="coverage"></p><p>Markets use applicant locations supplied by the source. Worldwide requires an explicit worldwide label. Ads without applicant geography are available under All markets. Confirmed matches require evidence of remote work from India, B2B terms, a core skill and a 6+ month term. India allowed covers location only. Check the original posting before applying. The default view hides ineligible roles.</p></details>
   <div id="cards"></div>
   <button id="more" hidden>Show more</button>
   <footer><div>Sources include <a href="https://himalayas.app/">Himalayas</a> and <a href="https://remotejobs.org/">RemoteJobs.org</a>.</div><a href="./feed.xml">RSS feed</a> <a href="https://github.com/Lakhan-Divaraniya/freelance-finder-board">View listings on GitHub ↗</a></footer>

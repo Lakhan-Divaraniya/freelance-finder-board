@@ -1,6 +1,6 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const keys = ["query", "status", "order", "term", "remote", "week", "paid", "all"];
+const keys = ["query", "status", "order", "term", "remote", "week", "paid", "all", "market", "track"];
 const params = new URLSearchParams(location.search);
 let rows = [], skills = new Set(), limit = 12, onlySaved = false, timeout;
 
@@ -44,6 +44,12 @@ function shareURL() {
 const format = (value, time = false) => Date.parse(value) ?
   new Date(value).toLocaleString("en-GB", {dateStyle:"medium", timeStyle:time ? "short" : undefined, timeZone:"Asia/Kolkata"}) : "Date unknown";
 function question(r) {
+  if (r.globalLead || ($("market").value && $("market").value !== "IN")) {
+    const code = $("market").value;
+    const base = discovery.countries[code] || (r.indiaAllowed && !code ? "India" : "");
+    return "Hi, I’m interested in “" + r.title.trim() + "”. Is the role still open to independent B2B contractors" +
+      (base ? " working remotely from " + base : "") + "? Could you confirm the permitted work locations, initial term and rate?";
+  }
   const asks = [];
   if (!r.indiaAllowed || r.hybridRemote) asks.push("work entirely remotely from India");
   if (r.trustGateCode !== "ask_about_duration") asks.push("invoice as an independent B2B contractor");
@@ -54,6 +60,7 @@ function question(r) {
 function reason(r) {
   if (r.group === "confirmed") return "India, B2B and duration requirements met";
   if (r.group === "excluded") return r.primaryNonActionableReason || "Outside the search criteria";
+  if (r.globalLead) return r.durationMonths ? "Confirm B2B terms and working hours" : "Confirm B2B terms and contract length";
   if (r.hybridRemote) return "Check whether on-site visits are required";
   if (!r.indiaAllowed) return "Ask if contractors can work from India";
   if (r.trustGateCode === "ask_about_duration") return "Confirm the initial contract runs for 6+ months";
@@ -141,7 +148,13 @@ function applySearch(search) {
   for (const key of keys) {
     const input = $(key);
     if (input.type === "checkbox") input.checked = state.get(key) === "1";
-    else input.value = state.get(key) || "";
+    else {
+      const v = state.get(key) || "";
+      if (v && (key === "market" || key === "track") && ![...input.options].some(o=>o.value===v)) {
+        input.append(new Option(v.slice(0,60) + " (0)",v));
+      }
+      input.value = v;
+    }
   }
   limit = 12;
   stageFilter = "";
@@ -190,7 +203,7 @@ function drawWatches() {
 function pin() {
   const query = new URL(shareURL()).search;
   if (!watches.some(w => w.query === query)) {
-    const label = [[...skills].sort().join($("all").checked ? " + " : " / "), $("query").value.trim(), $("status").selectedOptions[0]?.text,
+    const label = [$("market").value, $("track").value, [...skills].sort().join($("all").checked ? " + " : " / "), $("query").value.trim(), $("status").selectedOptions[0]?.text,
       ...["term","remote","week","paid"].filter(k => $(k).checked).map(k => $(k).parentNode.textContent.trim()),
       $("order").selectedOptions[0]?.text].filter(Boolean).join(" · ");
     watches.push({query,label,seen:filterRows(rows,new URLSearchParams(query)).map(r=>r.id)});
@@ -207,19 +220,26 @@ function card(r) {
   const line = tag("div", "", "byline");
   line.append(tag("span", company), tag("span", format(r.postedAt)));
   const heading = tag("h3", r.title.trim());
+  const locations = (r.countryCodes || []).map(code=>discovery.countries[code]).filter(Boolean);
+  const selectedCountry = discovery.countries[$("market").value];
+  const location = locations.includes(selectedCountry) ? selectedCountry : locations[0];
   const facts = [...new Set([r.city, r.country].filter(x => x && x !== "Remote"))];
   body.append(line, heading, tag("p", [
-    facts.join(", "), r.hybridRemote ? "Hybrid" : "Remote",
+    locations.length > 1 ? location + " + " + (locations.length-1) + " more countries" : facts.join(", "), r.hybridRemote ? "Hybrid" : "Remote",
     r.durationMonths ? r.durationMonths + (r.durationMonths === 1 ? " month" : " months") : "Term unknown"
   ].filter(Boolean).join(" · ")));
   const chips = tag("div", "", "chips");
-  for (const name of r.matchedSkills || []) chips.append(tag("span", name));
+  const tags = [...(r.matchedSkills || [])].sort((a,b)=>Number(skills.has(b))-Number(skills.has(a)));
+  for (const name of tags.slice(0,5)) chips.append(tag("span", name,skills.has(name) ? "match" : ""));
+  if (tags.length>5) chips.append(tag("span","+" + (tags.length-5)));
   if (newIds.has(r.id)) line.prepend(tag("strong","New","new"));
   if (r.publicPay) body.append(tag("strong",r.publicPay,"pay"));
   body.append(chips);
   const check = tag("div", "", "check");
   const label = r.group === "excluded" ? "Not eligible" : r.group === "confirmed" ? "Confirmed" :
-    r.hybridRemote ? "Hybrid" : r.indiaAllowed ? "India allowed" : "Verify location";
+    r.hybridRemote ? "Hybrid" : r.worldwide ? "Worldwide" :
+    r.indiaAllowed && (!$("market").value || $("market").value === "IN") ? "India allowed" :
+    locations.length ? "Location listed" : "Verify location";
   check.append(tag("strong", label, label === "Confirmed" || label === "India allowed" ? "yes" : "ask"),
     tag("p", reason(r)));
   if (r.group === "check") check.append(action("Copy question", () => copy(question(r)), "link"));
@@ -265,9 +285,10 @@ function card(r) {
     }));
     el.append(log);
   }
-  if (r.summary) {
+  if (r.summary || locations.length) {
     const details = tag("details");
-    details.append(tag("summary", "Why this matched"), tag("p", r.summary.trim() + "…"));
+    details.append(tag("summary", "Why this matched"), tag("p", (r.summary || "").trim() + (r.summary?.length >= 279 ? "…" : "")));
+    if (locations.length) details.append(tag("p","Applicant locations · " + locations.join(", ")));
     for (const name of r.matchedSkills || []) {
       const evidence = r.skillMatchEvidence?.find(x => x.skill.toLowerCase() === name.toLowerCase());
       if (evidence?.source) details.append(tag("p",name + " · " + evidence.source));
@@ -276,6 +297,102 @@ function card(r) {
     el.append(details);
   }
   return el;
+}
+let discovery = {countries:{},regions:{},stacks:{}};
+function matchesMarket(row, market) {
+  if (!market) return true;
+  if (market === "worldwide") return !!row.worldwide;
+  if (market === "IN") return !!row.indiaAllowed;
+  return (row.countryCodes || []).some(c => c === market || discovery.regions[c] === market);
+}
+function setupDiscovery(meta) {
+  discovery = meta.discovery || discovery;
+  const active = rows.filter(r=>r.group!=="excluded");
+  const names = new Set([...rows,...[...records.values()].map(x=>x.row)].flatMap(r=>r.matchedSkills || []));
+  const categories = Object.entries(discovery.stacks);
+  const codes = [...new Set(active.flatMap(r=>r.countryCodes || []))].filter(c=>discovery.countries[c]);
+  function addGroup(label,values) {
+    const group = tag("optgroup");
+    group.label = label;
+    for (const [value,name] of values) {
+      const count = active.filter(r=>matchesMarket(r,value)).length;
+      if (count) group.append(new Option(name + " (" + count + ")",value));
+    }
+    $("market").append(group);
+  }
+  addGroup("Regions",[["worldwide","Worldwide only"],...[...new Set(Object.values(discovery.regions))].map(r=>[r,r])]);
+  addGroup("Applicant countries",codes.map(c=>[c,discovery.countries[c]]).sort((a,b)=>a[1].localeCompare(b[1])));
+  for (const [label,stack] of categories) {
+    const count = active.filter(r=>r.matchedSkills.some(s=>stack.includes(s))).length;
+    $("track").append(new Option(label + " (" + count + ")",label));
+  }
+  const feeds = [...new Set(Object.values(discovery.regions)),...Object.keys(discovery.stacks)];
+  if (feeds.length) {
+    const select = tag("select");
+    select.setAttribute("aria-label","Choose a region or specialty feed");
+    for (const name of feeds) select.append(new Option(name,name));
+    $("subscriptions").append(select,action("Copy selected feed",()=>{
+      const slug = select.value.toLowerCase().replaceAll(" & ","-").replaceAll(" ","-");
+      copy(new URL("./feeds/" + slug + ".xml",location.href).href);
+    }));
+  }
+  const quick = ["","LLM","AI agents","Python","React","TypeScript","Java","AWS","Kubernetes","Next.js"];
+  function buttonFor(name) {
+    const btn = action(name || "All skills", () => {
+      if (!name) skills.clear();
+      else if (skills.has(name)) skills.delete(name);
+      else skills.add(name);
+      newIds.clear();
+      limit = 12;
+      render();
+    });
+    btn.dataset.skill = name;
+    return btn;
+  }
+  for (const name of ["", ...new Set([...quick.slice(1),...names])]) {
+    if (!name || names.has(name)) {
+      const btn = buttonFor(name);
+      btn.dataset.quick = String(quick.includes(name));
+      $("skills").append(btn);
+    }
+  }
+  const extra = [...names].filter(name=>!categories.some(([,list])=>list.includes(name)));
+  if (extra.length) categories.push(["Other",extra]);
+  for (const [label,list] of categories) {
+    const group = tag("section");
+    group.append(tag("h3",label));
+    for (const name of list.filter(s=>names.has(s)).sort()) {
+      const button = buttonFor(name);
+      button.append(tag("small",String(active.filter(r=>r.matchedSkills.includes(name)).length)));
+      group.append(button);
+    }
+    if (group.children.length > 1) $("groups").append(group);
+  }
+  function searchCatalog() {
+    const term = $("findSkill").value.trim().toLowerCase();
+    let count = 0;
+    for (const section of $("groups").children) {
+      const category = section.firstChild.textContent.toLowerCase().includes(term);
+      for (const button of section.querySelectorAll("button")) {
+        button.hidden = !category && !button.dataset.skill.toLowerCase().includes(term);
+        if (!button.hidden) count++;
+      }
+      section.hidden = !section.querySelector("button:not([hidden])");
+    }
+    $("groups").classList.toggle("noMatches",!count);
+  }
+  $("findSkill").oninput = searchCatalog;
+  $("browse").textContent = "Browse " + names.size + " technologies";
+  $("browse").onclick = () => {
+    $("catalog").hidden = !$("catalog").hidden;
+    $("browse").setAttribute("aria-expanded",!$("catalog").hidden);
+    if (!$("catalog").hidden) {
+      $("findSkill").value = "";
+      searchCatalog();
+      $("findSkill").focus();
+    }
+  };
+  $("done").onclick = () => { $("browse").click(); $("results").focus(); };
 }
 function filterRows(list, state, tracking = false) {
   const tokens = (state.get("query") || "").toLowerCase().trim().split(/\s+/);
@@ -288,13 +405,16 @@ function filterRows(list, state, tracking = false) {
     }
     if (status === "india" ? !r.indiaAllowed || r.group === "excluded" :
         status ? r.group !== status : !tracking && r.group === "excluded") return false;
+    if (!matchesMarket(r,state.get("market"))) return false;
+    const track = state.get("track");
+    if (track && !r.matchedSkills?.some(s=>discovery.stacks[track]?.includes(s))) return false;
     const mode = state.get("all") === "1" ? "every" : "some";
     if (selected.length && !selected[mode](name => r.matchedSkills?.includes(name))) return false;
     if (state.get("term") === "1" && !(r.durationMonths >= 6)) return false;
     if (state.get("remote") === "1" && r.hybridRemote) return false;
     if (state.get("paid") === "1" && !r.publicPay) return false;
     if (state.get("week") === "1" && !(Date.parse(r.postedAt) >= Date.now() - 7 * 86400000)) return false;
-    const blob = [r.title,r.company,r.portal,r.city,r.country,r.summary,r.publicPay,...(r.matchedSkills || [])].join(" ").toLowerCase();
+    const blob = [r.title,r.company,r.portal,r.city,r.country,r.summary,r.publicPay,...(r.countryCodes || []).map(c=>discovery.countries[c]),...(r.matchedSkills || [])].join(" ").toLowerCase();
     return tokens.every(t => blob.includes(t));
   });
   if (state.get("order") === "date") matches.sort((a,b) => (Date.parse(b.postedAt)||0) - (Date.parse(a.postedAt)||0));
@@ -312,7 +432,12 @@ function render() {
     matches.sort((a,b) => Number(newIds.has(b.id)) - Number(newIds.has(a.id)));
     if (location.href !== shareURL()) history.replaceState(null, "", shareURL());
   }
-  for (const btn of $("skills").children) btn.setAttribute("aria-pressed", btn.dataset.skill ? skills.has(btn.dataset.skill) : !skills.size);
+  for (const btn of document.querySelectorAll("[data-skill]")) {
+    const selected = btn.dataset.skill ? skills.has(btn.dataset.skill) : !skills.size;
+    btn.setAttribute("aria-pressed", selected);
+    if (btn.dataset.quick) btn.hidden = !selected && btn.dataset.quick !== "true";
+  }
+  $("done").textContent = "Show " + matches.length + " results";
   $("results").textContent = matches.length + (onlySaved ? " saved" : "") + (matches.length === 1 ? " listing" : " listings");
   $("cards").replaceChildren(...matches.slice(0,limit).map(card));
   $("more").hidden = matches.length <= limit;
@@ -364,20 +489,7 @@ async function start() {
   $("updated").textContent = (stale ? "Older snapshot · " : "Updated ") + format(meta.lastSuccessfulUpdate,true) + " IST · " +
     (meta.coverage?.partial ? "Partial scan" : "Scan details") + " · " + data.actionableConfirmed.length + " confirmed";
   $("coverage").textContent = "Scheduled every six hours. " + (meta.coverageNotice || "");
-  const names = ["", ...new Set([...rows,...[...records.values()].map(x => x.row)].flatMap(r => r.matchedSkills || []).sort())];
-
-  for (const name of names) {
-    const btn = action(name || "All skills", () => {
-      if (!name) skills.clear();
-      else if (skills.has(name)) skills.delete(name);
-      else skills.add(name);
-      newIds.clear();
-      limit = 12;
-      render();
-    });
-    btn.dataset.skill = name;
-    $("skills").append(btn);
-  }
+  setupDiscovery(meta);
   for (const key of keys) {
     $(key).oninput = () => { limit = 12; newIds.clear(); render(); };
   }
