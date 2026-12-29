@@ -2,6 +2,612 @@
   "actionableConfirmed": [],
   "relevantNeedsVerification": [
     {
+      "id": "himalayas-zallpy-software-ltda-sr-fullstack-node-js-react",
+      "title": "SR FullStack Node.js/React",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/zallpy-software-ltda/jobs/sr-fullstack-node-js-react",
+      "applyUrl": "https://himalayas.app/companies/zallpy-software-ltda/jobs/sr-fullstack-node-js-react?utm_source=api",
+      "company": "Zallpy Software LTDA",
+      "publicPay": null,
+      "postedAt": "2026-12-29T05:05:55.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Here at Zallpy, technology is born from curious, collaborative people with a desire to do things well. If you like environments where there's room to ask questions, test, learn, and evolve together, check out this opportunity! 💚 Diversity, Equity, and Inclusion At Zallpy, we val",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "React",
+        "Node.js",
+        "Azure",
+        "CI/CD",
+        "Databricks",
+        "SQL",
+        "PostgreSQL",
+        "Next.js",
+        "TypeScript",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "React",
+          "source": "title"
+        },
+        {
+          "skill": "Node.js",
+          "source": "title"
+        },
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Databricks",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "PostgreSQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Next.js",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "TypeScript",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "freelancermap-3090186",
+      "title": "Full Stack Angular/TypeScript Entwickler (Spring Boot, Kotlin, GitLab CI/CD) (m/w/d) - 100% Remote",
+      "company": "iSAX Consulting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/full-stack-angular-typescript-entwickler-spring-boot-kotlin-gitlab-ci-cd-m-w-d-100-prozent-remote",
+      "city": "Frankfurt a. M. ",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-28T23:29:15.000Z",
+      "summary": "Full Stack Angular/TypeScript Entwickler (Spring Boot, Kotlin, GitLab CI/CD) (m/w/d) - 100% Remote Wir suchen im Auftrag unseres Kunden nach einem freiberuflichen Experten (m/w/d) für folgendes Projekt: Full Stack Angular/TypeScript Entwickler (Spring Boot, Kotlin, GitLab CI/CD) ",
+      "durationMonths": 24,
+      "durationEvidence": "date range: 18.01.2027 → 31.12.2028",
+      "careerUrl": "https://www.google.com/search?q=iSAX%20Consulting%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "TypeScript"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-brillio-consultant-r01575749",
+      "title": "Consultant - R01575749",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/brillio/jobs/consultant-r01575749",
+      "applyUrl": "https://himalayas.app/companies/brillio/jobs/consultant-r01575749?utm_source=api",
+      "company": "Brillio",
+      "publicPay": null,
+      "postedAt": "2026-12-28T19:22:20.000Z",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Consultant Primary Skills AWS DevOps Job requirements We're seeking a Senior DevOps Engineer to join Infrastructure Engineering, the team that owns the platform our product engineers build and ship on. We're standardizing two things this year: how code gets to production, and how",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "DevOps",
+        "SRE",
+        "CI/CD",
+        "IT infrastructure"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "DevOps",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SRE",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "IT infrastructure",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-hyplus-technology-gmbh-data-engineer",
+      "title": "Data Engineer",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/data-engineer",
+      "applyUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/data-engineer?utm_source=api",
+      "company": "HyPlus Technology GmbH",
+      "publicPay": null,
+      "postedAt": "2026-12-28T19:07:12.000Z",
+      "country": "Romania",
+      "countryCodes": [
+        "RO"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "About Us HyPlus is your partner in digital transformation. Together with our clients, we develop their digital DNA in a structured, collaborative manner, with a clear focus on delivering sustainable value. We support companies throughout their entire digital journey, from require",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Data engineering",
+        "Generative AI",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "CI/CD",
+        "Databricks",
+        "Snowflake",
+        "Spark"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data engineering",
+          "source": "title"
+        },
+        {
+          "skill": "Generative AI",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AWS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Google Cloud",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Kubernetes",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Docker",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Terraform",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Databricks",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Snowflake",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Spark",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:hyand",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Freelance wording",
+      "careerUrl": "https://careers.hyplus-group.com/o/data-engineer-4",
+      "locationLinks": {
+        "RO": "https://careers.hyplus-group.com/o/data-engineer-4"
+      }
+    },
+    {
+      "id": "himalayas-hyplus-technology-gmbh-senior-data-scientist",
+      "title": "Senior Data Scientist",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/senior-data-scientist",
+      "applyUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/senior-data-scientist?utm_source=api",
+      "company": "HyPlus Technology GmbH",
+      "publicPay": null,
+      "postedAt": "2026-12-28T19:06:22.000Z",
+      "country": "Romania",
+      "countryCodes": [
+        "RO"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "HyPlus is your partner in digital transformation. Together with our clients, we develop their digital DNA in a structured, collaborative manner, with a clear focus on delivering sustainable value. We support companies throughout their entire digital journey, from requirements ana",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Data science",
+        "Generative AI",
+        "LLM",
+        "Computer vision",
+        "NLP",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "CI/CD",
+        "Databricks",
+        "Spark",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        },
+        {
+          "skill": "Generative AI",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Computer vision",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "NLP",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AWS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Google Cloud",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Databricks",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Spark",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:hyand",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Freelance wording",
+      "careerUrl": "https://careers.hyplus-group.com/o/senior-data-scientist-mwd-2",
+      "locationLinks": {
+        "RO": "https://careers.hyplus-group.com/o/senior-data-scientist-mwd-2"
+      }
+    },
+    {
+      "id": "himalayas-hyplus-technology-gmbh-senior-data-engineer",
+      "title": "Senior Data Engineer",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/senior-data-engineer",
+      "applyUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/senior-data-engineer?utm_source=api",
+      "company": "HyPlus Technology GmbH",
+      "publicPay": null,
+      "postedAt": "2026-12-28T18:55:33.000Z",
+      "country": "Romania",
+      "countryCodes": [
+        "RO"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "About Us HyPlus is your partner in digital transformation. Together with our clients, we develop their digital DNA in a structured, collaborative manner, with a clear focus on delivering sustainable value. We support companies throughout their entire digital journey, from require",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Data engineering",
+        "Generative AI",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "CI/CD",
+        "SQL",
+        "Python",
+        "Java",
+        "Scala",
+        "SAP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data engineering",
+          "source": "title"
+        },
+        {
+          "skill": "Generative AI",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Kubernetes",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Docker",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Terraform",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Java",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Scala",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SAP",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:hyand",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Freelance wording",
+      "careerUrl": "https://careers.hyplus-group.com/o/senior-data-engineer",
+      "locationLinks": {
+        "RO": "https://careers.hyplus-group.com/o/senior-data-engineer"
+      }
+    },
+    {
+      "id": "himalayas-hyplus-technology-gmbh-data-analyst",
+      "title": "Data Analyst",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/data-analyst",
+      "applyUrl": "https://himalayas.app/companies/hyplus-technology-gmbh/jobs/data-analyst?utm_source=api",
+      "company": "HyPlus Technology GmbH",
+      "publicPay": null,
+      "postedAt": "2026-12-28T18:53:30.000Z",
+      "country": "Romania",
+      "countryCodes": [
+        "RO"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "About Us HyPlus is your partner in digital transformation. Together with our clients, we develop their digital DNA in a structured, collaborative manner, with a clear focus on delivering sustainable value. We support companies throughout their entire digital journey, from require",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Generative AI",
+        "Machine learning",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "CI/CD",
+        "Databricks",
+        "Snowflake",
+        "dbt",
+        "SQL",
+        "Power BI",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Generative AI",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Machine learning",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AWS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Google Cloud",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Databricks",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Snowflake",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "dbt",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Power BI",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
+      "careerBoard": "recruitee:hyand",
+      "careerProvider": "recruitee",
+      "careerEvidence": "Freelance wording",
+      "careerUrl": "https://careers.hyplus-group.com/o/data-analyst",
+      "locationLinks": {
+        "RO": "https://careers.hyplus-group.com/o/data-analyst"
+      }
+    },
+    {
+      "id": "himalayas-bateman-collective-operations-specialist-ai-automation-specialist-ai-data-engineer",
+      "title": "Operations Specialist / AI Automation Specialist / AI Data Engineer",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/bateman-collective/jobs/operations-specialist-ai-automation-specialist-ai-data-engineer",
+      "applyUrl": "https://himalayas.app/companies/bateman-collective/jobs/operations-specialist-ai-automation-specialist-ai-data-engineer?utm_source=api",
+      "company": "Bateman Collective",
+      "publicPay": null,
+      "postedAt": "2026-12-28T18:45:47.000Z",
+      "country": "South Africa",
+      "countryCodes": [
+        "ZA"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "About Bateman Collective Bateman Collective is a fast-growing digital marketing agency specializing in direct-to-seller marketing for real estate investors. We connect investors with homeowners facing challenges such as foreclosure, inherited property, damaged homes and relocatio",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Data engineering",
+        "LLM",
+        "n8n",
+        "AWS",
+        "SQL"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data engineering",
+          "source": "title"
+        },
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "n8n",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AWS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "himalayas-360dialog-junior-software-engineer-remote",
       "title": "Junior Software Engineer | Remote",
       "portal": "Himalayas",
@@ -497,92 +1103,6 @@
         "hybridRemote": false
       },
       "engagementType": "freelance"
-    },
-    {
-      "id": "himalayas-wintermeyer-ventures-coding-expert-ai-trainer-2107974704",
-      "title": "Coding Expert, AI Trainer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer-2107974704",
-      "applyUrl": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer-2107974704?utm_source=api",
-      "company": "Wintermeyer Ventures",
-      "publicPay": "USD 35–59 / hour",
-      "postedAt": "2026-12-27T13:39:33.000Z",
-      "country": "Romania",
-      "countryCodes": [
-        "RO"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "About the Role Help evaluate and improve AI coding agents by reviewing their work against realistic software engineering tasks. You will use your engineering experience to create tasks, assess solutions, and explain where agents succeed or fall short. What You'll Do Turn problems",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "TypeScript",
-        "Python",
-        "Java"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "TypeScript",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Java",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-wintermeyer-ventures-coding-expert-ai-trainer",
-      "title": "Coding Expert, AI Trainer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer",
-      "applyUrl": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer?utm_source=api",
-      "company": "Wintermeyer Ventures",
-      "publicPay": "USD 38–65 / hour",
-      "postedAt": "2026-12-26T20:56:11.000Z",
-      "country": "Poland",
-      "countryCodes": [
-        "PL"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "About the Role Help evaluate and improve AI coding agents by turning real engineering problems into realistic tasks and reviewing agent-generated code. Your technical judgment and clear written reasoning will help identify bugs, edge cases, and other weaknesses. What You'll Do Tu",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "TypeScript",
-        "Python",
-        "Java"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "TypeScript",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Java",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
       "id": "himalayas-icorepioneer-asp-net-developer",
@@ -3214,39 +3734,6 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
-      "id": "himalayas-develcode-informatica-ltda-220-desenvolvedor-a-net-backend-e-apis",
-      "title": "220 - Desenvolvedor(a) .NET | Backend e APIs",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/develcode-informatica-ltda/jobs/220-desenvolvedor-a-net-backend-e-apis",
-      "applyUrl": "https://himalayas.app/companies/develcode-informatica-ltda/jobs/220-desenvolvedor-a-net-backend-e-apis?utm_source=api",
-      "company": "DEVELCODE INFORMATICA LTDA",
-      "publicPay": null,
-      "postedAt": "2026-12-24T07:33:18.000Z",
-      "country": "Brazil",
-      "countryCodes": [
-        "BR"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Muito prazer, nós somos as pessoas da Develcode! Somos uma empresa de tecnologia com mais de uma década de história, reconhecida como GPTW (Great Place to Work), e movida por um propósito: entregar soluções de software inovadoras que transformam negócios e pessoas . Aqui, valoriz",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        ".NET"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": ".NET",
-          "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
       "id": "himalayas-coopers-iet-data-engineer-azure-databricks-data-lakehouse",
       "title": "Data Engineer – Azure Databricks / Data Lakehouse",
       "portal": "Himalayas",
@@ -3793,6 +4280,52 @@
       "careerUrl": "https://8westconsulting.recruitee.com/o/senior-net-developer",
       "locationLinks": {
         "IE": "https://8westconsulting.recruitee.com/o/senior-net-developer"
+      }
+    },
+    {
+      "id": "career-breezy-https://test-yantra-eu-2.breezy.hr/p/1f7964bf268501-python-developer-azure-devops",
+      "title": "Python Developer/Azure DevOps",
+      "company": "TestYantra Software Solutions",
+      "portal": "Career page",
+      "portalUrl": "https://test-yantra-eu-2.breezy.hr/p/1f7964bf268501-python-developer-azure-devops",
+      "careerBoard": "breezy:test-yantra-eu-2",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "breezy",
+      "postedAt": "2026-12-23T10:53:46.025000+00:00",
+      "country": "Netherlands",
+      "countryCodes": [
+        "NL"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Azure",
+        "DevOps",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Azure",
+          "source": "title"
+        },
+        {
+          "skill": "DevOps",
+          "source": "title"
+        },
+        {
+          "skill": "Python",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "NL": "https://test-yantra-eu-2.breezy.hr/p/1f7964bf268501-python-developer-azure-devops"
       }
     },
     {
@@ -5278,6 +5811,42 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-breezy-https://test-yantra-eu-2.breezy.hr/p/5a6d93b9e97c01-sr-platform-engineer-azure",
+      "title": "Sr. Platform Engineer - Azure",
+      "company": "TestYantra Software Solutions",
+      "portal": "Career page",
+      "portalUrl": "https://test-yantra-eu-2.breezy.hr/p/5a6d93b9e97c01-sr-platform-engineer-azure",
+      "careerBoard": "breezy:test-yantra-eu-2",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "breezy",
+      "postedAt": "2026-12-22T12:03:08.436000+00:00",
+      "country": "United Kingdom",
+      "countryCodes": [
+        "GB"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Azure"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Azure",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "GB": "https://test-yantra-eu-2.breezy.hr/p/5a6d93b9e97c01-sr-platform-engineer-azure"
+      }
+    },
+    {
       "id": "himalayas-loadsmart-senior-front-end-engineer-vue-js-typescript-remote-brazil",
       "title": "Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)",
       "portal": "Himalayas",
@@ -6336,64 +6905,6 @@
         {
           "skill": "ServiceNow",
           "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-the-cool-company-ai-ml-engineer",
-      "title": "AI/ML Engineer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/the-cool-company/jobs/ai-ml-engineer",
-      "applyUrl": "https://himalayas.app/companies/the-cool-company/jobs/ai-ml-engineer?utm_source=api",
-      "company": "The COOL Company",
-      "publicPay": null,
-      "postedAt": "2026-12-20T22:20:27.000Z",
-      "country": "Ethiopia",
-      "countryCodes": [
-        "ET"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "About COOL AI COOL AI is a global leader in AI-powered advertising technology. We help brands, agencies and publishers make advertising simpler and perform better. Our platform, COOL AI, brings creative generation, media activation, optimization and attribution together in one sy",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Machine learning",
-        "AI agents",
-        "SQL",
-        "Python",
-        "Data science",
-        "Software engineering"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Machine learning",
-          "source": "title"
-        },
-        {
-          "skill": "AI agents",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "SQL",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Data science",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Software engineering",
-          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -7476,86 +7987,6 @@
         },
         {
           "skill": "Software engineering",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-zealogics-devops-lead",
-      "title": "Devops Lead",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/zealogics/jobs/devops-lead",
-      "applyUrl": "https://himalayas.app/companies/zealogics/jobs/devops-lead?utm_source=api",
-      "company": "Zealogics",
-      "publicPay": "USD 75–85 / hour",
-      "postedAt": "2026-12-19T21:44:29.000Z",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Job Description – Senior DevOps Lead Job Location: Remote Duration: 12 Month+ Position Overview Highly experienced Senior DevOps Lead to drive the design, implementation, and continuous improvement of enterprise DevOps practices across cloud-native and hybrid environments. This i",
-      "durationMonths": 12,
-      "durationEvidence": "Duration: 12 Month",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "DevOps",
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "Linux",
-        "GitHub Actions",
-        "CI/CD",
-        "Python"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "DevOps",
-          "source": "title"
-        },
-        {
-          "skill": "AWS",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Azure",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Kubernetes",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Docker",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Terraform",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Linux",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "GitHub Actions",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "CI/CD",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
           "source": "responsibilities or requirements"
         }
       ],
@@ -8759,59 +9190,6 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
-      "id": "himalayas-bonapolia-senior-data-science-engineer",
-      "title": "Senior Data Science Engineer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/bonapolia/jobs/senior-data-science-engineer",
-      "applyUrl": "https://himalayas.app/companies/bonapolia/jobs/senior-data-science-engineer?utm_source=api",
-      "company": "Bonapolia",
-      "publicPay": null,
-      "postedAt": "2026-12-18T13:49:57.000Z",
-      "country": "Poland",
-      "countryCodes": [
-        "PL"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "We are looking for a Senior Data Science Engineer Language Proficiency: Upper-Intermediate Employment type: Full time Candidate Location: Poland Working Time Zone: CET Start: January 11, 2027 Planned Work Duration: 14 weeks, until mid-April 2027 👥 Customer Description: A leading",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Data science",
-        "LLM",
-        "AI agents",
-        "LangGraph",
-        "Databricks"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Data science",
-          "source": "title"
-        },
-        {
-          "skill": "LLM",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "AI agents",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "LangGraph",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Databricks",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
       "id": "himalayas-almaviva-front-end-developer-remote-from-eu-deadline-08-01-27",
       "title": "Front End Developer - remote from EU - Deadline 08/01/27",
       "portal": "Himalayas",
@@ -9183,6 +9561,42 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "career-breezy-https://test-yantra-eu-2.breezy.hr/p/1a843c3ccdfb01-full-stack-aws-engineer",
+      "title": "Full Stack / AWS Engineer",
+      "company": "TestYantra Software Solutions",
+      "portal": "Career page",
+      "portalUrl": "https://test-yantra-eu-2.breezy.hr/p/1a843c3ccdfb01-full-stack-aws-engineer",
+      "careerBoard": "breezy:test-yantra-eu-2",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "breezy",
+      "postedAt": "2026-12-18T12:09:27.566000+00:00",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "AWS"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "AWS",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "US": "https://test-yantra-eu-2.breezy.hr/p/1a843c3ccdfb01-full-stack-aws-engineer"
+      }
+    },
+    {
       "id": "himalayas-confisa-international-group-principal-data-architect",
       "title": "Principal Data Architect",
       "portal": "Himalayas",
@@ -9239,6 +9653,47 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-recruitee-https://infomedijidoo.recruitee.com/o/engineering-manager-content-processing-media-platform",
+      "title": "Engineering Manager - Content Processing & Media Platform",
+      "company": "INFOMEDIJI d.o.o.",
+      "portal": "Career page",
+      "portalUrl": "https://infomedijidoo.recruitee.com/o/engineering-manager-content-processing-media-platform",
+      "careerBoard": "recruitee:infomedijidoo",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "recruitee",
+      "postedAt": "2026-12-18T10:47:02+00:00",
+      "country": "Georgia",
+      "countryCodes": [
+        "GE"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Engineering management",
+        "Go"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Engineering management",
+          "source": "title"
+        },
+        {
+          "skill": "Go",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "GE": "https://infomedijidoo.recruitee.com/o/engineering-manager-content-processing-media-platform"
+      }
     },
     {
       "id": "himalayas-sybilla-technologies-cybersecurity-expert-full-or-part-time",
@@ -10175,6 +10630,42 @@
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-workable-https://apply.workable.com/j/3D61A9A60D",
+      "title": "SAP SD Consultant / DBM - Automotive",
+      "company": "SSC HR Solutions",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/3D61A9A60D",
+      "careerBoard": "workable:ssc-hr",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-17T00:00:00+00:00",
+      "country": "Egypt",
+      "countryCodes": [
+        "EG"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "SAP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "SAP",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "EG": "https://apply.workable.com/j/3D61A9A60D"
+      }
     },
     {
       "id": "remotejobs-f0c3f4e6-6977-4ca0-9b25-524bc766b166",
@@ -13857,6 +14348,54 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "himalayas-dataxstream-platform-internal-systems-engineer-latam",
+      "title": "Platform & Internal Systems Engineer - LATAM",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/dataxstream/jobs/platform-internal-systems-engineer-latam",
+      "applyUrl": "https://himalayas.app/companies/dataxstream/jobs/platform-internal-systems-engineer-latam?utm_source=api",
+      "company": "DataXstream",
+      "publicPay": null,
+      "postedAt": "2026-12-10T10:57:39.000Z",
+      "country": "Argentina",
+      "countryCodes": [
+        "AR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Based in Williamsburg, VA, DataXstream stands as a proud and dedicated SAP partner with over two decades of experience. We are relentlessly focused on innovating, rebuilding, and perfecting the most robust and user-friendly Order Management software available for the SAP ecosyste",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Azure",
+        "Kubernetes",
+        "CI/CD",
+        "SAP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Kubernetes",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SAP",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "career-breezy-https://cvedia.breezy.hr/p/6c3db5d0f390-agentic-ai-engineer-computer-vision-remote",
       "title": "Agentic AI Engineer (Computer Vision) - Remote",
       "company": "CVEDIA",
@@ -14171,6 +14710,44 @@
         "PY": "https://apply.workable.com/j/81A25EBF70",
         "CO": "https://apply.workable.com/j/81A25EBF70",
         "PE": "https://apply.workable.com/j/81A25EBF70"
+      }
+    },
+    {
+      "id": "career-workable-https://apply.workable.com/j/D353328D89",
+      "title": "Software Engineer - Gameplay and Systems",
+      "company": "Keywords Studios",
+      "portal": "Career page",
+      "portalUrl": "https://apply.workable.com/j/D353328D89",
+      "careerBoard": "workable:keywords-intl1",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "workable",
+      "postedAt": "2026-12-10T00:00:00+00:00",
+      "country": "Malaysia",
+      "countryCodes": [
+        "MY",
+        "SG"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "MY": "https://apply.workable.com/j/D353328D89",
+        "SG": "https://apply.workable.com/j/D353328D89"
       }
     },
     {
@@ -21311,6 +21888,42 @@
       }
     },
     {
+      "id": "career-recruitee-https://infomedijidoo.recruitee.com/o/qa-engineer-web-team",
+      "title": "QA Engineer (Web Team)",
+      "company": "INFOMEDIJI d.o.o.",
+      "portal": "Career page",
+      "portalUrl": "https://infomedijidoo.recruitee.com/o/qa-engineer-web-team",
+      "careerBoard": "recruitee:infomedijidoo",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "recruitee",
+      "postedAt": "2026-11-26T07:08:09+00:00",
+      "country": "Georgia",
+      "countryCodes": [
+        "GE"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "Playwright"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Playwright",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "GE": "https://infomedijidoo.recruitee.com/o/qa-engineer-web-team"
+      }
+    },
+    {
       "id": "career-ashby-https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35",
       "title": "AI Product Engineer",
       "company": "3Y Health",
@@ -23247,6 +23860,46 @@
       "engagementType": "freelance"
     },
     {
+      "id": "freelancermap-3089834",
+      "title": "FEL270108P7A1: Energy Market Analyst (Power BI, Python, Data Analytics)",
+      "company": "joyIT Recruiting GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/fel270108p7a1-energy-market-analyst-power-bi-python-data-analytics",
+      "city": "Brussels",
+      "country": "Belgium",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-23T16:05:21.000Z",
+      "summary": "FEL270108P7A1: Energy Market Analyst (Power BI, Python, Data Analytics) An international company in the energy sector is looking for an Energy Market Analyst. You will develop a quantitative view of the electricity market by analysing data, identifying trends and patterns, assess",
+      "durationMonths": 11,
+      "durationEvidence": "11 months",
+      "careerUrl": "https://www.google.com/search?q=joyIT%20Recruiting%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
       "id": "freelancermap-3089807",
       "title": "Softwarearchitekt (m/w/d) für Microservice-Plattform mit Java, Spring Boot, Angular und Kafka",
       "company": "i2b pro GmbH",
@@ -24015,7 +24668,7 @@
       "remote": false,
       "remoteJob": false,
       "hybridRemote": false,
-      "postedAt": "2026-12-28T18:01:10.000Z",
+      "postedAt": "2026-12-29T02:00:59.000Z",
       "summary": "Projekt-Nr. 1086659 - Java Entwickler (m/w/d) Ragnar&ouml;k ist ein Projekt zur Anbindung eines neuen Custodians / WP-Verwahrers mit der sp&auml;teren Migration aller WP-Best&auml;nde vom heutigen Verwahrer. Aufgabe: Technische Umsetzung Anforderungen: Java Cloud native Domain & ",
       "durationMonths": 3,
       "durationEvidence": "3 monate",
@@ -24413,19 +25066,21 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3090093",
-      "title": "Data Engineer - GCP - Contract Opportunity - Outside IR35",
-      "company": "Lawrence Harvey Group",
+      "id": "freelancermap-3089757",
+      "title": "Senior Software Developer",
+      "company": "Data Careers",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/data-engineer-gcp-contract-opportunity-outside-ir35-3090093",
+      "portalUrl": "https://www.freelancermap.com/project/senior-software-developer-3089757",
       "city": "London",
       "country": "United Kingdom",
       "remote": true,
       "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-28T08:53:07.000Z",
-      "summary": "Data Engineer - GCP - Contract Opportunity - Outside IR35 I am currently supporting a UK public sector programme looking for two experienced Data Engineering professionals with strong GCP expertise and automotive or transport industry experience. Role 1: Lead Data Engineer & Comp",
-      "careerUrl": "https://www.google.com/search?q=Lawrence%20Harvey%20Group%20official%20website%20OR%20karriere%20OR%20careers",
+      "postedAt": "2026-12-23T13:06:47.000Z",
+      "summary": "Senior Software Developer Python/Django Software Developer Active SC Clearance Required (Active within the past 12 months) | 5+ Years\\' Experience | Public Sector | Python/Django Experience £400 3 - 6 month contract Fully Remote The Opportunity We are seeking an experienced Pytho",
+      "durationMonths": 6,
+      "durationEvidence": "6 month contract",
+      "careerUrl": "https://www.google.com/search?q=Data%20Careers%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantRestricted",
       "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
       "eligibilityRestrictions": [
