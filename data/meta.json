@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulUpdate": "2026-12-29T19:59:03.219Z",
+  "lastSuccessfulUpdate": "2026-12-30T06:29:01.284Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
@@ -147,8 +147,8 @@
   },
   "counts": {
     "actionableConfirmed": 0,
-    "relevantNeedsVerification": 385,
-    "relevantRestricted": 10
+    "relevantNeedsVerification": 396,
+    "relevantRestricted": 12
   },
   "discovery": {
     "countries": {
@@ -627,27 +627,27 @@
     },
     "coverage": {
       "RemoteJobs.org": {
-        "pages": 13,
-        "downloaded": 506,
+        "pages": 14,
+        "downloaded": 511,
         "capped": 0,
         "failed": 0
       },
       "Himalayas": {
-        "pages": 38,
-        "downloaded": 752,
-        "capped": 36,
-        "failed": 1
+        "pages": 39,
+        "downloaded": 773,
+        "capped": 37,
+        "failed": 0
       }
     }
   },
   "careers": {
-    "cycle": 3,
-    "scheduled": 713,
-    "succeeded": 712,
-    "failed": 1,
+    "cycle": 4,
+    "scheduled": 724,
+    "succeeded": 724,
+    "failed": 0,
     "watchChecked": 42,
-    "vacancies": 23050,
-    "empty": 40,
+    "vacancies": 21423,
+    "empty": 43,
     "activeBoards": 2613,
     "watchBoards": 1049,
     "platforms": 15,
