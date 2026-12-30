@@ -2,6 +2,509 @@
   "actionableConfirmed": [],
   "relevantNeedsVerification": [
     {
+      "id": "himalayas-blink-interactive-inc-senior-ux-engineer",
+      "title": "Senior UX Engineer",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer",
+      "applyUrl": "https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-engineer?utm_source=api",
+      "company": "Blink Interactive, Inc.",
+      "publicPay": "USD 165,000–185,000 / year",
+      "postedAt": "2026-12-30T19:05:18.000Z",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Blink is the user experience firm for the world’s leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, d",
+      "durationMonths": 6,
+      "durationEvidence": "Duration: 6 months",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Software engineering"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Software engineering",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-grow-up-hr-senior-snowflake-engineer-remoto",
+      "title": "Senior Snowflake Engineer - Remoto",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/grow-up-hr/jobs/senior-snowflake-engineer-remoto",
+      "applyUrl": "https://himalayas.app/companies/grow-up-hr/jobs/senior-snowflake-engineer-remoto?utm_source=api",
+      "company": "Grow UP HR",
+      "publicPay": null,
+      "postedAt": "2026-12-30T17:10:45.000Z",
+      "country": "Anguilla, Argentina +31",
+      "countryCodes": [
+        "AI",
+        "AR",
+        "AW",
+        "BB",
+        "BM",
+        "BO",
+        "BR",
+        "BS",
+        "BZ",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DM",
+        "DO",
+        "EC",
+        "GD",
+        "GT",
+        "GY",
+        "HN",
+        "HT",
+        "JM",
+        "KY",
+        "MX",
+        "NI",
+        "PA",
+        "PE",
+        "PR",
+        "PY",
+        "SR",
+        "SV",
+        "UY",
+        "VE"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "We're looking for Senior Snowflake Engineers to join the firm's data engineering team. You will design, build and optimize data pipelines and data models on Snowflake that support investment, operations and reporting teams. The team is led from the UK, and you will work closely w",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Snowflake",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Data engineering",
+        "dbt",
+        "Airflow",
+        "SQL",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Snowflake",
+          "source": "title"
+        },
+        {
+          "skill": "AWS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Azure",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Google Cloud",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data engineering",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "dbt",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Airflow",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-nagro-credito-agro-senior-data-scientist",
+      "title": "Senior Data Scientist",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/nagro-credito-agro/jobs/senior-data-scientist",
+      "applyUrl": "https://himalayas.app/companies/nagro-credito-agro/jobs/senior-data-scientist?utm_source=api",
+      "company": "Nagro Crédito Agro",
+      "publicPay": null,
+      "postedAt": "2026-12-30T14:58:42.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Sobre a empresa: Somos a AgRisk, a infraestrutura completa para toda a jornada de crédito do agronegócio, com um motor de decisão alimentado por mais de 30 módulos de análise. Há 9 anos conectamos dados, tecnologia e governança para que instituições tomem decisões de crédito mais",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Data science"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Data science",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "career-recruitee-https://infomedijidoo.recruitee.com/o/mobile-product-engineer",
+      "title": "Mobile Product Engineer",
+      "company": "INFOMEDIJI d.o.o.",
+      "portal": "Career page",
+      "portalUrl": "https://infomedijidoo.recruitee.com/o/mobile-product-engineer",
+      "careerBoard": "recruitee:infomedijidoo",
+      "careerEvidence": "Contract listing",
+      "careerProvider": "recruitee",
+      "postedAt": "2026-12-30T14:43:44+00:00",
+      "country": "Serbia",
+      "countryCodes": [
+        "RS"
+      ],
+      "indiaAllowed": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "publicPay": null,
+      "matchedSkills": [
+        "SQL",
+        ".NET",
+        "C#"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": ".NET",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "C#",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
+      "engagementType": "contract",
+      "trustGateCode": "career_contract",
+      "locationLinks": {
+        "RS": "https://infomedijidoo.recruitee.com/o/mobile-product-engineer"
+      }
+    },
+    {
+      "id": "freelancermap-3090360",
+      "title": "Java-Spring-Entwickler (m/w/d) für langfristiges Projekt, remote, freiberuflich oder angestellt",
+      "company": "kaliber5 GmbH",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/java-spring-entwickler-m-w-d-fuer-langfristiges-projekt-remote-freiberuflich-oder-angestellt",
+      "city": "Hamburg",
+      "country": "Germany",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "postedAt": "2026-12-30T13:10:15.000Z",
+      "summary": "Java-Spring-Entwickler (m/w/d) für langfristiges Projekt, remote, freiberuflich oder angestellt Für ein mehrjähriges Projekt suchen wir eine erfahrene Java-Kraft, die bestehende Webanwendungen wartet und weiterentwickelt. Der Start ist im Frühjahr 2027 geplant. Wichtig vorab: Die",
+      "careerUrl": "https://www.google.com/search?q=kaliber5%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Missing evidence that remote work from India is permitted",
+      "trustGateCode": "location_unknown",
+      "eligibilityRestrictions": [
+        {
+          "code": "language_german",
+          "label": "German project language required"
+        }
+      ],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": false,
+          "source": "incidental"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "himalayas-rtb-house-software-ai-factory-lead",
+      "title": "Software AI Factory Lead",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/rtb-house/jobs/software-ai-factory-lead",
+      "applyUrl": "https://himalayas.app/companies/rtb-house/jobs/software-ai-factory-lead?utm_source=api",
+      "company": "RTB House",
+      "publicPay": null,
+      "postedAt": "2026-12-30T12:29:51.000Z",
+      "country": "Poland",
+      "countryCodes": [
+        "PL"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Location: [Poland] We Are: RTB House is a next-generation performance demand-side platform (DSP) that uses proprietary Deep Learning AI algorithms to help brands grow. The company is the market leader in driving performance using Deep Learning across the entire purchase funnel. F",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "LLM",
+        "AI agents",
+        "MCP"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "AI agents",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MCP",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-premiersoft-desenvolvedor-full-stack-senior-react-react-native-e-node-remoto",
+      "title": "Desenvolvedor Full Stack Sênior (React, React Native e Node) | Remoto",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/premiersoft/jobs/desenvolvedor-full-stack-senior-react-react-native-e-node-remoto",
+      "applyUrl": "https://himalayas.app/companies/premiersoft/jobs/desenvolvedor-full-stack-senior-react-react-native-e-node-remoto?utm_source=api",
+      "company": "Premiersoft",
+      "publicPay": null,
+      "postedAt": "2026-12-30T11:16:51.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Na Premiersoft , transformamos desafios em soluções reais! Com mais de uma década de atuação em desenvolvimento, somos movidos por um propósito claro: criar experiências tecnológicas que impulsionam negócios e aceleram a transformação dos nossos clientes. Nosso time, formado por ",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "React",
+        "React Native"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "React",
+          "source": "title"
+        },
+        {
+          "skill": "React Native",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-madeinweb-devsecops-pleno",
+      "title": "DevSecOps Pleno",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/madeinweb/jobs/devsecops-pleno",
+      "applyUrl": "https://himalayas.app/companies/madeinweb/jobs/devsecops-pleno?utm_source=api",
+      "company": "MadeinWeb",
+      "publicPay": null,
+      "postedAt": "2026-12-30T10:00:23.000Z",
+      "country": "Brazil",
+      "countryCodes": [
+        "BR"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "📍DEVSECOPS PLENO Estamos buscando duas pessoas DevSecOps Plenas para atuar alocadas em um grande cliente, na área de Infraestrutura e Segurança, apoiando a redução contínua de riscos em nuvem, Kubernetes, pipelines e servidores. Você atuará próximo de Infraestrutura, DevOps, Des",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "DevSecOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "DevSecOps",
+          "source": "title"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-miratech-senior-full-stack-java-engineer-cx-domain-3558490895",
+      "title": "Senior Full-Stack Java Engineer (CX domain)",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/miratech/jobs/senior-full-stack-java-engineer-cx-domain-3558490895",
+      "applyUrl": "https://himalayas.app/companies/miratech/jobs/senior-full-stack-java-engineer-cx-domain-3558490895?utm_source=api",
+      "company": "Miratech",
+      "publicPay": null,
+      "postedAt": "2026-12-30T07:49:51.000Z",
+      "country": "United States",
+      "countryCodes": [
+        "US"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "We are looking for a Senior Full-Stack Java Engineer to help build a modern, AI-native contact-center platform for a global financial services client. You'll be part of a core engineering team that is moving routing, IVR workflows and contact-center logic out of vendor platforms ",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "Java",
+        "Claude",
+        "Kafka",
+        "SQL",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "Spring Boot"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Java",
+          "source": "title"
+        },
+        {
+          "skill": "Claude",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Kafka",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "SQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "PostgreSQL",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "React",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "TypeScript",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Spring Boot",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
+      "id": "himalayas-teramind-c-developer",
+      "title": "C++ Developer",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/teramind/jobs/c-developer",
+      "applyUrl": "https://himalayas.app/companies/teramind/jobs/c-developer?utm_source=api",
+      "company": "Teramind",
+      "publicPay": null,
+      "postedAt": "2026-12-30T07:46:07.000Z",
+      "country": "Romania",
+      "countryCodes": [
+        "RO"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Responsibilities Implement high-quality software security and data protection solutions Research and suggest the best way to implement business requirements Identify improvements in existing architecture and legacy code to continuously refine and evolve the product Enhance softwa",
+      "indiaAllowed": false,
+      "globalLead": true,
+      "matchedSkills": [
+        "C++",
+        "AWS",
+        "Rust",
+        "Go",
+        "Windows"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "C++",
+          "source": "title"
+        },
+        {
+          "skill": "AWS",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Rust",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Go",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Windows",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "himalayas-grupo-h-w-publishing-desenvolvedor-a-backend-senior-golang-sistemas-de-pagamentos",
       "title": "Desenvolvedor(a) Backend Sênior (Golang) | Sistemas de Pagamentos",
       "portal": "Himalayas",
@@ -416,15 +919,7 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
-      "careerBoard": "smartrecruiters:miratech1",
-      "careerProvider": "smartrecruiters",
-      "careerEvidence": "Contract listing",
-      "careerUrl": "https://jobs.smartrecruiters.com/Miratech1/744000169260836",
-      "locationLinks": {
-        "CA": "https://jobs.smartrecruiters.com/Miratech1/744000169260836",
-        "US": "https://jobs.smartrecruiters.com/Miratech1/744000169260914"
-      }
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
       "id": "himalayas-heady-technologies-freelance-contract-technical-lead",
@@ -2400,11 +2895,11 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
-      "id": "himalayas-re-partners-full-stack-engineer-frontend-leaning-1559005491",
+      "id": "remotejobs-5c493d83-c1b5-405d-a9e4-67b6da8f6f86",
       "title": "Full Stack Engineer (Frontend-Leaning)",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/re-partners/jobs/full-stack-engineer-frontend-leaning-1559005491",
-      "applyUrl": "https://himalayas.app/companies/re-partners/jobs/full-stack-engineer-frontend-leaning-1559005491?utm_source=api",
+      "portal": "RemoteJobs.org",
+      "portalUrl": "https://remotejobs.org/remote-jobs/full-stack-engineer-frontend-leaning-re-partners-f414341809fb4374b646043c4d66d0a7",
+      "applyUrl": "https://remotejobs.org/remote-jobs/full-stack-engineer-frontend-leaning-re-partners-f414341809fb4374b646043c4d66d0a7",
       "company": "RE Partners",
       "publicPay": null,
       "postedAt": "2026-12-25T19:32:48.000Z",
@@ -2416,7 +2911,7 @@
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "summary": "Hello from RE Partners ! Who We Are: We are a fast growing business and technology consultant company co-founded in 2019. We offer a custom-tailored, white-glove engineering service fit for our clients, because a digital transformation is more than just technology. With a success",
+      "summary": "Hello from RE Partners! Who We Are: We are a fast growing business and technology consultant company co-founded in 2019. We offer a custom-tailored, white-glove engineering service fit for our clients, because a digital transformation is more than just technology. With a successf",
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
@@ -2591,11 +3086,11 @@
       }
     },
     {
-      "id": "himalayas-re-partners-full-stack-engineer-frontend-leaning",
+      "id": "remotejobs-3cc56b3f-4a33-477c-a8fa-72deb0b2bf07",
       "title": "Full Stack Engineer (Frontend-Leaning)",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/re-partners/jobs/full-stack-engineer-frontend-leaning",
-      "applyUrl": "https://himalayas.app/companies/re-partners/jobs/full-stack-engineer-frontend-leaning?utm_source=api",
+      "portal": "RemoteJobs.org",
+      "portalUrl": "https://remotejobs.org/remote-jobs/full-stack-engineer-frontend-leaning-re-partners",
+      "applyUrl": "https://remotejobs.org/remote-jobs/full-stack-engineer-frontend-leaning-re-partners",
       "company": "RE Partners",
       "publicPay": null,
       "postedAt": "2026-12-25T12:09:25.000Z",
@@ -2607,7 +3102,7 @@
       "remote": true,
       "remoteJob": true,
       "hybridRemote": false,
-      "summary": "Hello from RE Partners ! Who We Are: We are a fast growing business and technology consultant company co-founded in 2019. We offer a custom-tailored, white-glove engineering service fit for our clients, because a digital transformation is more than just technology. With a success",
+      "summary": "Hello from RE Partners! Who We Are: We are a fast growing business and technology consultant company co-founded in 2019. We offer a custom-tailored, white-glove engineering service fit for our clients, because a digital transformation is more than just technology. With a successf",
       "indiaAllowed": false,
       "globalLead": true,
       "matchedSkills": [
@@ -2958,74 +3453,6 @@
         {
           "skill": "Software engineering",
           "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-emumba-senior-cloud-operations-engineer",
-      "title": "Senior Cloud Operations Engineer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/emumba/jobs/senior-cloud-operations-engineer",
-      "applyUrl": "https://himalayas.app/companies/emumba/jobs/senior-cloud-operations-engineer?utm_source=api",
-      "company": "Emumba",
-      "publicPay": null,
-      "postedAt": "2026-12-25T01:29:04.000Z",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "We're looking for experienced Senior Cloud Operations Engineers to support the reliability, performance, and availability of enterprise cloud services operating across AWS, Google Cloud Platform (GCP), and Microsoft Azure. In this role, you will work as part of a distributed clou",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "DevOps",
-        "Linux"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "AWS",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Azure",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Google Cloud",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Kubernetes",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Docker",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Terraform",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "DevOps",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Linux",
-          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -3679,74 +4106,6 @@
         {
           "skill": "SAP",
           "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-emumba-cloud-operations-engineer",
-      "title": "Cloud Operations Engineer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/emumba/jobs/cloud-operations-engineer",
-      "applyUrl": "https://himalayas.app/companies/emumba/jobs/cloud-operations-engineer?utm_source=api",
-      "company": "Emumba",
-      "publicPay": null,
-      "postedAt": "2026-12-24T15:20:56.000Z",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "We're looking for skilled Cloud Operations Engineers to support the day-to-day reliability, maintenance, and performance of enterprise cloud services running across AWS, Google Cloud Platform (GCP), and Microsoft Azure. As a Cloud Operations Engineer, you will work closely with d",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "DevOps",
-        "Linux"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "AWS",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Azure",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Google Cloud",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Kubernetes",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Docker",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Terraform",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "DevOps",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Linux",
-          "source": "responsibilities or requirements"
         }
       ],
       "presentationGroup": "relevantNeedsVerification",
@@ -4531,14 +4890,7 @@
       ],
       "presentationGroup": "relevantNeedsVerification",
       "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration",
-      "careerBoard": "smartrecruiters:miratech1",
-      "careerProvider": "smartrecruiters",
-      "careerEvidence": "Contract listing",
-      "careerUrl": "https://jobs.smartrecruiters.com/Miratech1/744000168780638",
-      "locationLinks": {
-        "CA": "https://jobs.smartrecruiters.com/Miratech1/744000168780638"
-      }
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
       "id": "himalayas-bizmoni-corp-ai-engineer-brazil-2179620265",
@@ -5307,79 +5659,6 @@
         },
         {
           "skill": "C#",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-applaudo-data-engineer-gcp-bigquery",
-      "title": "Data Engineer (GCP / BigQuery)",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/applaudo/jobs/data-engineer-gcp-bigquery",
-      "applyUrl": "https://himalayas.app/companies/applaudo/jobs/data-engineer-gcp-bigquery?utm_source=api",
-      "company": "Applaudo",
-      "publicPay": null,
-      "postedAt": "2026-12-23T03:10:45.000Z",
-      "country": "Colombia",
-      "countryCodes": [
-        "CO"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "About You You are an experienced Data Engineer who enjoys building reliable, scalable data pipelines and transforming complex datasets into valuable business insights. You bring strong hands-on expertise in Google BigQuery, SQL, and ETL/ELT processes, with a focus on data quality",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Google Cloud",
-        "Data engineering",
-        "BigQuery",
-        "Claude",
-        "Gemini",
-        "AWS",
-        "Azure",
-        "DevOps",
-        "SQL"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Google Cloud",
-          "source": "title"
-        },
-        {
-          "skill": "Data engineering",
-          "source": "title"
-        },
-        {
-          "skill": "BigQuery",
-          "source": "title"
-        },
-        {
-          "skill": "Claude",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Gemini",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "AWS",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Azure",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "DevOps",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "SQL",
           "source": "responsibilities or requirements"
         }
       ],
@@ -8667,142 +8946,6 @@
         },
         {
           "skill": "Windows",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-mercor-backend-developer-fully-remote-upto-85-hr-8929037697",
-      "title": "Backend Developer - Fully Remote | Upto $85/hr",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697?utm_source=api",
-      "company": "Mercor",
-      "publicPay": "USD 85 / hour",
-      "postedAt": "2026-12-18T23:38:06.000Z",
-      "country": "United Arab Emirates, Albania +97",
-      "countryCodes": [
-        "AE",
-        "AL",
-        "AO",
-        "AR",
-        "AT",
-        "AU",
-        "BD",
-        "BE",
-        "BG",
-        "BH",
-        "BJ",
-        "BO",
-        "BR",
-        "BW",
-        "CA",
-        "CH",
-        "CL",
-        "CO",
-        "CR",
-        "CY",
-        "CZ",
-        "DE",
-        "DK",
-        "DO",
-        "DZ",
-        "EC",
-        "EE",
-        "EG",
-        "ES",
-        "FI",
-        "FR",
-        "GA",
-        "GB",
-        "GH",
-        "GM",
-        "GR",
-        "GT",
-        "GY",
-        "HR",
-        "HU",
-        "ID",
-        "IE",
-        "IL",
-        "IN",
-        "IS",
-        "IT",
-        "JM",
-        "JO",
-        "JP",
-        "KR",
-        "KW",
-        "LK",
-        "LT",
-        "LU",
-        "LV",
-        "MA",
-        "MC",
-        "MG",
-        "MK",
-        "MN",
-        "MT",
-        "MU",
-        "MX",
-        "MY",
-        "MZ",
-        "NA",
-        "NG",
-        "NL",
-        "NO",
-        "NP",
-        "NZ",
-        "OM",
-        "PA",
-        "PE",
-        "PH",
-        "PL",
-        "PT",
-        "PY",
-        "QA",
-        "RO",
-        "RS",
-        "RW",
-        "SA",
-        "SE",
-        "SG",
-        "SI",
-        "SK",
-        "SM",
-        "SN",
-        "SV",
-        "TH",
-        "TN",
-        "TW",
-        "TZ",
-        "US",
-        "UY",
-        "UZ",
-        "VN",
-        "ZA"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Backend Engineer (Coding",
-      "indiaAllowed": true,
-      "globalLead": true,
-      "matchedSkills": [
-        "Claude",
-        "Gemini"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Claude",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Gemini",
           "source": "responsibilities or requirements"
         }
       ],
@@ -13248,131 +13391,6 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
-      "id": "himalayas-massive-rocket-lead-data-engineer-6474960376",
-      "title": "Lead Data Engineer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/massive-rocket/jobs/lead-data-engineer-6474960376",
-      "applyUrl": "https://himalayas.app/companies/massive-rocket/jobs/lead-data-engineer-6474960376?utm_source=api",
-      "company": "Massive Rocket",
-      "publicPay": null,
-      "postedAt": "2026-12-12T04:43:03.000Z",
-      "country": "Andorra, Albania +41",
-      "countryCodes": [
-        "AD",
-        "AL",
-        "AT",
-        "BE",
-        "BG",
-        "BY",
-        "CH",
-        "CY",
-        "CZ",
-        "DE",
-        "DK",
-        "EE",
-        "ES",
-        "FI",
-        "FR",
-        "GB",
-        "GR",
-        "HR",
-        "HU",
-        "IE",
-        "IS",
-        "IT",
-        "LI",
-        "LT",
-        "LU",
-        "LV",
-        "MC",
-        "MD",
-        "ME",
-        "MK",
-        "MT",
-        "NL",
-        "NO",
-        "PL",
-        "PT",
-        "RO",
-        "RS",
-        "SE",
-        "SI",
-        "SK",
-        "SM",
-        "UA",
-        "XK"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Who Are Massive Rocket ? Massive Rocket is a rapidly scaling Braze and Snowflake agency on a mission to transform how digital marketing, product, and engineering teams connect. In just five years, we’ve grown at speed and are now gearing up for our next big milestone: hitting $10",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Data engineering",
-        "AWS",
-        "Azure",
-        "Google Cloud",
-        "Databricks",
-        "Snowflake",
-        "dbt",
-        "SQL",
-        "BigQuery",
-        "Power BI",
-        "Python"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Data engineering",
-          "source": "title"
-        },
-        {
-          "skill": "AWS",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Azure",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Google Cloud",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Databricks",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Snowflake",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "dbt",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "SQL",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "BigQuery",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Power BI",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
       "id": "remotejobs-57273415-aada-4ef0-8b1a-f89278d04a42",
       "title": "AI Trainer: Data Science UK",
       "portal": "RemoteJobs.org",
@@ -13761,83 +13779,6 @@
         },
         {
           "skill": "SQL",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-lifted-an-upwork-company-141608-salesforce-data-cloud-developer",
-      "title": "#141608 - Salesforce Data Cloud Developer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/141608-salesforce-data-cloud-developer",
-      "applyUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/141608-salesforce-data-cloud-developer?utm_source=api",
-      "company": "Lifted (an Upwork Company)",
-      "publicPay": null,
-      "postedAt": "2026-12-11T13:14:58.000Z",
-      "country": "Anguilla, Argentina +33",
-      "countryCodes": [
-        "AI",
-        "AR",
-        "AW",
-        "BB",
-        "BM",
-        "BO",
-        "BR",
-        "BS",
-        "BZ",
-        "CL",
-        "CO",
-        "CR",
-        "CU",
-        "DM",
-        "DO",
-        "EC",
-        "GD",
-        "GT",
-        "GY",
-        "HN",
-        "HT",
-        "IN",
-        "JM",
-        "KY",
-        "MX",
-        "NI",
-        "PA",
-        "PE",
-        "PR",
-        "PY",
-        "SR",
-        "SV",
-        "US",
-        "UY",
-        "VE"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "The contractor joins a dedicated team migrating the quote-to-cash stack from Salesforce CPQ to Salesforce Revenue Cloud as a hands-on Data Cloud developer. The role ingests Revenue Cloud, CRM and billing data into Data Cloud, builds calculated insights, and supports migration dat",
-      "indiaAllowed": true,
-      "globalLead": true,
-      "matchedSkills": [
-        "Salesforce",
-        "SQL",
-        "Agentforce"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Salesforce",
-          "source": "title"
-        },
-        {
-          "skill": "SQL",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Agentforce",
           "source": "responsibilities or requirements"
         }
       ],
@@ -16412,6 +16353,82 @@
       "engagementType": "freelance"
     },
     {
+      "id": "himalayas-turing-dockerfile-data-validation-engineer",
+      "title": "Dockerfile Data Validation Engineer",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/turing/jobs/dockerfile-data-validation-engineer",
+      "applyUrl": "https://himalayas.app/companies/turing/jobs/dockerfile-data-validation-engineer?utm_source=api",
+      "company": "Turing",
+      "publicPay": null,
+      "postedAt": "2026-12-04T15:53:14.000Z",
+      "country": "Bangladesh, Brazil +7",
+      "countryCodes": [
+        "BD",
+        "BR",
+        "EG",
+        "GH",
+        "IN",
+        "KE",
+        "MX",
+        "NG",
+        "PK"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Role Overview We are seeking an engineer responsible for designing, implementing, and maintaining data-validation workflows inside Docker-based build pipelines . This role involves creating and managing Dockerfile labels, metadata standards, and validation scripts that ensure dat",
+      "indiaAllowed": true,
+      "globalLead": true,
+      "matchedSkills": [
+        "LLM",
+        "Machine learning",
+        "MLOps",
+        "Docker",
+        "DevOps",
+        "CI/CD",
+        "Data engineering",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "LLM",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Machine learning",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MLOps",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Docker",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "DevOps",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "CI/CD",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Data engineering",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "remotejobs-fe096b0c-5f88-4940-8cdd-881f637078f8",
       "title": "Servicenow Developer",
       "portal": "RemoteJobs.org",
@@ -16720,6 +16737,72 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
+      "id": "himalayas-alignerr-software-engineer-machine-learning",
+      "title": "Software Engineer - Machine Learning",
+      "portal": "Himalayas",
+      "portalUrl": "https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning",
+      "applyUrl": "https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning?utm_source=api",
+      "company": "Alignerr",
+      "publicPay": null,
+      "postedAt": "2026-12-03T23:59:56.000Z",
+      "country": "Australia, Brazil +7",
+      "countryCodes": [
+        "AU",
+        "BR",
+        "CA",
+        "DE",
+        "GB",
+        "IN",
+        "NL",
+        "PL",
+        "US"
+      ],
+      "worldwide": false,
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": false,
+      "summary": "Software Engineer – Machine Learning (AI Training) About the Role What if your machine learning expertise could directly influence how the most advanced AI systems in the world think, reason, and write code? We're looking for experienced ML engineers to evaluate AI-generated mach",
+      "indiaAllowed": true,
+      "globalLead": true,
+      "matchedSkills": [
+        "Machine learning",
+        "Software engineering",
+        "PyTorch",
+        "TensorFlow",
+        "MLOps",
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "Machine learning",
+          "source": "title"
+        },
+        {
+          "skill": "Software engineering",
+          "source": "title"
+        },
+        {
+          "skill": "PyTorch",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "TensorFlow",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "MLOps",
+          "source": "responsibilities or requirements"
+        },
+        {
+          "skill": "Python",
+          "source": "responsibilities or requirements"
+        }
+      ],
+      "presentationGroup": "relevantNeedsVerification",
+      "engagementType": "contract",
+      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
+    },
+    {
       "id": "himalayas-mwdn-cloud-security-engineer",
       "title": "Cloud Security Engineer",
       "portal": "Himalayas",
@@ -16775,69 +16858,6 @@
         },
         {
           "skill": "DevSecOps",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "himalayas-alignerr-full-stack-engineer",
-      "title": "Full Stack Engineer",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/alignerr/jobs/full-stack-engineer",
-      "applyUrl": "https://himalayas.app/companies/alignerr/jobs/full-stack-engineer?utm_source=api",
-      "company": "Alignerr",
-      "publicPay": null,
-      "postedAt": "2026-12-03T20:52:54.000Z",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Full Stack Engineer (AI Training) About the Role What if your full-stack expertise could directly influence how AI writes and understands code for millions of developers around the world? We're looking for experienced Full Stack Engineers to evaluate, critique, and help train cut",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Full-stack development",
-        "LLM",
-        "CI/CD",
-        "React",
-        "Vue.js",
-        "Python",
-        "C#"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Full-stack development",
-          "source": "title"
-        },
-        {
-          "skill": "LLM",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "CI/CD",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "React",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Vue.js",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Python",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "C#",
           "source": "responsibilities or requirements"
         }
       ],
@@ -21314,64 +21334,6 @@
       }
     },
     {
-      "id": "himalayas-sitehost-consultant-engineer-senior-or-principal-microsoft-foundry",
-      "title": "Consultant Engineer (Senior or Principal) - Microsoft Foundry",
-      "portal": "Himalayas",
-      "portalUrl": "https://himalayas.app/companies/sitehost/jobs/consultant-engineer-senior-or-principal-microsoft-foundry",
-      "applyUrl": "https://himalayas.app/companies/sitehost/jobs/consultant-engineer-senior-or-principal-microsoft-foundry?utm_source=api",
-      "company": "SiteHost",
-      "publicPay": "NZD 160,000–210,000 / year",
-      "postedAt": "2026-11-27T04:22:44.000Z",
-      "country": "New Zealand",
-      "countryCodes": [
-        "NZ"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "Location: Wellington, New Zealand (preferred) Work arrangement: Remote for New Zealand-based candidates Employment: Contract, full-time Security: Must be eligible to obtain the required NZ security clearance Salary: NZD $160,000–$210,000 base Build secure AI platforms for complex",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Azure",
-        "DevOps",
-        "SRE",
-        "Cloud engineering",
-        "Software engineering",
-        "DevSecOps"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Azure",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "DevOps",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "SRE",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Cloud engineering",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Software engineering",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "DevSecOps",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
       "id": "remotejobs-8e74ea13-8da5-4099-955f-22c24f544a6b",
       "title": "Adversarial ML Specialist - Fully Remote | Upto $62/hr",
       "portal": "RemoteJobs.org",
@@ -23319,161 +23281,52 @@
       "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
     },
     {
-      "id": "career-greenhouse-https://www.braincorp.com/open-positions?gh_jid=8944155002",
-      "title": "Technical Support Engineer, Spanish Bilingual (6 Month Contract, Remote)",
-      "company": "Brain Corp",
-      "portal": "Career page",
-      "portalUrl": "https://www.braincorp.com/open-positions?gh_jid=8944155002",
-      "careerBoard": "greenhouse:braincorporation",
-      "careerEvidence": "Contract listing",
-      "careerProvider": "greenhouse",
-      "postedAt": "2026-11-15T15:54:51+00:00",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "indiaAllowed": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "durationMonths": 6,
-      "durationEvidence": "6 Month Contract",
-      "publicPay": null,
-      "matchedSkills": [
-        "Technical support"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Technical support",
-          "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Contract listed. Check that independent contractors can invoice",
-      "engagementType": "contract",
-      "trustGateCode": "career_contract",
-      "locationLinks": {
-        "US": "https://www.braincorp.com/open-positions?gh_jid=8944155002"
-      }
-    },
-    {
-      "id": "remotejobs-f25fabab-a1af-4a1d-b46d-469ecae7051e",
-      "title": "Salesforce Developer (f/m/x)",
-      "portal": "RemoteJobs.org",
-      "portalUrl": "https://remotejobs.org/remote-jobs/salesforce-developer-fmx-caronsale",
-      "applyUrl": "https://remotejobs.org/remote-jobs/salesforce-developer-fmx-caronsale",
-      "company": "CarOnSale",
-      "publicPay": null,
-      "postedAt": "2026-11-15T13:19:11.000Z",
-      "country": "Brazil",
-      "countryCodes": [
-        "BR"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "40,000 buyers. 20+ countries. One Salesforce org carrying all of it. You own the two-way sync between Salesforce and our core platform, plus the migration off Aura and Visualforce that has been waiting for someone senior enough to do it properly. Location: Remote from anywhere in",
-      "durationMonths": 12,
-      "durationEvidence": "12-month contract",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "Salesforce",
-        "LLM",
-        "SQL",
-        "Agentforce"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "Salesforce",
-          "source": "title"
-        },
-        {
-          "skill": "LLM",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "SQL",
-          "source": "responsibilities or requirements"
-        },
-        {
-          "skill": "Agentforce",
-          "source": "responsibilities or requirements"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "remotejobs-cfdae031-acdf-42b4-a09b-3acd5e29ed7f",
-      "title": "AWS service consultant",
-      "portal": "RemoteJobs.org",
-      "portalUrl": "https://remotejobs.org/remote-jobs/aws-service-consultant-kynite",
-      "applyUrl": "https://remotejobs.org/remote-jobs/aws-service-consultant-kynite",
-      "company": "Kynite",
-      "publicPay": null,
-      "postedAt": "2026-11-15T12:36:58.000Z",
-      "country": "United States",
-      "countryCodes": [
-        "US"
-      ],
-      "worldwide": false,
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": false,
-      "summary": "AWS service consultant Working knowledge on below: AWS Services MWAA EMR S3 EKS IAM Neptune Programming Python Operational processes Ticketing systems like Service now JIRA This would be an Ops project where we he/she would be supporting a custom platform using AWS services at th",
-      "indiaAllowed": false,
-      "globalLead": true,
-      "matchedSkills": [
-        "AWS"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "AWS",
-          "source": "title"
-        }
-      ],
-      "presentationGroup": "relevantNeedsVerification",
-      "engagementType": "contract",
-      "primaryNonActionableReason": "Verify applicant location, B2B terms and initial duration"
-    },
-    {
-      "id": "freelancermap-3090274",
-      "title": "Senior AWS Data Developer (7-10 Years)",
-      "company": "NetStone Global Ltd",
+      "id": "freelancermap-3090373",
+      "title": "Senior Fullstack Developer - Java & Angular",
+      "company": "RM Group",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-aws-data-developer-7-10-years",
-      "city": "London",
-      "country": "United Kingdom",
+      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-developer-java-und-angular-3090373",
+      "city": "Zurich",
+      "country": "Switzerland",
       "remote": false,
       "remoteJob": false,
       "hybridRemote": true,
-      "postedAt": "2026-12-29T14:50:17.000Z",
-      "summary": "Senior AWS Data Developer (7-10 Years) Senior AWS Data Developer (7-10 Years) Job Summary We are looking for a Senior AWS Data Developer with 7-10 years of experience building cloud-native data and AI applications on AWS. Strong expertise in Python, serverless data engineering, R",
-      "durationMonths": 6,
-      "durationEvidence": "6 months (board field)",
-      "careerUrl": "https://www.google.com/search?q=NetStone%20Global%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
+      "postedAt": "2026-12-30T14:35:05.000Z",
+      "summary": "Senior Fullstack Developer - Java & Angular Senior Full-Stack Developer - Java / Angular Position bei unserem Kunden im Bankenumfeld in Zürich zu besetzen. Ihre Aufgaben: Neu- und Weiterentwicklung sowie Wartung von Webapplikationen im Bereich Investment Research Full-Stack-Softw",
+      "careerUrl": "https://www.google.com/search?q=RM%20Group%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
       "eligibilityRestrictions": [],
       "matchedSkills": [
-        "Python"
+        "Angular",
+        "TypeScript",
+        "Java"
       ],
       "skillMatchEvidence": [
         {
-          "skill": "python",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "requirements"
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         },
         {
-          "skill": "devops",
+          "skill": "node.js",
           "inTitle": false,
           "inDescription": true,
           "source": "description"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
       "countryCodes": [],
@@ -23486,19 +23339,21 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3090252",
-      "title": "Senior SRE/Operational Engineering Lead",
-      "company": "TEKsystems",
+      "id": "freelancermap-3090326",
+      "title": "SC Cleared Solution Architect - AWS, Java, API, Stakeholder Management",
+      "company": "Scope AT Limited",
       "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-sre-operational-engineering-lead",
-      "city": "Yorkshire",
+      "portalUrl": "https://www.freelancermap.com/project/sc-cleared-solution-architect-aws-java-api-stakeholder-management-3090326",
+      "city": "Not Specified",
       "country": "United Kingdom",
-      "remote": false,
-      "remoteJob": false,
+      "remote": true,
+      "remoteJob": true,
       "hybridRemote": true,
-      "postedAt": "2026-12-29T12:46:06.000Z",
-      "summary": "Senior SRE/Operational Engineering Lead We are looking for an experienced Senior SRE/Operational Engineering Lead . This is a hands-on engineering role focused on improving application reliability, resolving complex production issues, reducing technical debt and modernising Legac",
-      "careerUrl": "https://www.google.com/search?q=TEKsystems%20official%20website%20OR%20karriere%20OR%20careers",
+      "postedAt": "2026-12-30T10:29:16.000Z",
+      "summary": "SC Cleared Solution Architect - AWS, Java, API, Stakeholder Management SC Cleared Solution Architect - AWS, Java, API, Stakeholder Management We are looking for a Technical Solution Architect to join a 5+ year project with a Government Department. The role is Fully Remote and req",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Scope%20AT%20Limited%20official%20website%20OR%20karriere%20OR%20careers",
       "presentationGroup": "relevantNeedsVerification",
       "primaryNonActionableReason": "Check whether on-site visits are mandatory",
       "trustGateCode": "hybrid",
@@ -23509,15 +23364,101 @@
       "skillMatchEvidence": [
         {
           "skill": "java",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "responsibilities"
-        },
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3090310",
+      "title": "Oracle OIC Integrations - EDA, Java, Spring Boot",
+      "company": "Apps IT Ltd",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/oracle-oic-integrations-eda-java-spring-boot-3090310",
+      "city": "Not Specified",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-30T08:25:19.000Z",
+      "summary": "Oracle OIC Integrations - EDA, Java, Spring Boot Java, Spring Boot, Kafka, APIs, Angular and Kubernetes. In addition to these technical skills, a solid understanding of Event-Driven Architecture (EDA) is essential for all integration profiles . My client is currently looking for ",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Apps%20IT%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
         {
-          "skill": "devops",
+          "skill": "angular",
           "inTitle": false,
           "inDescription": true,
           "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3090309",
+      "title": "Junior Java Developer",
+      "company": "Talent Smart Limited",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/junior-java-developer-3090309",
+      "city": "Yorkshire",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-30T08:25:15.000Z",
+      "summary": "Junior Java Developer Junior Java Developer (Java 11+) Location: Sheffield - Candidates must be locally based and able to attend the office 2 days per week. Day Rate: Up to £525 Contract: Full-time Contract About the Role We are looking for an experienced Junior Java Developer to",
+      "durationMonths": 6,
+      "durationEvidence": "6 months (board field)",
+      "careerUrl": "https://www.google.com/search?q=Talent%20Smart%20Limited%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantNeedsVerification",
+      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
+      "trustGateCode": "hybrid",
+      "eligibilityRestrictions": [],
+      "matchedSkills": [
+        "Java"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "description"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
         }
       ],
       "countryCodes": [],
@@ -23860,123 +23801,6 @@
       "engagementType": "freelance"
     },
     {
-      "id": "freelancermap-3088454",
-      "title": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI",
-      "company": "Wavestone Germany AG",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/senior-fullstack-entwickler-m-w-d-java-angular-genai",
-      "city": "Zürich",
-      "country": "Switzerland",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-18T12:45:02.000Z",
-      "summary": "Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI Für ein langfristiges Projekt bei unserem Kunden in Zürich (Remote-Arbeit nur innerhalb der Schweiz möglich) suchen wir einen Senior Fullstack Entwickler (m/w/d) - Java / Angular / GenAI. Weitere Rahmendaten Einsatzart:",
-      "durationMonths": 11,
-      "durationEvidence": "11 months (board field)",
-      "careerUrl": "https://www.google.com/search?q=Wavestone%20Germany%20AG%20official%20website%20OR%20karriere%20OR%20careers",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
-      "trustGateCode": "hybrid",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        "Angular",
-        "TypeScript",
-        "Java",
-        "DevOps"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": true,
-          "inDescription": false,
-          "source": "title"
-        },
-        {
-          "skill": "typescript",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "requirements"
-        },
-        {
-          "skill": "python",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "description"
-        },
-        {
-          "skill": "java",
-          "inTitle": true,
-          "inDescription": false,
-          "source": "title"
-        },
-        {
-          "skill": "devops",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "requirements"
-        }
-      ],
-      "countryCodes": [],
-      "indiaAllowed": false,
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
-      "id": "freelancermap-3087773",
-      "title": "Softwareentwickler (m/w/d)",
-      "company": "Tempton Next Level Experts GmbH",
-      "portal": "Freelancermap",
-      "portalUrl": "https://www.freelancermap.com/project/softwareentwickler-m-w-d-3087773",
-      "city": "Grünheide (Mark)",
-      "country": "Germany",
-      "remote": true,
-      "remoteJob": true,
-      "hybridRemote": true,
-      "postedAt": "2026-12-17T08:58:12.000Z",
-      "summary": "Softwareentwickler (m/w/d) Für ein Projekt im Automotive- und Produktionsumfeld suchen wir einen erfahrenen Senior Software Development Engineer / Technical Lead (m/w/d) . Im Fokus stehen die Entwicklung und Optimierung skalierbarer Softwareanwendungen mit C#/.NET Core, Angular o",
-      "careerUrl": "https://www.google.com/search?q=Tempton%20Next%20Level%20Experts%20GmbH%20official%20website%20OR%20karriere%20OR%20careers",
-      "presentationGroup": "relevantNeedsVerification",
-      "primaryNonActionableReason": "Check whether on-site visits are mandatory",
-      "trustGateCode": "hybrid",
-      "eligibilityRestrictions": [],
-      "matchedSkills": [
-        ".NET"
-      ],
-      "skillMatchEvidence": [
-        {
-          "skill": "angular",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "description"
-        },
-        {
-          "skill": "react",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "description"
-        },
-        {
-          "skill": ".net",
-          "inTitle": false,
-          "inDescription": true,
-          "source": "responsibilities"
-        }
-      ],
-      "countryCodes": [],
-      "indiaAllowed": false,
-      "geoEligibility": {
-        "permittedApplicantLocations": [],
-        "remoteAvailability": true,
-        "hybridRemote": true
-      },
-      "engagementType": "freelance"
-    },
-    {
       "id": "freelancermap-3086360",
       "title": "Projektanfrage: Frontend UI Angular Entwickler (gn)",
       "company": "Michael Page Contracting GmbH",
@@ -24169,6 +23993,78 @@
     }
   ],
   "relevantRestricted": [
+    {
+      "id": "freelancermap-3090370",
+      "title": "Auftrag A9577 - Senior Java-Full-Stack-Entwickler/in DevOps – Java Spring Angular Oracle",
+      "company": "Global Human Resources | GHRGROUP",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/auftrag-a9577-senior-java-full-stack-entwickler-in-devops-java-spring-angular-oracle",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "remote": true,
+      "remoteJob": true,
+      "hybridRemote": true,
+      "postedAt": "2026-12-30T14:28:18.000Z",
+      "summary": "Auftrag A9577 - Senior Java-Full-Stack-Entwickler/in DevOps – Java Spring Angular Oracle Startdatum: Februar 2027 Branche: Bank / Finanzsektor Dauer: 12 Monate mit Option Mögliche Vertragsarten: Berater / Verleih Pensum: 100% Vorgeschlagener Stundenlohn: Sie müssen angemeldet sei",
+      "durationMonths": 12,
+      "durationEvidence": "12 monate",
+      "careerUrl": "https://www.google.com/search?q=Global%20Human%20Resources%20%7C%20GHRGROUP%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Contractor residence required in Germany",
+      "eligibilityRestrictions": [
+        {
+          "code": "residence_germany",
+          "label": "Contractor residence required in Germany"
+        }
+      ],
+      "matchedSkills": [
+        "Angular",
+        "Node.js",
+        "TypeScript",
+        "Java",
+        "DevOps"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "angular",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "node.js",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "typescript",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "responsibilities"
+        },
+        {
+          "skill": "java",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        },
+        {
+          "skill": "devops",
+          "inTitle": true,
+          "inDescription": false,
+          "source": "title"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
+      },
+      "engagementType": "freelance"
+    },
     {
       "id": "freelancermap-3088551",
       "title": "Applikationsentwickler - Java, Angular & GenAI",
@@ -24537,7 +24433,7 @@
       "remote": false,
       "remoteJob": false,
       "hybridRemote": false,
-      "postedAt": "2026-12-30T02:00:40.000Z",
+      "postedAt": "2026-12-30T14:45:40.000Z",
       "summary": "Projekt-Nr. 1086659 - Java Entwickler (m/w/d) Ragnar&ouml;k ist ein Projekt zur Anbindung eines neuen Custodians / WP-Verwahrers mit der sp&auml;teren Migration aller WP-Best&auml;nde vom heutigen Verwahrer. Aufgabe: Technische Umsetzung Anforderungen: Java Cloud native Domain & ",
       "durationMonths": 3,
       "durationEvidence": "3 monate",
@@ -24872,6 +24768,48 @@
         "permittedApplicantLocations": [],
         "remoteAvailability": true,
         "hybridRemote": false
+      },
+      "engagementType": "freelance"
+    },
+    {
+      "id": "freelancermap-3090361",
+      "title": "Palantir Engineer - DV-Cleared",
+      "company": "Pigment Consulting Ltd",
+      "portal": "Freelancermap",
+      "portalUrl": "https://www.freelancermap.com/project/palantir-engineer-dv-cleared",
+      "city": "Berkshire",
+      "country": "United Kingdom",
+      "remote": false,
+      "remoteJob": false,
+      "hybridRemote": true,
+      "postedAt": "2026-12-30T13:36:07.000Z",
+      "summary": "Palantir Engineer - DV-Cleared Pigment is a change and transformation consultancy. We partner with other consultancies, government departments, and private sector organisations to deliver large-scale, complex change across Government & Defence. We are seeking an experienced Palan",
+      "careerUrl": "https://www.google.com/search?q=Pigment%20Consulting%20Ltd%20official%20website%20OR%20karriere%20OR%20careers",
+      "presentationGroup": "relevantRestricted",
+      "primaryNonActionableReason": "Security clearance (SÜ2) required or readiness required",
+      "eligibilityRestrictions": [
+        {
+          "code": "security_clearance_sue2",
+          "label": "Security clearance (SÜ2) required or readiness required"
+        }
+      ],
+      "matchedSkills": [
+        "Python"
+      ],
+      "skillMatchEvidence": [
+        {
+          "skill": "python",
+          "inTitle": false,
+          "inDescription": true,
+          "source": "requirements"
+        }
+      ],
+      "countryCodes": [],
+      "indiaAllowed": false,
+      "geoEligibility": {
+        "permittedApplicantLocations": [],
+        "remoteAvailability": true,
+        "hybridRemote": true
       },
       "engagementType": "freelance"
     },
