@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulUpdate": "2026-12-30T19:33:40.081Z",
+  "lastSuccessfulUpdate": "2026-12-31T06:23:42.056Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
@@ -147,8 +147,8 @@
   },
   "counts": {
     "actionableConfirmed": 0,
-    "relevantNeedsVerification": 397,
-    "relevantRestricted": 14
+    "relevantNeedsVerification": 396,
+    "relevantRestricted": 13
   },
   "discovery": {
     "countries": {
@@ -628,7 +628,7 @@
     "coverage": {
       "RemoteJobs.org": {
         "pages": 14,
-        "downloaded": 516,
+        "downloaded": 525,
         "capped": 0,
         "failed": 0
       },
@@ -641,13 +641,13 @@
     }
   },
   "careers": {
-    "cycle": 5,
-    "scheduled": 714,
-    "succeeded": 712,
+    "cycle": 6,
+    "scheduled": 716,
+    "succeeded": 714,
     "failed": 2,
-    "watchChecked": 42,
-    "vacancies": 20166,
-    "empty": 40,
+    "watchChecked": 41,
+    "vacancies": 25775,
+    "empty": 39,
     "activeBoards": 2613,
     "watchBoards": 1049,
     "platforms": 15,
