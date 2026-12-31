@@ -1,6 +1,6 @@
 "use strict";
 const $ = id => document.getElementById(id);
-const keys = ["query", "status", "order", "term", "remote", "week", "paid", "all", "market", "track"];
+const keys = ["query", "status", "order", "short", "tech", "term", "remote", "week", "paid", "all", "market", "track"];
 const params = new URLSearchParams(location.search);
 let originFilter = "";
 let rows = [], skills = new Set(), limit = 12, onlySaved = false, timeout;
@@ -46,6 +46,7 @@ function shareURL() {
 const format = (value, time = false) => Date.parse(value) ?
   new Date(value).toLocaleString("en-GB", {dateStyle:"medium", timeStyle:time ? "short" : undefined, timeZone:"Asia/Kolkata"}) : "Date unknown";
 function question(r) {
+  if (r.durationMonths > 0 && r.durationMonths < 6) return "Hi, I’m interested in “" + r.title.trim() + "”. Could you confirm the project scope, start date, rate and permitted contractor locations?";
   if (r.careerBoard || r.globalLead || ($("market").value && $("market").value !== "IN")) {
     const code = $("market").value;
     const base = discovery.countries[code] || (r.indiaAllowed && !code ? "India" : "");
@@ -208,7 +209,7 @@ function pin() {
   const query = new URL(shareURL()).search;
   if (!watches.some(w => w.query === query)) {
     const label = [originFilter === "careers" ? "Career pages" : originFilter === "freelance" ? "Freelance wording" : "", $("market").value, $("track").value, [...skills].sort().join($("all").checked ? " + " : " / "), $("query").value.trim(), $("status").selectedOptions[0]?.text,
-      ...["term","remote","week","paid"].filter(k => $(k).checked).map(k => $(k).parentNode.textContent.trim()),
+      ...["tech","short","term","remote","week","paid"].filter(k => $(k).checked).map(k => $(k).parentNode.textContent.trim()),
       $("order").selectedOptions[0]?.text].filter(Boolean).join(" · ");
     watches.push({query,label,seen:filterRows(rows,new URLSearchParams(query)).map(r=>r.id)});
     storeList(watchKey,watches);
@@ -239,6 +240,7 @@ function card(r) {
   if (tags.length>5) chips.append(tag("span","+" + (tags.length-5)));
   if (newIds.has(r.id)) line.prepend(tag("strong","New","new"));
   if (r.publicPay) body.append(tag("strong",r.publicPay,"pay"));
+  if (r.freelanceTitle && !r.careerEvidence) chips.prepend(tag("span","Freelance wording","kind"));
   if (r.careerEvidence) chips.prepend(tag("span",r.careerEvidence,"kind"));
   body.append(chips);
   const check = tag("div", "", "check");
@@ -349,7 +351,7 @@ function setupDiscovery(meta) {
     const count = active.filter(r=>r.matchedSkills.some(s=>stack.includes(s))).length;
     $("track").append(new Option(label + " (" + count + ")",label));
   }
-  const feeds = [...new Set(Object.values(discovery.regions)),...Object.keys(discovery.stacks)];
+  const feeds = ["Short projects","Tech skills","Freelance","Careers",...new Set(Object.values(discovery.regions)),...Object.keys(discovery.stacks)];
   if (feeds.length) {
     const select = tag("select");
     select.setAttribute("aria-label","Choose a region or specialty feed");
@@ -405,7 +407,7 @@ function setupDiscovery(meta) {
     $("groups").classList.toggle("noMatches",!count);
   }
   $("findSkill").oninput = searchCatalog;
-  $("browse").textContent = "Browse " + names.size + " technologies";
+  $("browse").textContent = "Browse " + names.size + " skills";
   $("browse").onclick = () => {
     $("catalog").hidden = !$("catalog").hidden;
     $("browse").setAttribute("aria-expanded",!$("catalog").hidden);
@@ -429,12 +431,14 @@ function filterRows(list, state, tracking = false) {
     if (status === "india" ? !r.indiaAllowed || r.group === "excluded" :
         status ? r.group !== status : !tracking && r.group === "excluded") return false;
     if (state.get("source") === "careers" && !r.careerBoard) return false;
-    if (state.get("source") === "freelance" && r.careerEvidence !== "Freelance wording") return false;
+    if (state.get("source") === "freelance" && !r.freelanceTitle && r.careerEvidence !== "Freelance wording") return false;
     if (!matchesMarket(r,state.get("market"))) return false;
     const track = state.get("track");
     if (track && !r.matchedSkills?.some(s=>discovery.stacks[track]?.includes(s))) return false;
     const mode = state.get("all") === "1" ? "every" : "some";
     if (selected.length && !selected[mode](name => r.matchedSkills?.includes(name))) return false;
+    if (state.get("tech") === "1" && !r.matchedSkills?.some(skill=>!discovery.roleSkills?.includes(skill))) return false;
+    if (state.get("short") === "1" && !(r.durationMonths >= 1 && r.durationMonths < 6)) return false;
     if (state.get("term") === "1" && !(r.durationMonths >= 6)) return false;
     if (state.get("remote") === "1" && r.hybridRemote) return false;
     if (state.get("paid") === "1" && !r.publicPay) return false;
@@ -454,7 +458,7 @@ function render() {
   for (const btn of $("origins").children) btn.setAttribute("aria-pressed",btn.dataset.origin===originFilter);
   $("sourceNote").hidden = !originFilter;
   $("sourceNote").textContent = originFilter === "freelance" ?
-    "Career openings with explicit freelance or independent contractor language. Verify eligibility with each employer." :
+    "The job title or employer posting mentions freelance or independent contractor work. Verify the terms with the client." :
     "These roles come from company hiring pages. A contract can also mean fixed-term employment. Check B2B terms before applying.";
   const status = state.get("status");
   const matches = filterRows(list, state, onlySaved);
@@ -520,7 +524,7 @@ async function start() {
     (meta.coverage?.partial ? "Partial scan" : "Scan details") + " · " + data.actionableConfirmed.length + " confirmed";
   const careerStats = meta.careers;
   $("directCount").textContent = rows.filter(r=>r.careerBoard).length;
-  $("explicitCount").textContent = rows.filter(r=>r.careerEvidence==="Freelance wording").length;
+  $("explicitCount").textContent = rows.filter(r=>r.freelanceTitle || r.careerEvidence==="Freelance wording").length;
   $("careerFeed").onclick = () => copy(new URL("./feeds/careers.xml",location.href).href);
   for (const btn of $("origins").children) btn.onclick = () => {
     originFilter = btn.dataset.origin;
@@ -531,10 +535,19 @@ async function start() {
   if (careerStats) $("careerCoverage").textContent = "Last rotation · " + careerStats.succeeded + " of " +
     careerStats.scheduled + " career boards read · " + careerStats.vacancies.toLocaleString() +
     " openings screened. Active boards rotate over four scans and previously empty boards over 28. Boards with published leads are checked each scan.";
+  $("marketCoverage").textContent = "Job board results read before deduplication · " +
+    Object.entries(meta.discovery?.coverage || {}).map(([name,stats]) =>
+      name + " " + stats.downloaded.toLocaleString() + (stats.failed ? " (partial)" : "")).join(" · ");
   $("coverage").textContent = "Scheduled every six hours. " + (meta.coverageNotice || "");
   setupDiscovery(meta);
   for (const key of keys) {
-    $(key).oninput = () => { limit = 12; newIds.clear(); render(); };
+    $(key).oninput = () => {
+      if (key === "short" && $("short").checked) $("term").checked = false;
+      if (key === "term" && $("term").checked) $("short").checked = false;
+      limit = 12;
+      newIds.clear();
+      render();
+    };
   }
   for (const stage of stages) $("stage").append(new Option(stage,stage));
   $("cancel").onclick = () => $("editor").close();
