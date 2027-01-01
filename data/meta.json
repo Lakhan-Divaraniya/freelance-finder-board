@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulUpdate": "2026-12-31T19:52:19.224Z",
+  "lastSuccessfulUpdate": "2027-01-01T06:56:53.815Z",
   "skillMatchMode": "any",
   "effectiveFilters": {
     "skills": [
@@ -190,17 +190,19 @@
     ]
   },
   "marketWorkSummary": "Global remote contracts · Filter by applicant location, skill, pay and term",
-  "coverageNotice": "Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, We Work Remotely, CompanyCareerBoards · Partial scan — coverage limited; truncated: Himalayas, Freelancermap. Global searches have page limits. Check the source for full availability.",
+  "coverageNotice": "Sources failed: RemoteJobs.org: https://remotejobs.org/api/v1/jobs?country=IN&type=contract&limit=50&offset=0 → 503 · Showing matches from sources that responded. · Not searched (disabled or skipped): Remotive, Arbeitnow, RemoteOK, We Work Remotely, CompanyCareerBoards · Partial scan — coverage limited; truncated: Himalayas, Freelancermap. Global searches have page limits. Check the source for full availability.",
   "coverage": {
     "emptySuccess": false,
     "allFailed": false,
     "partial": true,
-    "sourcesFailed": [],
+    "sourcesFailed": [
+      "RemoteJobs.org: https://remotejobs.org/api/v1/jobs?country=IN&type=contract&limit=50&offset=0 → 503"
+    ],
     "sourcesUnknown": []
   },
   "counts": {
     "actionableConfirmed": 0,
-    "relevantNeedsVerification": 815,
+    "relevantNeedsVerification": 702,
     "relevantRestricted": 12
   },
   "discovery": {
@@ -798,36 +800,36 @@
     ],
     "coverage": {
       "RemoteJobs.org": {
-        "pages": 50,
-        "downloaded": 2453,
+        "pages": 0,
+        "downloaded": 0,
         "capped": 0,
-        "failed": 0
+        "failed": 1
       },
       "Jobicy": {
         "pages": 2,
-        "downloaded": 132,
+        "downloaded": 121,
         "capped": 0,
         "failed": 0
       },
       "Himalayas": {
-        "pages": 40,
-        "downloaded": 793,
+        "pages": 93,
+        "downloaded": 1853,
         "capped": 0,
         "failed": 1
       }
     }
   },
   "careers": {
-    "cycle": 8,
-    "scheduled": 725,
-    "succeeded": 725,
-    "failed": 0,
-    "watchChecked": 40,
-    "vacancies": 21480,
-    "empty": 41,
+    "cycle": 9,
+    "scheduled": 719,
+    "succeeded": 717,
+    "failed": 2,
+    "watchChecked": 38,
+    "vacancies": 20473,
+    "empty": 39,
     "activeBoards": 2613,
     "watchBoards": 1049,
     "platforms": 15,
-    "leads": 90
+    "leads": 95
   }
 }
